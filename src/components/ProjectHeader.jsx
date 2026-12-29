@@ -3,11 +3,19 @@ import { RichText, SearchLinks } from './RichText';
 
 /** Title, subtitle and details of a project, all from its entry in data/directory.json. */
 export function ProjectHeader({ work }) {
-  const { heading = work.title, header = [], flush } = work.page;
+  const { heading = work.title, header = [], flush, unfinished } = work.page;
   const subtitle = projectSubtitle(work);
   return (
     <section className="project-header" style={flush ? { marginBottom: 0 } : undefined}>
-      <h1>{heading}</h1>
+      <h1>
+        {heading}
+        {unfinished && (
+          <>
+            {' '}
+            <span className="unfinished">Unfinished</span>
+          </>
+        )}
+      </h1>
       {subtitle && (
         <p className="info-subtitle light">
           <RichText text={subtitle} />

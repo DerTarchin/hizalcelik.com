@@ -350,7 +350,7 @@
             "style": 4,
             "btn": "View Collection",
             "tags": "oil, painting, art",
-            "meta": "high school",
+            "meta": "high school, color theory",
             "course": "60-250 | 2D Media: Painting (Studio)",
             "img": [
                 "oil1.jpg",
@@ -707,7 +707,7 @@
         },
         "piper": {
             "title": "Pied Piper of Hamelin",
-            "info": "A stylized 2D animated folktale. (Unfinished)",
+            "info": "A stylized 2D animated folktale.",
             "year": 2015,
             "style": 3,
             "btn": "View Project",
@@ -721,6 +721,7 @@
             ],
             "thumb_vid": 1,
             "page": {
+                "unfinished": 1,
                 "description": "A stylized 2D animated folktale, by Hızal Çelik",
                 "header": [
                     {
@@ -1170,6 +1171,7 @@
                 "nickel3.jpg"
             ],
             "page": {
+                "unfinished": 1,
                 "title": "Automated Stock Analyzer",
                 "subtitle": "Automatically discovers trading opportunities in the stock market.",
                 "description": "Automated screener designed to analyze stocks and find trading opportunities, by Hızal Çelik",
@@ -1196,6 +1198,7 @@
             "tags": "Django, Python, JS, HTML, CSS, UI, UX, code, design",
             "meta": "professional work, jQuery, webapp, back end, front end, full-stack",
             "page": {
+                "unfinished": 1,
                 "header": [
                     {
                         "category": [
@@ -2233,12 +2236,13 @@
         },
         "ussenterprise": {
             "title": "USS Enterprise",
-            "info": "My first 3D model (incomplete).",
+            "info": "My first 3D model.",
             "year": 2013,
             "tags": "3ds Max, 3D modeling, art",
             "meta": "high school",
             "doodle": 1,
             "page": {
+                "unfinished": 1,
                 "description": "My first 3D model, with camerawork by Hızal Çelik",
                 "header": [
                     {

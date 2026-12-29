@@ -89,4 +89,5 @@ The order of `work` is the order on All Works.
 | `heading`, `title` | heading on the page and in the browser tab, instead of `title` above |
 | `description` | for search engines and link previews. Default: `<subtitle>, by Hızal Çelik` |
 | `ogTitle` | title in link previews |
+| `unfinished` | `1` shows a small "Unfinished" label next to the heading, for projects that were never finished |
 | `flush` | no space under the header |

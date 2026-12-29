@@ -63,6 +63,13 @@ h1, h2, h3, h4, h5, h6 {
 .project-header a { color: inherit; text-decoration: none; }
 .project-header .info-subtitle { color: #556e79; }
 .project-header p { margin: 0; }
+.project-header .unfinished {
+  margin-left: .5em;
+  color: #7697a6;
+  font: 300 max(9px, .3em)/1 'Roboto', sans-serif;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+}
 .project-header .project-info { margin-top: 50px; }
 .project-header .info-block { display: inline-block; font-size: .75em; vertical-align: top }
 .project-header .info-block:first-of-type { margin-right: 20%; }
