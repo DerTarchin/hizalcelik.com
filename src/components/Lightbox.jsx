@@ -1,7 +1,7 @@
 /** Empty shell that PhotoSwipe fills in. One per page, see src/lib/lightbox.js. */
 export function Lightbox() {
   return (
-    <div className="pswp" tabIndex="-1" role="dialog" aria-hidden="true" suppressHydrationWarning>
+    <div className="pswp" tabIndex="-1" role="dialog" aria-hidden="true">
       <div className="pswp__bg" />
       <div className="pswp__scroll-wrap">
         <div className="pswp__container">

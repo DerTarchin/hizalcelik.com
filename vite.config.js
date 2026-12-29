@@ -1,12 +1,13 @@
 import { fileURLToPath } from 'node:url';
-import react from '@vitejs/plugin-react';
+import preact from '@preact/preset-vite';
 import { defineConfig } from 'vite';
 import portfolio from './scripts/vite-plugin-portfolio.js';
 
 export default defineConfig(({ isSsrBuild, isPreview }) => ({
   // Preview like GitHub Pages: a folder's index.html, and a 404 for anything unknown.
   appType: isPreview ? 'mpa' : 'spa',
-  plugins: [react(), portfolio()],
+  // Code imports from "react" as usual; this swaps in Preact, which is much smaller.
+  plugins: [preact(), portfolio()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   build: {
     outDir: 'dist',

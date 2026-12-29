@@ -7,7 +7,11 @@ const root = path.resolve(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
 const { renderAll } = await import(path.join(root, '.prerender/entry-server.js'));
 
-const template = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
+// The CSS goes inside each page: it's small, and pages can show without waiting for another file.
+let template = await fs.readFile(path.join(dist, 'index.html'), 'utf8');
+const [stylesheet, cssFile] = template.match(/<link rel="stylesheet"[^>]*href="(\/build\/[^"]+)">/);
+const css = await fs.readFile(path.join(dist, cssFile), 'utf8');
+template = template.replace(stylesheet, () => `<style>${css.trim()}</style>`);
 const manifestFile = path.join(dist, '.vite/manifest.json');
 const manifest = JSON.parse(await fs.readFile(manifestFile, 'utf8'));
 
