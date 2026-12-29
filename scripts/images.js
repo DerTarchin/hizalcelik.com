@@ -62,10 +62,24 @@ for (const file of [...sources, values.thumb, values['thumb-video'], ...values.g
   if (file && !fs.existsSync(file)) fail(`Not found: ${file}`);
 }
 
+/** Width and height the way the image is meant to be seen, whichever way the camera was held. */
+async function dimensions(source) {
+  const { width, height, orientation = 1 } = await sharp(source).metadata();
+  return orientation >= 5 ? { width: height, height: width } : { width, height };
+}
+
+/** Exact size of an "inside" version. sharp's own rounding can be a pixel off between versions. */
+async function exactSize(source, box) {
+  if (box.fit !== 'inside') return box;
+  const { width, height } = await dimensions(source);
+  const scale = Math.min(1, (box.width ?? Infinity) / width, (box.height ?? Infinity) / height);
+  return { width: Math.round(width * scale), height: Math.round(height * scale), fit: 'fill' };
+}
+
 /** Writes one version. PNG stays PNG, everything else becomes JPEG. */
 async function write(source, target, [resize, quality]) {
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  const image = sharp(source).rotate().resize(resize);
+  const image = sharp(source).rotate().resize(await exactSize(source, resize));
   if (target.endsWith('.png')) await image.png({ palette: quality < 50, quality, compressionLevel: 9 }).toFile(target);
   else await image.flatten({ background: '#fff' }).jpeg({ quality, mozjpeg: true }).toFile(target);
 }

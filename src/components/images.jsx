@@ -20,7 +20,11 @@ function Thumbnail({ image, isFull, hidden }) {
         src={isFull ? image.medium : image.tiny}
         alt={image.title ?? ''}
         data-caption={image.cap ?? ''}
-        style={hidden ? { visibility: 'hidden' } : undefined}
+        style={{
+          // The shape of the sharp image, so nothing moves when it replaces the placeholder.
+          aspectRatio: isFull ? (image.fullShape ?? image.shape) : image.shape,
+          visibility: hidden ? 'hidden' : undefined,
+        }}
       />
     </a>
   );

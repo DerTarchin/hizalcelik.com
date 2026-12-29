@@ -4,8 +4,12 @@
 //                          because the gallery and search pages download all of it)
 //   virtual:projects       { [id]: () => import(everything needed to render that page) }
 //   virtual:project/<id>   one project: page content, image list and page details
+//
+// Each image gets the real shape of its files, so the page can keep the right space for it
+// and nothing moves when a sharp image replaces its placeholder.
 import fs from 'node:fs';
 import path from 'node:path';
+import sharp from 'sharp';
 
 const root = path.resolve(import.meta.dirname, '..');
 const directoryFile = path.join(root, 'data/directory.json');
@@ -22,13 +26,39 @@ function publicDirectory() {
   return directory;
 }
 
-function projectModule(id) {
+const shapes = new Map();
+async function shape(file) {
+  if (!fs.existsSync(file)) return;
+  const key = file + fs.statSync(file).mtimeMs;
+  if (!shapes.has(key)) shapes.set(key, sharp(file).metadata());
+  const { width, height } = await shapes.get(key);
+  return `${width}/${height}`;
+}
+
+/** images.json plus "shape" (of the thumbnail) and, if different, "fullShape". */
+async function projectImages(id) {
+  const file = path.join(projectsDir, id, 'images.json');
+  if (!fs.existsSync(file)) return {};
+  const media = path.join(root, 'public/assets/media/indie', id);
+  const entries = Object.entries(JSON.parse(fs.readFileSync(file, 'utf8')));
+  return Object.fromEntries(
+    await Promise.all(
+      entries.map(async ([name, image]) => {
+        const isGif = name.includes('.gif');
+        const full = await shape(path.join(media, isGif ? '' : 'full', name));
+        const thumb = isGif ? full : await shape(path.join(media, 'thumb', name));
+        return [name, { ...image, shape: thumb, ...(full !== thumb && { fullShape: full }) }];
+      })
+    )
+  );
+}
+
+async function projectModule(id) {
   const { title, info, tags, meta, page = {} } = readDirectory().work[id] ?? {};
   if (!title) throw new Error(`src/projects/${id} has no entry in data/directory.json`);
-  const images = path.join(projectsDir, id, 'images.json');
   return [
     `import Content from ${JSON.stringify(path.join(projectsDir, id, 'index.jsx'))};`,
-    fs.existsSync(images) ? `import images from ${JSON.stringify(images)};` : 'const images = {};',
+    `const images = ${JSON.stringify(await projectImages(id))};`,
     `export default { id: ${JSON.stringify(id)}, Content, images, work: ${JSON.stringify({ title, info, tags, meta, page })} };`,
   ].join('\n');
 }
@@ -53,7 +83,12 @@ export default function portfolio() {
         );
         return `export default {\n${entries.join(',\n')}\n};`;
       }
-      if (id.startsWith('\0virtual:project/')) return projectModule(id.split('/').pop());
+      if (id.startsWith('\0virtual:project/')) {
+        const project = id.split('/').pop();
+        const images = path.join(projectsDir, project, 'images.json');
+        if (fs.existsSync(images)) this.addWatchFile(images);
+        return projectModule(project);
+      }
     },
 
     // The directory has always been public at /directory.json, so keep publishing it.
@@ -85,7 +120,7 @@ export default function portfolio() {
         server.ws.send({ type: 'full-reload' });
       };
       server.watcher.add(directoryFile);
-      server.watcher.on('change', (file) => file === directoryFile && reload(file));
+      server.watcher.on('change', (file) => (file === directoryFile || file.endsWith('images.json')) && reload(file));
       server.watcher.on('add', reload);
       server.watcher.on('unlink', reload);
 
