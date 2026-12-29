@@ -57,5 +57,5 @@ Edit `src/projects/<id>/index.jsx`, following the user's outline in their order:
 ## 5. Finish
 
 - Show the user the page and list anything you assumed.
-- Point out the rest of the checklist in `readme.txt` that applies (`to_add.txt`, `shorturl -sync` after publishing, video descriptions).
+- Point out the rest of the checklist in `readme.txt` that applies (the "To add" sections in Todoist, `shorturl -sync` after publishing, video descriptions).
 - Don't commit or push until the user says so. A push to `master` publishes the site.

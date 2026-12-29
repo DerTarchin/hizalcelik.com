@@ -23,7 +23,7 @@ $ npm run images -- myproject new-photo.jpg
 
 Checklist
 1) npm run check has no errors
-2) to_add.txt updated
+2) Todoist updated (project "hizalcelik.com", the "To add" sections)
 3) golan project: add the link and an "Update" banner to the original documentation
    <div style="background: #fec107; color: #654404; padding: 8px 15px; border-radius: 8px; margin-bottom: 35px"><b>Update:</b> As of 2020, an updated documentation for this project is now on my website at <b><a href="http://hizalcelik.com/PROJ_ID" style="color: #654404">hiz.al/PROJ_ID</a></b>.</div>
 4) once it's live: shorturl -sync
