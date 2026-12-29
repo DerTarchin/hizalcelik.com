@@ -1,21 +1,72 @@
-import Blazy from 'blazy';
+// Lazy loading: anything with class "b-lazy" gets its data-src once it nears the screen,
+// and then the class "b-loaded". data-src-s / data-src-m are for smaller screens, and the
+// part after "|" is for high-density ones. Use the components in src/components instead of
+// writing that markup by hand. New elements are picked up by themselves.
 
-// Lazy loading: anything with class "b-lazy" gets its data-src once it nears the
-// viewport, picking data-src-s / data-src-m on smaller screens and the part after
-// "|" on high-density ones. Use the components in src/components instead of
-// writing that markup by hand.
-let blazy;
+// Embedded pages start a full screen early: one that starts while it's already in view
+// freezes scrolling for a moment.
+const MARGIN = { frame: '100%', other: '100px' };
 
-export function initLazyLoading() {
-  blazy = new Blazy({
-    breakpoints: [
-      { width: 767, src: 'data-src-s' },
-      { width: 1200, src: 'data-src-m' },
-    ],
-  });
-  setInterval(loadVisible, 1500); // catches layout changes that don't scroll or resize
+function sourceOf(element) {
+  const { srcS, srcM, src } = element.dataset;
+  const width = window.screen.width;
+  const [normal, dense] = ((width <= 767 && srcS) || (width > 767 && width <= 1200 && srcM) || src || '').split('|');
+  return window.devicePixelRatio > 1 && dense ? dense : normal;
 }
 
-export function loadVisible() {
-  blazy?.revalidate();
+async function load(element) {
+  const src = sourceOf(element);
+  if (!src) return;
+  const isImage = element instanceof HTMLImageElement;
+  if (isImage || !('src' in element)) {
+    // Downloaded first, so the placeholder stays until the image is complete.
+    const image = new Image();
+    const isLoaded = await new Promise((resolve) => {
+      image.onload = () => resolve(true);
+      image.onerror = () => resolve(false);
+      image.src = src;
+    });
+    if (!isLoaded) return element.classList.add('b-error');
+  }
+  if ('src' in element) element.src = src;
+  else element.style.backgroundImage = `url("${src}")`;
+  element.classList.add('b-loaded');
+  for (const name of ['data-src', 'data-src-s', 'data-src-m']) element.removeAttribute(name);
+}
+
+export function initLazyLoading() {
+  const watch = (rootMargin) => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const { isIntersecting, target } of entries) {
+          if (!isIntersecting) continue;
+          observer.unobserve(target);
+          load(target);
+        }
+      },
+      { rootMargin }
+    );
+    return observer;
+  };
+  const frames = watch(MARGIN.frame);
+  const others = watch(MARGIN.other);
+  const observe = (element) => (element instanceof HTMLIFrameElement ? frames : others).observe(element);
+
+  document.querySelectorAll('.b-lazy').forEach(observe);
+  new MutationObserver((changes) => {
+    for (const { addedNodes, removedNodes } of changes) {
+      for (const node of addedNodes) {
+        if (!(node instanceof Element)) continue;
+        if (node.matches('.b-lazy')) observe(node);
+        node.querySelectorAll('.b-lazy').forEach(observe);
+      }
+      for (const node of removedNodes) {
+        if (!(node instanceof Element) || node.isConnected) continue;
+        for (const element of [node, ...node.querySelectorAll('.b-lazy')]) {
+          frames.unobserve(element);
+          others.unobserve(element);
+        }
+      }
+    }
+  }).observe(document.body, { childList: true, subtree: true });
 }

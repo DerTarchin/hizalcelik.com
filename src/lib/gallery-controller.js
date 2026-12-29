@@ -2,10 +2,9 @@ import { flushSync } from 'react-dom';
 import anime from '@/vendor/anime';
 import { trackPage } from './analytics';
 import { gallery, intro, works } from './directory';
-import { loadVisible } from './lazy';
 import { preloadGallery } from './preload-gallery';
 import { reveal } from './revealer';
-import { loadRoute, matchRoute } from './routes';
+import { loadRoute, matchRoute, prefetchRoute } from './routes';
 
 const DURATION = 500;
 
@@ -113,6 +112,7 @@ export function createGalleryController(setView, elements) {
     const work = currentWork();
     const button = work.url ? { href: work.url } : { url: `/${work.id}/` };
     render({ panel: { key: nextKey++, work, button, showInfo: true } });
+    if (button.url) prefetchRoute(button.url);
   }
 
   function hideInfo() {
@@ -161,11 +161,9 @@ export function createGalleryController(setView, elements) {
         begin() {
           showFrames();
           setTransitioning(true);
-          loadVisible();
           updateUrl();
         },
         complete() {
-          loadVisible();
           showInfo();
         },
       })
@@ -228,7 +226,6 @@ export function createGalleryController(setView, elements) {
         begin() {
           if (!alive) return;
           showFrames();
-          loadVisible();
           updateUrl();
         },
         complete() {

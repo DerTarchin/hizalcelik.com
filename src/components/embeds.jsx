@@ -10,12 +10,12 @@ function Frame({ spaced, ratio, anchor, id = anchor, className, style, children 
 }
 
 /** Any page in an iframe. */
-export function Embed({ src, lazy, ...frame }) {
+export function Embed({ src, ...frame }) {
   return (
     <Frame {...frame}>
       <iframe
         className="b-lazy"
-        {...(lazy ? { 'data-src': src } : { src })}
+        data-src={src}
         frameBorder="0"
         allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
         allowFullScreen
@@ -67,7 +67,8 @@ export function Sketchfab({ id }) {
         title="A 3D model"
         width="100%"
         height="300"
-        src={`https://sketchfab.com/models/${id}/embed`}
+        className="b-lazy"
+        data-src={`https://sketchfab.com/models/${id}/embed`}
         frameBorder="0"
         allow="autoplay; fullscreen; vr"
         mozallowfullscreen="true"

@@ -38,7 +38,7 @@ export default function Content() {
           in a 9mm but looked more like a standard 18mm photo.
         </p>
       </ImageCard>
-      <Embed src="/photodata/focal/" lazy spaced />
+      <Embed src="/photodata/focal/" spaced />
       <ImageCard image="aperture.jpg" right>
         <h3>Aperture</h3>
         <p>
@@ -54,7 +54,7 @@ export default function Content() {
           Soonho had much nicer, lower-aperture lenses in his arsenal.
         </p>
       </ImageCard>
-      <Embed src="/photodata/aperture/" lazy spaced />
+      <Embed src="/photodata/aperture/" spaced />
       <ImageCard image="ambience-h.jpg">
         <h3>Ambience (Hızal)</h3>
         <p>
@@ -65,7 +65,7 @@ export default function Content() {
           in a 9mm but looked more like a standard 18mm photo.
         </p>
       </ImageCard>
-      <Embed src="/photodata/ambience-hizal/" lazy spaced />
+      <Embed src="/photodata/ambience-hizal/" spaced />
       <ImageCard image="ambience-s.jpg" right>
         <h3>Ambience (Soonho)</h3>
         <p>
@@ -76,7 +76,7 @@ export default function Content() {
           in a 9mm but looked more like a standard 18mm photo.
         </p>
       </ImageCard>
-      <Embed src="/photodata/ambience-soonho/" lazy spaced />
+      <Embed src="/photodata/ambience-soonho/" spaced />
       <CodeCard
         code={code_ambience}
         title="Analysis"

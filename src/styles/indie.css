@@ -125,6 +125,10 @@ blockquote .code-window {
   max-height: 250px;
   overflow: auto;
 }
+/* Long code comes in blocks of lines (see CodeCard). The browser skips the ones that aren't showing. */
+blockquote .code-window code.long { display: block; }
+blockquote .code-window code.long span { display: block; }
+blockquote .code-window code.long .skippable { content-visibility: auto; }
 blockquote .code-window pre { 
   margin: 50px;
   margin: 30px 50px; 

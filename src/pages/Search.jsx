@@ -4,7 +4,6 @@ import { cx } from '@/components/classes';
 import { Page } from '@/components/Page';
 import { trackPage } from '@/lib/analytics';
 import { isMobile } from '@/lib/environment';
-import { loadVisible } from '@/lib/lazy';
 import { everything, search, suggestions, tiles } from '@/lib/search-index';
 
 const normalize = (text) => text.toLowerCase().trim();
@@ -49,13 +48,6 @@ export default function Search({ overlay }) {
     window.history.replaceState(window.history.state, '', window.location.href.split('?')[0] + query);
     trackPage(`/search/${query}`);
   }
-
-  // Tiles that just moved into view need their images.
-  useEffect(() => {
-    if (!ready) return;
-    const timers = [50, 500, 1000, 2000].map((delay) => setTimeout(loadVisible, delay));
-    return () => timers.forEach(clearTimeout);
-  }, [ready, result, doodles]);
 
   const visible = useMemo(
     () => new Set(result.tiles.filter((tile) => doodles || !tile.doodle)),

@@ -30,8 +30,7 @@ export function reveal(direction, onCovered, onEnd) {
       'animationend',
       () => {
         if (--running) return;
-        wrapper.classList.remove(`revealer--${direction}`, 'revealer--animate');
-        wrapper.style.opacity = 0;
+        wrapper.remove();
         onEnd();
       },
       { once: true }

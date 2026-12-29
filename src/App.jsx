@@ -2,8 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { trackPage } from '@/lib/analytics';
 import { applyHead } from '@/lib/head';
-import { loadVisible } from '@/lib/lazy';
-import { loadedRoute, loadRoute, matchRoute } from '@/lib/routes';
+import { loadedRoute, loadRoute, matchRoute, prefetchRoute } from '@/lib/routes';
 
 export default function App({ initialRoute }) {
   // "visit" remounts the page on every navigation, like a page load would.
@@ -29,6 +28,12 @@ export default function App({ initialRoute }) {
       current.current = next;
       flushSync(() => setState((state) => ({ route: next, visit: state.visit + 1 })));
       commit.after?.();
+    }
+
+    // Fetches a page's code when the mouse gets to its link, so it opens right away.
+    function onPointerOver(event) {
+      const link = event.target.closest?.('a[href]');
+      if (link?.origin === window.location.origin) prefetchRoute(link.pathname);
     }
 
     function onClick(event) {
@@ -64,9 +69,11 @@ export default function App({ initialRoute }) {
       show(match, { fallback: reload });
     }
 
+    document.addEventListener('pointerover', onPointerOver, { passive: true });
     document.addEventListener('click', onClick);
     window.addEventListener('popstate', onPopState);
     return () => {
+      document.removeEventListener('pointerover', onPointerOver);
       document.removeEventListener('click', onClick);
       window.removeEventListener('popstate', onPopState);
     };
@@ -75,12 +82,6 @@ export default function App({ initialRoute }) {
   useLayoutEffect(() => {
     if (visit > 0) applyHead(route);
   }, [route, visit]);
-
-  useEffect(() => {
-    loadVisible();
-    const timers = [50, 1000].map((delay) => setTimeout(loadVisible, delay));
-    return () => timers.forEach(clearTimeout);
-  }, [visit]);
 
   return <route.Component key={visit} project={route.project} />;
 }

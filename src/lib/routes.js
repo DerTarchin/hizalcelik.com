@@ -40,6 +40,12 @@ export async function loadRoute(match) {
 /** The same, right away, or undefined if it hasn't been downloaded yet. */
 export const loadedRoute = (match) => loaded.get(keyOf(match));
 
+/** Downloads a page ahead of time. If that fails, it's simply downloaded when it's opened. */
+export function prefetchRoute(pathname) {
+  const match = matchRoute(pathname);
+  if (match) loadRoute(match).catch(() => {});
+}
+
 export const allRoutes = () => [
   { page: 'home' },
   ...STANDALONE.map((page) => ({ page })),

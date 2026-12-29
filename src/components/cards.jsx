@@ -46,6 +46,37 @@ export function TextCard({ textId, children, ...rest }) {
   );
 }
 
+const LINES_PER_BLOCK = 40;
+
+function CodeBlock({ lines }) {
+  const text = lines.join('\n') + '\n';
+  // A skippable block cuts off what sticks out, and very long words can stick out on phones.
+  const canSkip = !/\S{50}/.test(text);
+  return (
+    <span className={canSkip ? 'skippable' : undefined} style={{ containIntrinsicHeight: `auto ${lines.length}lh` }}>
+      {text}
+    </span>
+  );
+}
+
+/** Laying out thousands of lines at once would freeze the page, so long code is cut into blocks. */
+function Code({ text }) {
+  const lines = text.split('\n');
+  if (lines.length <= LINES_PER_BLOCK * 2) return <code>{text}</code>;
+  // The line breaks around <code> already make the blank first and last lines.
+  lines.shift();
+  lines.pop();
+  const blocks = [];
+  for (let i = 0; i < lines.length; i += LINES_PER_BLOCK) blocks.push(lines.slice(i, i + LINES_PER_BLOCK));
+  return (
+    <code className="long">
+      {blocks.map((block, i) => (
+        <CodeBlock key={i} lines={block} />
+      ))}
+    </code>
+  );
+}
+
 /**
  * A scrollable code sample. Keep the code in a .txt file next to the page and import it
  * with "?raw". `source` is the line underneath, e.g. <>plot.pde (<a href="…">source</a>)</>.
@@ -57,7 +88,7 @@ export function CodeCard({ code, source, title, subtitle, className, ...rest }) 
       <div className="code-window">
         <pre>
           {indent}
-          <code>{`\n${code}${indent}`}</code>
+          <Code text={`\n${code}${indent}`} />
           {`\n${source ? indent : ' '.repeat(20)}`}
           {source && <div className="srclink">{source}</div>}
           {source && `\n${' '.repeat(20)}`}

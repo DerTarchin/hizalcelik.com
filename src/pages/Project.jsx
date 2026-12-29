@@ -4,7 +4,6 @@ import { Lightbox } from '@/components/Lightbox';
 import { Page } from '@/components/Page';
 import { ProjectContext } from '@/components/ProjectContext';
 import { ProjectHeader } from '@/components/ProjectHeader';
-import { loadVisible } from '@/lib/lazy';
 import { openLightboxFromUrl } from '@/lib/lightbox';
 
 /** Every project page: header, content from src/projects/<id>/index.jsx, footer tags. */
@@ -13,9 +12,6 @@ export default function Project({ project, overlay }) {
 
   useEffect(() => {
     openLightboxFromUrl();
-    loadVisible();
-    const timer = setTimeout(loadVisible, 50);
-    return () => clearTimeout(timer);
   }, []);
 
   const context = useMemo(() => ({ ...project, overlay }), [project, overlay]);
