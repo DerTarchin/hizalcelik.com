@@ -86,7 +86,7 @@ export default function Content() {
         source={
           <>
             Thousand_Lines.pde (
-            <a target="_blank" href="/assets/media/indie/lines/Thousand_Lines.pde">
+            <a target="_blank" href="/assets/media/indie/lines/Thousand_lines.pde">
               source
             </a>
             )

@@ -61,7 +61,7 @@ export default function Content() {
           'coruscant_underworld_8.jpg',
           'coruscant_underworld_9.jpg',
           'coruscant_underworld_10.jpg',
-          'coruscant_underworld_11.jpg',
+          'coruscant_underworld_11.JPG',
         ]}
         textFirst
       >

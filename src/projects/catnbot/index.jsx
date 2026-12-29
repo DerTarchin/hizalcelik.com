@@ -19,7 +19,7 @@ export default function Content() {
         times.
       </p>
       <Vimeo id="253096260" autoplay muted spaced style={{ paddingBottom: '62.5%' }} />
-      <ImageCard image="storyboard.jpg" right>
+      <ImageCard image="storyboard.JPG" right>
         <h3>Storyboard</h3>
         <p>
           The story is told through the form of <a href="#cutscenes">cutscenes</a>.

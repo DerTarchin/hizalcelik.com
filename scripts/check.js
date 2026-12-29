@@ -6,7 +6,14 @@ import { directoryFile, mediaDir, projectDir, readJson, root } from './lib.js';
 const errors = [];
 const warnings = [];
 const directory = readJson(directoryFile);
-const media = (...parts) => fs.existsSync(path.join(mediaDir, ...parts));
+// Like fs.existsSync, but "a.JPG" isn't "a.jpg". Macs don't care, the live site does.
+const folders = new Map();
+function exists(file) {
+  const folder = path.dirname(file);
+  if (!folders.has(folder)) folders.set(folder, new Set(fs.existsSync(folder) ? fs.readdirSync(folder) : []));
+  return folders.get(folder).has(path.basename(file)) && (folder === root || exists(folder));
+}
+const media = (...parts) => exists(path.join(mediaDir, ...parts));
 const featured = new Set(Object.values(directory.gallery).flatMap((list) => list.split(', ')));
 const ids = fs.readdirSync(path.join(root, 'src/projects')).filter((id) => fs.existsSync(path.join(projectDir(id), 'index.jsx')));
 
@@ -54,7 +61,7 @@ for (const id of ids) {
     if (!anchors.has(target)) warnings.push(`${at}: <ImageLink image="${target}"> points to no image`);
   }
   for (const [, file] of source.matchAll(/["'](\/(?:assets|photodata)\/[^"'?#]+)["'?#]/g)) {
-    if (!fs.existsSync(path.join(root, 'public', decodeURIComponent(file)))) warnings.push(`${at}: ${file} doesn't exist`);
+    if (!exists(path.join(root, 'public', decodeURIComponent(file)))) warnings.push(`${at}: ${file} doesn't exist`);
   }
 }
 
