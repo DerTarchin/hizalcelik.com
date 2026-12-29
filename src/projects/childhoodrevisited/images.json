@@ -1,0 +1,22 @@
+{
+  "boat.jpg": {"size": "2000x1333"},
+  "boat_orig.jpg": {"size": "2000x1333"},
+  "cake.jpg": {"size": "2000x1333"},
+  "cake_orig.jpg": {"size": "2000x1333"},
+  "chicken.jpg": {"size": "1333x2000"},
+  "chicken_orig.jpg": {"size": "1333x2000"},
+  "dino.jpg": {"size": "1333x2000"},
+  "dino_orig.jpg": {"size": "1333x2000"},
+  "dollhouse.jpg": {"size": "2000x1333"},
+  "dollhouse_orig.jpg": {"size": "2000x1333"},
+  "fence.jpg": {"size": "1333x2000"},
+  "fence_orig.jpg": {"size": "1333x2000"},
+  "floor.jpg": {"size": "2000x1333"},
+  "floor_orig.jpg": {"size": "2000x1333"},
+  "merry.jpg": {"size": "2000x1333"},
+  "merry_orig.jpg": {"size": "2000x1333"},
+  "studio.jpg": {"size": "1333x2000"},
+  "studio_orig.jpg": {"size": "1333x2000"},
+  "toys.jpg": {"size": "2000x1333"},
+  "toys_orig.jpg": {"size": "2000x1333"}
+}

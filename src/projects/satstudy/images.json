@@ -1,0 +1,4 @@
+{
+  "color.jpg": {"size": "2000x1500", "title": "Full color screengrab"},
+  "bw.jpg": {"size": "2000x1500", "title": "Full color screengrab converted to black and white to show the range in value (grays)"}
+}

@@ -1,0 +1,6 @@
+/* Order matters: later files override earlier ones. */
+@import './normalize.min.css';
+@import './photoswipe.min.css';
+@import './animations.css';
+@import './main.css';
+@import './indie.css';

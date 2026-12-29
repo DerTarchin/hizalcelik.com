@@ -1,0 +1,153 @@
+import { categories, gallery, works } from './directory';
+
+const ABBREVIATIONS = {
+  js: 'javascript',
+  ai: 'a.i.',
+  ml: 'machine learning',
+  hci: 'human-computer interaction',
+  hri: 'human-robot interaction',
+  cgi: 'computationally generated image',
+  rc: 'remote controlled',
+  'pro.': 'professional',
+  'misc.': 'miscellaneous',
+  'sci-fi': 'science fiction',
+  'ui-ux': 'user interface / experience',
+  ui: 'user interface',
+  ux: 'user experience',
+  'science fiction': 'sci-fi',
+  ems: 'electronic media studio',
+  'ems:': 'electronic media studio:',
+  datavis: 'data visualization',
+  excap: 'experimental capture',
+};
+const COLLEGE_TAGS = ['course', 'academic', 'college', 'coursework', 'classwork', 'assignment'];
+
+const expand = (text) =>
+  text
+    .split(' ')
+    .map((word) => (Object.hasOwn(ABBREVIATIONS, word) ? ABBREVIATIONS[word] : word))
+    .join(' ');
+
+const fullYear = (year) => (parseInt(year, 10) < 100 ? parseInt(year, 10) + 2000 : parseInt(year, 10));
+
+/** 2016 -> [2016]; "2011,2015" -> [2011, 2015]; "2014-16" -> [2014, 2015, 2016] */
+function parseYears(year) {
+  return String(year)
+    .split(/[/s ,]+/)
+    .flatMap((part) => {
+      const [from, to = from] = part.split('-').map(fullYear);
+      return Array.from({ length: to - from + 1 }, (_, i) => from + i);
+    });
+}
+
+/**
+ * @returns tiles        one per project, or one per item for projects with a "group"
+ *          tags         Map of searchable tag -> tiles
+ *          suggestions  the tags offered by autocomplete
+ *          tileTags     Map of tile key -> { tile, tags }, for "a + b" searches
+ */
+function buildIndex() {
+  const tiles = [];
+  const tags = new Map();
+  const hiddenTags = new Map(); // searchable, but not suggested
+  const tileTags = new Map();
+  const addTo = (map, tag, tile) => map.has(tag) ? map.get(tag).push(tile) : map.set(tag, [tile]);
+
+  function addTile(data, workTags) {
+    const parent = works[data.group_id];
+    const tile = {
+      ...data,
+      info: data.info ?? parent?.info,
+      doodle: !!(data.doodle || parent?.doodle),
+      key: tiles.length,
+    };
+    tiles.push(tile);
+
+    const id = parent ? data.title : data.id;
+    const addTag = (tag) => {
+      addTo(tags, tag, tile);
+      if (!tileTags.has(id)) tileTags.set(id, { tile, tags: [id] });
+      const entry = tileTags.get(id);
+      if (!entry.tags.includes(tag)) entry.tags.push(tag);
+    };
+
+    const title = data.title.toLowerCase();
+    addTag(title);
+    if (expand(title) !== title) addTag(expand(title));
+    parseYears(data.year).forEach((year) => addTo(hiddenTags, String(year), tile));
+    workTags.forEach((tag) => addTag(tag.toLowerCase()));
+
+    const workId = (data.group_id || data.id).toLowerCase();
+    addTo(hiddenTags, workId, tile);
+    if (data.doodle) {
+      addTo(hiddenTags, 'doodle', tile);
+      addTo(hiddenTags, 'creative experiment', tile);
+    }
+    if (parent) {
+      for (const category of categories) {
+        for (const id of gallery[category]) if (id.includes(workId)) addTag(works[workId].title.toLowerCase());
+      }
+    }
+  }
+
+  for (const work of Object.values(works)) {
+    if (work.dirignore) continue;
+    const workTags = [work.tags, work.meta].filter(Boolean).flatMap((list) => list.split(', '));
+    const courses = work.course ? [work.course] : work.courses;
+    if (courses) workTags.push(...courses, ...COLLEGE_TAGS);
+    // Spelled-out versions of abbreviated tags. (The list grows while looping, on purpose.)
+    for (const tag of workTags) {
+      const expanded = expand(tag.toLowerCase());
+      if (expanded !== tag.toLowerCase() && !workTags.includes(expanded)) workTags.push(expanded);
+    }
+    for (const item of work.group ?? [work]) addTile(item, workTags);
+  }
+
+  const suggestions = [...tags.keys()].sort();
+  for (const [tag, list] of hiddenTags) tags.set(tag, list);
+  return { tiles, tags, suggestions, tileTags };
+}
+
+export const { tiles, tags, suggestions, tileTags } = buildIndex();
+
+/** "quoted" text must match the whole tag, anything else just part of it. */
+const matches = (tag, text) => (text.includes('"') ? tag === text.slice(1, -1) : tag.includes(text));
+
+export const everything = { query: '', tags: [], tiles };
+
+/**
+ * Runs a search: commas mean "or", plus signs mean "and".
+ * @param previous  the last result; typing on narrows that one down
+ */
+export function search(query, previous = everything) {
+  if (query === previous.query) return previous;
+  if (query === '') return everything;
+
+  const found = new Set();
+  const matched = [];
+  const add = (tag) => {
+    matched.push(tag);
+    tags.get(tag).forEach((tile) => found.add(tile));
+  };
+
+  const narrows =
+    query.length > previous.query.length &&
+    previous.query.length > 1 &&
+    query.startsWith(previous.query) &&
+    !/[,+]/.test(query);
+  if (narrows) {
+    previous.tags.filter((tag) => tag.includes(query)).forEach(add);
+    return { query, tags: matched, tiles: [...found] };
+  }
+
+  const alternatives = query.split(',').map((part) => part.split('+').map((s) => s.trim()).filter(Boolean));
+  const single = alternatives.filter((terms) => terms.length === 1).map(([term]) => term);
+  const combined = alternatives.filter((terms) => terms.length > 1);
+  for (const tag of tags.keys()) if (single.some((term) => matches(tag, term))) add(tag);
+  for (const terms of combined) {
+    for (const entry of tileTags.values()) {
+      if (terms.every((term) => entry.tags.some((tag) => matches(tag, term)))) found.add(entry.tile);
+    }
+  }
+  return { query, tags: matched, tiles: [...found] };
+}

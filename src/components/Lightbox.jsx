@@ -1,0 +1,37 @@
+/** Empty shell that PhotoSwipe fills in. One per page, see src/lib/lightbox.js. */
+export function Lightbox() {
+  return (
+    <div className="pswp" tabIndex="-1" role="dialog" aria-hidden="true" suppressHydrationWarning>
+      <div className="pswp__bg" />
+      <div className="pswp__scroll-wrap">
+        <div className="pswp__container">
+          <div className="pswp__item" />
+          <div className="pswp__item" />
+          <div className="pswp__item" />
+        </div>
+        <div className="pswp__ui pswp__ui--hidden">
+          <div className="pswp__top-bar">
+            <div className="pswp__counter" />
+            <button className="pswp__button pswp__button--close" title="Close (Esc)" />
+            <button className="pswp__button pswp__button--fs" title="Toggle fullscreen" />
+            <button className="pswp__button pswp__button--zoom" title="Zoom in/out" />
+            <div className="pswp__preloader">
+              <div className="pswp__preloader__icn">
+                <div className="pswp__preloader__cut">
+                  <div className="pswp__preloader__donut" />
+                </div>
+              </div>
+            </div>
+          </div>
+          <button className="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+             </button>
+          <button className="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+             </button>
+          <div className="pswp__caption">
+            <div className="pswp__caption__center" />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

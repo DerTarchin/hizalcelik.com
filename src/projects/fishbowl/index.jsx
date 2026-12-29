@@ -1,0 +1,31 @@
+import { GalleryCard, Vimeo, YouTube } from '@/components';
+
+export default function Content() {
+  return (
+    <>
+      <Vimeo id="250009027" />
+      <p>
+        This animated short film tells the story of lonely little fish suddenly discovering a worldwide
+        network of dimensional portals, allowing it to travel between fishbowls around the world. This was
+        created as a final project, with the purpose of demonstrating various techniques and technical aspects
+        we learned throughout the semester.
+      </p>
+      <p className="sub">
+        This project was created by <a href="https://www.emilyzhou.space/" target="_blank">
+          Emily Zhou
+        </a>
+        , <a href="https://www.vidyavinnakota.com/" target="_blank">
+          Vidya Vinnakota
+        </a>
+        , <a href="https://keithmaverick.com/#/">Keith Yeung</a>, <a href="https://www.stkuo.com/" target="_blank">
+          Ariel Kuo
+        </a> and myself.
+      </p>
+      <GalleryCard images={['fish1.jpg', 'fish2.jpg', 'fish3.jpg']} textFirst>
+        <h3>Character Design</h3>
+      </GalleryCard>
+      <h2 className="spaced">Making Of</h2>
+      <YouTube id="bX4GBNSvemQ" style={{ marginTop: '20px' }} />
+    </>
+  );
+}

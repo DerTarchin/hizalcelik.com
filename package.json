@@ -1,0 +1,26 @@
+{
+  "name": "hizalcelik.com",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .prerender && node scripts/prerender.js",
+    "preview": "vite preview",
+    "new": "node scripts/new-project.js",
+    "images": "node scripts/images.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "blazy": "^1.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "sharp": "^0.35.6",
+    "vite": "^6.4.6"
+  }
+}

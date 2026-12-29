@@ -1,0 +1,76 @@
+import { projectDescription } from './project-meta';
+
+const NAME = 'Hızal Çelik';
+const SITE = 'http://hizalcelik.com';
+
+const PAGES = {
+  home: {
+    path: '/',
+    title: `${NAME} - Developer, Designer, Artist`,
+    description: 'His portfolio, projects, blog and more!',
+  },
+  search: { title: `All Works | ${NAME}`, description: 'Complete list of his projects and works.' },
+  about: { title: `About | ${NAME}`, description: `About ${NAME}` },
+  dump: {
+    title: `Creative Dump | ${NAME}`,
+    description: `Ideas, unfinished projects, and little bursts of imagination by ${NAME}`,
+  },
+  comingsoon: { title: `Coming Soon! | ${NAME}`, description: 'Work will be added soon...' },
+};
+
+/** Everything page-specific that belongs in <head>, for any route. */
+export function headFor({ page, project }) {
+  if (page !== 'project') {
+    const { path = `/${page}/`, title, description } = PAGES[page];
+    return { title, ogTitle: title, description, url: SITE + path, notranslate: page === 'home' || page === 'search' };
+  }
+  const { id, work } = project;
+  const heading = work.page.title ?? work.page.heading ?? work.title;
+  return {
+    title: `${heading} | ${NAME}`,
+    ogTitle: work.page.ogTitle ?? `${heading} | ${NAME}`,
+    description: projectDescription(work, NAME),
+    url: `${SITE}/${id}/`,
+  };
+}
+
+const escape = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+
+/** The same tags as HTML, for the prerendered pages. */
+export function headHtml(route) {
+  const { title, ogTitle, url, description, notranslate } = headFor(route);
+  return [
+    `<title>${escape(title)}</title>`,
+    `<meta property="og:title" content="${escape(ogTitle)}">`,
+    `<meta property="og:url" content="${escape(url)}">`,
+    `<meta name="description" content="${escape(description)}">`,
+    `<meta property="og:description" content="${escape(description)}">`,
+    ...(notranslate ? ['<meta name="google" content="notranslate">'] : []),
+  ].join('\n    ');
+}
+
+/** Keeps <head>, <html> and <body> in step when navigating without a page load. */
+export function applyHead(route) {
+  const { title, ogTitle, url, description, notranslate } = headFor(route);
+  const set = (attribute, name, content) => {
+    let tag = document.head.querySelector(`meta[${attribute}="${name}"]`);
+    if (content === undefined) return tag?.remove();
+    if (!tag) {
+      tag = document.createElement('meta');
+      tag.setAttribute(attribute, name);
+      document.head.append(tag);
+    }
+    tag.setAttribute('content', content);
+  };
+  document.title = title;
+  set('property', 'og:title', ogTitle);
+  set('property', 'og:url', url);
+  set('name', 'description', description);
+  set('property', 'og:description', description);
+  set('name', 'google', notranslate ? 'notranslate' : undefined);
+  document.documentElement.dataset.page = dataPage(route);
+  document.body.className = bodyClass(route);
+}
+
+export const bodyClass = ({ page }) => (page === 'home' ? 'isHome' : 'dark indie');
+export const dataPage = ({ page, project }) => (page === 'home' ? 'gallery' : (project?.id ?? page));

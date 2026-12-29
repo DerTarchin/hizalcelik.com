@@ -1,0 +1,2741 @@
+{
+    "work": {
+        "1337": {
+            "title": "1337",
+            "info": "Interactive PowerPoint game about cybersecurity.",
+            "year": 2016,
+            "tags": "PowerPoint, interactive, game design, art",
+            "meta": "cybersecurity",
+            "course": "60-201 | Concept Studio II: Space & Time",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Microsoft PowerPoint](https://products.office.com/en-us/powerpoint)",
+                        "course": "[Concept Studio: Time and Space](/assets/media/indie/about/f16_concept.pdf)"
+                    }
+                ]
+            }
+        },
+        "pro-portrait": {
+            "dirignore": 1,
+            "title": "Professional Portrait Photography",
+            "year": "2014-19",
+            "style": 2,
+            "url": "http://photography.hizalcelik.com/tagged/portrait",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "pro-portrait1.jpg",
+                "pro-portrait3.jpg",
+                "pro-portrait2.jpg"
+            ]
+        },
+        "pro-event": {
+            "dirignore": 1,
+            "title": "Professional Event Photography",
+            "year": "2012-19",
+            "style": 1,
+            "url": "http://photography.hizalcelik.com/tagged/event",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "pro-event1.jpg",
+                "pro-event2.jpg",
+                "pro-event3.jpg"
+            ]
+        },
+        "pro-wedding": {
+            "dirignore": 1,
+            "title": "Professional Wedding Photography",
+            "year": "2012-19",
+            "style": 2,
+            "url": "http://photography.hizalcelik.com/tagged/wedding",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "pro-wedding3.jpg",
+                "pro-wedding2.jpg",
+                "pro-wedding1.jpg"
+            ]
+        },
+        "pro-sports": {
+            "dirignore": 1,
+            "title": "Professional Sports Photography",
+            "year": "2012-19",
+            "style": 4,
+            "url": "http://photography.hizalcelik.com/tagged/professional",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "pro-sports1.jpg",
+                "pro-sports2.jpg",
+                "pro-sports3.jpg"
+            ]
+        },
+        "pro-misc": {
+            "dirignore": 1,
+            "title": "General Professional Photography",
+            "year": "2012-19",
+            "style": 1,
+            "url": "http://photography.hizalcelik.com/tagged/professional",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "pro-misc1.jpg",
+                "pro-misc2.jpg",
+                "pro-misc3.jpg"
+            ]
+        },
+        "photo-people": {
+            "dirignore": 1,
+            "title": "People",
+            "info": "Portrait and street photography",
+            "year": "2013-19",
+            "style": 4,
+            "url": "http://photography.hizalcelik.com/tagged/people",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "photo-people2.jpg",
+                "photo-people1.jpg",
+                "photo-people3.jpg"
+            ]
+        },
+        "photo-place": {
+            "dirignore": 1,
+            "title": "Places",
+            "info": "Street and landscape photography",
+            "year": "2013-19",
+            "style": 3,
+            "url": "http://photography.hizalcelik.com/tagged/places",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "photo-place1.jpg",
+                "photo-place2.jpg",
+                "photo-place3.jpg"
+            ]
+        },
+        "photo-misc": {
+            "dirignore": 1,
+            "title": "General Photography",
+            "year": "2013-19",
+            "style": 2,
+            "url": "http://photography.hizalcelik.com/tagged/personal",
+            "btn": "View Photos",
+            "tags": "photography",
+            "img": [
+                "photo-misc1.jpg",
+                "photo-misc3.jpg",
+                "photo-misc2.jpg"
+            ]
+        },
+        "galleryend-code": {
+            "dirignore": 1,
+            "style": 5,
+            "url": "/search?k=code/",
+            "btn": "See all code projects",
+            "img": [
+                "endcode1.jpg",
+                "endcode2.jpg",
+                "endcode3.jpg",
+                "endcode4.jpg",
+                "endcode5.jpg",
+                "endcode6.jpg"
+            ]
+        },
+        "galleryend-design": {
+            "dirignore": 1,
+            "style": 5,
+            "url": "/search?k=design/",
+            "btn": "See all design projects",
+            "img": [
+                "enddesign1.jpg",
+                "enddesign2.jpg",
+                "enddesign3.jpg",
+                "enddesign4.jpg",
+                "enddesign5.jpg",
+                "enddesign6.jpg"
+            ]
+        },
+        "galleryend-art": {
+            "dirignore": 1,
+            "style": 5,
+            "url": "/search?k=art/",
+            "btn": "See all artworks",
+            "img": [
+                "endart1.jpg",
+                "endart2.jpg",
+                "endart3.jpg",
+                "endart4.jpg",
+                "endart5.jpg",
+                "endart6.jpg"
+            ]
+        },
+        "galleryend-video": {
+            "dirignore": 1,
+            "style": 5,
+            "url": "/search?k=video/",
+            "btn": "See all video projects",
+            "img": [
+                "endvideo1.jpg",
+                "endvideo2.jpg",
+                "endvideo3.jpg",
+                "endvideo4.jpg",
+                "endvideo5.jpg",
+                "endvideo6.jpg"
+            ]
+        },
+        "galleryend-photo": {
+            "dirignore": 1,
+            "style": 5,
+            "url": "https://dertarchin.deviantart.com/gallery/",
+            "btn": "View more photography",
+            "img": [
+                "endphoto1.jpg",
+                "endphoto2.jpg",
+                "endphoto3.jpg",
+                "endphoto4.jpg",
+                "endphoto5.jpg",
+                "endphoto6.jpg"
+            ]
+        },
+        "singularity": {
+            "title": "Singularity",
+            "info": "Fractal-generated sci-fi music video for De Lirium's Order.",
+            "year": 2019,
+            "style": 4,
+            "btn": "View Project",
+            "tags": "CGI, fractal, After Effects, 3D animation, art, video",
+            "meta": "commission work, music video, Photoshop, sci-fi, short film, animation",
+            "img": [
+                "singularity1.jpg",
+                "singularity3.jpg",
+                "singularity2.jpg"
+            ],
+            "page": {
+                "subtitle": "Fractal-generated sci-fi music video for *De Lirium's Order*.",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2019"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Mandelbulb 3D](http://mandelbulb.com/), [Premiere Pro](https://www.adobe.com/products/premiere.html), [After Effects](https://www.adobe.com/products/aftereffects.html), [Photoshop](https://www.adobe.com/products/photoshop.html)",
+                        "client": "[De Lirium's Order](https://www.deliriumsorder.net/)"
+                    }
+                ]
+            }
+        },
+        "endless": {
+            "title": "Endless",
+            "info": "Fractal-generated sci-fi short film.",
+            "year": 2017,
+            "style": 2,
+            "btn": "View Project",
+            "tags": "CGI, fractal, 3D animation, art, video",
+            "meta": "short film, music video, animation",
+            "img": [
+                "endless1.jpg",
+                "endless2.jpg",
+                "endless3.jpg"
+            ],
+            "thumb_vid": 1,
+            "course": "60-417 | Experimental Science Fiction (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Mandelbulb 3D](http://mandelbulb.com/), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Experimental Science Fiction](/assets/media/indie/about/f17_scifi.pdf)"
+                    }
+                ]
+            }
+        },
+        "thoughts": {
+            "title": "Thinking Mind",
+            "info": "Sound-sensitive particle system representing thoughts.",
+            "year": 2015,
+            "style": 1,
+            "btn": "View Project",
+            "tags": "Processing, interactive, generative, new media, code, art",
+            "meta": "synapses, CGI, thought process, Java",
+            "img": [
+                "thoughts2.jpg",
+                "thoughts1.jpg",
+                "thoughts3.jpg"
+            ],
+            "thumb_vid": 1,
+            "course": "60-101 | Concept Studio I: Self & the Human Being",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "Course": "[Concept Studio I: Self and the Human Being](http://coursecatalog.web.cmu.edu/collegeoffinearts/schoolofart/courses/)"
+                    }
+                ]
+            }
+        },
+        "clock": {
+            "title": "Clock Clock",
+            "info": "Group of analog clocks creating a single digital time display.",
+            "year": 2014,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "Processing, new media, interactive, art, code",
+            "meta": "analog, CGI, Java",
+            "img": [
+                "clock1.jpg",
+                "clock2.jpg",
+                "clock3.jpg"
+            ],
+            "thumb_vid": 1,
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "Group of analog clocks creating a single digital time display, by Hızal Çelik."
+            }
+        },
+        "oil": {
+            "title": "Oil paintings",
+            "info": "Oil on canvas.",
+            "year": "2011,2015",
+            "style": 4,
+            "btn": "View Collection",
+            "tags": "oil, painting, art",
+            "meta": "high school",
+            "course": "60-250 | 2D Media: Painting (Studio)",
+            "img": [
+                "oil1.jpg",
+                "oil2.jpg",
+                "oil3.jpg"
+            ],
+            "group": [
+                {
+                    "title": "Self Portrait",
+                    "year": 2015,
+                    "thumb": "selfportrait.jpg"
+                },
+                {
+                    "title": "Dress",
+                    "year": 2015,
+                    "thumb": "dress.jpg"
+                },
+                {
+                    "title": "Uncanny",
+                    "year": 2015,
+                    "thumb": "uncanny.jpg"
+                },
+                {
+                    "title": "Flight",
+                    "year": 2015,
+                    "thumb": "flight.jpg"
+                },
+                {
+                    "title": "Lily",
+                    "year": 2011,
+                    "thumb": "lily.jpg"
+                },
+                {
+                    "title": "Poly",
+                    "year": 2015,
+                    "thumb": "poly.jpg"
+                },
+                {
+                    "title": "Wave",
+                    "year": 2011,
+                    "thumb": "wave.jpg"
+                },
+                {
+                    "title": "Physical Painting Series",
+                    "year": 2015,
+                    "thumb": "rocks.jpg"
+                }
+            ],
+            "page": {
+                "heading": "Oil Paintings",
+                "subtitle": null,
+                "description": "Oil paintings by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "years": [
+                            "2011",
+                            "2015"
+                        ]
+                    },
+                    {
+                        "courses": "[Summer painting program (Princeton Academy)](https://www.princetonacademy.org/student-life/summer), [2D Media Studio: Painting](/assets/media/indie/about/f15_painting.pdf)"
+                    }
+                ]
+            }
+        },
+        "city": {
+            "title": "PowerPoint City",
+            "info": "Digital painting made in PowerPoint with 45k shapes.",
+            "year": 2015,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "PowerPoint, 2D animation, video, art",
+            "meta": "looping, animation",
+            "img": [
+                "city1.jpg",
+                "city2.jpg",
+                "city3.jpg"
+            ],
+            "thumb_vid": 1,
+            "course": "60-101 | Concept Studio I: Self & the Human Being",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Microsoft PowerPoint](https://products.office.com/en-us/powerpoint)",
+                        "course": "[Concept Studio: Self and Human Being](http://coursecatalog.web.cmu.edu/collegeoffinearts/schoolofart/courses/)"
+                    }
+                ]
+            }
+        },
+        "inverse": {
+            "title": "Inverse",
+            "info": "A handpainted digital animation.",
+            "year": 2015,
+            "style": 2,
+            "btn": "View Project",
+            "tags": "Photoshop, 2D animation, painting, art, video",
+            "meta": "looping, ink, animation",
+            "img": [
+                "inverse1.jpg",
+                "inverse2.jpg",
+                "inverse3.jpg"
+            ],
+            "course": "60-160 | 2D Media: Imaging (Studio)",
+            "page": {
+                "description": "A handpainted digital animation by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation"
+                        ],
+                        "date": [
+                            "Spring 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html), [After Effects](http://www.adobe.com/products/aftereffects.html)",
+                        "course": "[2D Media Studio: Imaging](/assets/media/indie/about/s15_imaging.pdf)"
+                    }
+                ]
+            }
+        },
+        "time": {
+            "title": "Time",
+            "info": "Ink series and interactive PowerPoint animation.",
+            "year": "2015-16",
+            "style": 1,
+            "btn": "View Projects",
+            "tags": "PowerPoint, illustration, 2D animation, interactive, art, video",
+            "meta": "ink, series, drawing, animation",
+            "img": [
+                "time1.jpg",
+                "time2.jpg",
+                "time3.jpg"
+            ],
+            "group": [
+                {
+                    "title": "Time",
+                    "year": 2015,
+                    "thumb": "time.jpg"
+                },
+                {
+                    "title": "Time, Interactive",
+                    "year": 2016,
+                    "thumb_vid": "time_ppt.mp4",
+                    "thumb": "time_ppt.jpg"
+                }
+            ],
+            "courses": [
+                "60-160 | 2D Media: Imaging (Studio)",
+                "60-427 | Digital Storytelling and Resistance (Studio)"
+            ],
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation"
+                        ],
+                        "date": [
+                            "Spring 2015",
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Microsoft PowerPoint](https://products.office.com/en-us/powerpoint)",
+                        "courses": "[2D Media Studio: Imaging](/assets/media/indie/about/s15_imaging.pdf), [Digital Storytelling and Resistance](http://www.washkocourses.com/classes/digital-storytelling/)"
+                    }
+                ]
+            }
+        },
+        "graphite": {
+            "title": "Graphite renderings",
+            "info": "Graphite on paper.",
+            "year": 2014,
+            "style": 4,
+            "btn": "View Collection",
+            "tags": "graphite, illustration, art",
+            "meta": "drawing, still-life",
+            "course": "60-150 | 2D Media: Drawing (Studio)",
+            "img": [
+                "graphite1.jpg",
+                "graphite2.jpg",
+                "graphite3.jpg"
+            ],
+            "group": [
+                {
+                    "title": "Shoe",
+                    "year": 2014,
+                    "thumb": "shoe.jpg"
+                },
+                {
+                    "title": "Cola",
+                    "year": 2014,
+                    "thumb": "cola.jpg"
+                },
+                {
+                    "title": "Milkshake",
+                    "year": 2014,
+                    "thumb": "milkshake.jpg"
+                },
+                {
+                    "title": "Antique Car",
+                    "year": 2014,
+                    "thumb": "car.jpg"
+                }
+            ],
+            "page": {
+                "heading": "Graphite Renderings",
+                "title": "Graphite Drawings",
+                "subtitle": null,
+                "description": "Graphite drawings by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "course": "[2D Media Studio: Drawing](/assets/media/indie/about/f14_drawing.pdf)"
+                    }
+                ]
+            }
+        },
+        "yearone": {
+            "title": "Year One",
+            "info": "A beautiful generative data-vis book of text conversations.",
+            "year": 2016,
+            "style": 2,
+            "btn": "View Project",
+            "tags": "Python, bash, Processing, data-vis, new media, generative, art, code, design",
+            "meta": "data visualization, Basil.js, Basil.js, CGI, Java, JS",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "img": [
+                "yearone1.jpg",
+                "yearone2.jpg",
+                "yearone3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), Python, [basil.js](http://basiljs.ch/about/), bash script, [Photoshop](http://www.adobe.com/products/photoshop.html), [InDesign](https://www.adobe.com/products/indesign.html), [Lulu publishing](https://www.lulu.com/)",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ]
+            }
+        },
+        "charcoal": {
+            "title": "Charcoal drawings",
+            "info": "Charcoal on paper.",
+            "year": "2011,2014",
+            "style": 4,
+            "btn": "View Collection",
+            "tags": "illustration, art",
+            "meta": "high school, drawing, drawing, charcoal",
+            "course": "60-150 | 2D Media: Drawing (Studio)",
+            "img": [
+                "charcoal1.jpg",
+                "charcoal2.jpg",
+                "charcoal3.jpg"
+            ],
+            "group": [
+                {
+                    "title": "Faces 01",
+                    "year": 2011,
+                    "thumb": "faces1.jpg"
+                },
+                {
+                    "title": "Faces 02",
+                    "year": 2011,
+                    "thumb": "faces2.jpg"
+                },
+                {
+                    "title": "Charcoal Studies",
+                    "year": 2014,
+                    "thumb": "charcoalstudies.jpg"
+                },
+                {
+                    "title": "Charcoal Studies",
+                    "year": 2014,
+                    "thumb": "charcoalstudies2.jpg",
+                    "doodle": 1
+                }
+            ],
+            "page": {
+                "heading": "Charcoal Drawings",
+                "subtitle": null,
+                "description": "Charcoal drawings by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "dates": [
+                            "2011",
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "course - 2014": "[2D Media Studio: Drawing](/assets/media/indie/about/f14_drawing.pdf)"
+                    }
+                ]
+            }
+        },
+        "watchbot": {
+            "title": "WatchBot",
+            "info": "Experimental performances conducted with a remote control car.",
+            "year": 2016,
+            "tags": "RC car, art, video",
+            "meta": "Slash 4x4, public art, HCI, experimental performance, contextual, surveillance, social experiment",
+            "course": "60-280 | Intro to Contextual Practice (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "Modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate)",
+                        "course": "[Intro to Contextual Practice](http://cp.art.cmu.edu/)"
+                    }
+                ],
+                "description": "Experimental performances conducted with a remote control car, by Hızal Çelik."
+            }
+        },
+        "piper": {
+            "title": "Pied Piper of Hamelin",
+            "info": "A stylized 2D animated folktale. (Unfinished)",
+            "year": 2015,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "Photoshop, After Effects, 2D animation, art, video",
+            "meta": "animation, short film",
+            "course": "60-110 | Electronic Media: Moving Image (Studio)",
+            "img": [
+                "piper1.jpg",
+                "piper2.jpg",
+                "piper3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "description": "A stylized 2D animated folktale, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[After Effects](http://www.adobe.com/products/aftereffects.html), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Electronic Media: Moving Image](https://www.youtube.com/channel/UCkMdFwPQpj2gcwxBo0tcUxQ/videos)"
+                    }
+                ]
+            }
+        },
+        "bose": {
+            "title": "Wrong Sounds",
+            "info": "Mock Bose ad as a found-footage remix project.",
+            "year": 2015,
+            "style": 1,
+            "btn": "Watch Video",
+            "tags": "found-footage, remix, art, video",
+            "img": [
+                "bose1.jpg",
+                "bose2.jpg",
+                "bose3.jpg"
+            ],
+            "course": "60-110 | Electronic Media: Moving Image (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Electronic Media: Moving Image](https://www.youtube.com/channel/UCkMdFwPQpj2gcwxBo0tcUxQ/videos)"
+                    }
+                ]
+            }
+        },
+        "moonwalk": {
+            "title": "Moon Walk",
+            "info": "A simple lunar cycle.",
+            "year": 2016,
+            "style": 4,
+            "btn": "Watch Video",
+            "tags": "Maya, Vue xStream, 3D animation, 3D modeling, art, video",
+            "meta": "CGI, animation, looping",
+            "img": [
+                "moonwalk1.jpg",
+                "moonwalk2.jpg",
+                "moonwalk3.jpg"
+            ],
+            "thumb_vid": 1,
+            "course": "60-414 | Animation Art and Tech (Studio)",
+            "page": {
+                "description": "A simple lunar cycle by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Maya](https://www.autodesk.com/products/maya/overview), [Vue xStream](https://info.e-onsoftware.com/vue), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Animation Art and Tech](http://graphics.cs.cmu.edu/courses/AAT/aat_s16/)"
+                    }
+                ]
+            }
+        },
+        "action": {
+            "title": "Action",
+            "info": "Short action film. Director, D.P., editor.",
+            "year": 2016,
+            "style": 3,
+            "btn": "View Film",
+            "tags": "video",
+            "meta": "short film, live action",
+            "img": [
+                "action1.jpg",
+                "action2.jpg",
+                "action3.jpg"
+            ],
+            "course": "FM-315 | Technical Directing (Studio)",
+            "page": {
+                "subtitle": "Short action film made in 3 hours.",
+                "description": "Short action film by Hızal Çelik",
+                "flush": true,
+                "header": [
+                    {
+                        "category": [
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html), [Canon Rebel t4i](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/support-dslr/eos-rebel-t4i) with 50mm prime and 18-135mm lenses",
+                        "course": "[Technical Directing](/assets/media/indie/about/s16_techdir.pdf)"
+                    }
+                ]
+            }
+        },
+        "lego": {
+            "title": "Brickfilms",
+            "info": "LEGO stop-motion animations.",
+            "year": "2010-12, 2017",
+            "style": 2,
+            "url": "https://www.youtube.com/user/DerTarchin/videos",
+            "btn": "View Collection",
+            "tags": "animation, LEGO, video",
+            "meta": "brickfilm, stop-motion, short film",
+            "img": [
+                "lego1.jpg",
+                "lego2.jpg",
+                "lego3.jpg"
+            ],
+            "group": [
+                {
+                    "url": "https://www.youtube.com/watch?v=IdDuy7Iz3TI",
+                    "title": "What If...",
+                    "year": 2017,
+                    "thumb_vid": "legowhatif.mp4",
+                    "thumb": "legowhatif.jpg"
+                },
+                {
+                    "url": "https://www.youtube.com/watch?v=QQ5HnVMyiiQ",
+                    "title": "Le Mime",
+                    "year": 2011,
+                    "thumb": "legomime.jpg"
+                },
+                {
+                    "url": "https://www.youtube.com/watch?v=-XxvFD6Sfkk",
+                    "title": "Energy-X Ad",
+                    "year": 2011,
+                    "thumb_vid": "legoenergyx.mp4",
+                    "thumb": "legoenergyx.jpg"
+                }
+            ]
+        },
+        "sna": {
+            "title": "Social Network Analyzer",
+            "info": "A modular JAVA framework and visualizer library for common APIs.",
+            "year": 2015,
+            "style": 2,
+            "btn": "View Project",
+            "tags": "Java, JS, UI, UX, cs, design, code",
+            "meta": "front end",
+            "course": "15-214 | Principles of Software Construction",
+            "img": [
+                "sna1.jpg",
+                "sna2.jpg",
+                "sna3.jpg"
+            ],
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code",
+                            "[UI/UX Design](?design + \"ui\")"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "Java, Javascript, [Chart.js](http://www.chartjs.org/), various social network APIs",
+                        "Course": "[Principles of Software Construction](https://www.cs.cmu.edu/~charlie/courses/15-214/2015-fall/)"
+                    }
+                ]
+            }
+        },
+        "scrabble": {
+            "title": "Scrabble",
+            "info": "An intuitively designed experience for a desktop game.",
+            "year": 2015,
+            "style": 1,
+            "btn": "View Project",
+            "tags": "Java, UI, UX, game design, cs, code",
+            "meta": "back end, front end, full-stack",
+            "course": "15-214 | Principles of Software Construction",
+            "img": [
+                "scrabble1.jpg",
+                "scrabble2.jpg",
+                "scrabble3.jpg"
+            ],
+            "page": {
+                "title": "Java Scrabble",
+                "subtitle": "An intuitive experience for a desktop game.",
+                "description": "Java Scrabble game by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Code",
+                            "Game Design",
+                            "[UI/UX Design](?design + \"ui\")"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "Java, [Java Swing](https://en.wikipedia.org/wiki/Swing_(Java))",
+                        "course": "[Principles of Software Construction](https://www.cs.cmu.edu/~charlie/courses/15-214/2015-fall/)"
+                    }
+                ]
+            }
+        },
+        "graphicdesign": {
+            "title": "Graphic designs",
+            "info": "Miscellaneous graphic designs, posters, etc.",
+            "year": "2014-16",
+            "style": 4,
+            "btn": "View Collection",
+            "tags": "graphic design, design",
+            "meta": "professional work, poster, postcard, marketing",
+            "img": [
+                "graphicdesign1.jpg",
+                "graphicdesign2.jpg",
+                "graphicdesign3.jpg"
+            ],
+            "group": [
+                {
+                    "title": "Late Night",
+                    "year": 2016,
+                    "thumb": "latenight.jpg"
+                },
+                {
+                    "title": "PACE Events",
+                    "year": 2015,
+                    "thumb": "paceevents.jpg"
+                },
+                {
+                    "title": "RHD",
+                    "year": 2015,
+                    "thumb": "rhd.jpg"
+                },
+                {
+                    "title": "PACE Volunteer Fair",
+                    "year": 2015,
+                    "thumb": "pacevolunteer.jpg"
+                },
+                {
+                    "title": "PACE Stop Hunger Now",
+                    "year": 2015,
+                    "thumb": "pacehunger.jpg"
+                },
+                {
+                    "title": "FIRST Robotics Team Poster",
+                    "year": 2014,
+                    "thumb": "roboposter.jpg"
+                },
+                {
+                    "title": "PACE Apply",
+                    "year": 2015,
+                    "thumb": "paceapply.jpg"
+                },
+                {
+                    "title": "PTI, Inc Training Program",
+                    "year": 2014,
+                    "thumb": "pti.jpg"
+                }
+            ],
+            "page": {
+                "heading": "Graphic Designs",
+                "subtitle": null,
+                "description": "Graphic designs by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Graphic Design"
+                        ]
+                    },
+                    {
+                        "years": [
+                            "2014",
+                            "2015",
+                            "2016"
+                        ]
+                    }
+                ]
+            }
+        },
+        "albumart": {
+            "title": "Subsecond Album Artworks",
+            "info": "Album artworks for EPs by artist Subsecond.",
+            "year": 2014,
+            "style": 1,
+            "btn": "View Artworks",
+            "tags": "graphic design, design",
+            "meta": "commission work, music",
+            "img": [
+                "albumart1.jpg",
+                "albumart2.jpg",
+                "albumart3.jpg"
+            ],
+            "page": {
+                "heading": "Inverse",
+                "title": "Subsecond Album Artworks",
+                "subtitle": "A handpainted digital animation.",
+                "description": "Album artworks for EPs by artist Subsecond, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Graphic Design"
+                        ],
+                        "date": [
+                            "2013"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "client": "[SubSecond](https://soundcloud.com/dj-subsecond)"
+                    }
+                ]
+            }
+        },
+        "telle": {
+            "title": "Tell-e",
+            "info": "Webapp that manages your shows and movies.",
+            "year": 2016,
+            "style": 1,
+            "btn": "View Project",
+            "tags": "Django, Python, JS, HTML, CSS, UI, UX, cs, code, design",
+            "meta": "mobile, front end, back end, full-stack, webapp, jQuery",
+            "img": [
+                "telle1.jpg",
+                "telle2.jpg",
+                "telle3.jpg"
+            ],
+            "thumb_vid": 1,
+            "courses": [
+                "08-781 | Mobile IoT and Computing",
+                "15-437 | Web Application Development"
+            ],
+            "page": {
+                "subtitle": "A simple way to manage your movies and shows.",
+                "description": "Webapp that manages your shows and movies, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Code",
+                            "[UI/UX Design](?design + \"ui\")"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, [Django](https://www.djangoproject.com/), HTML5, CSS3, Javascript, [jQuery](https://jquery.com/), [Trakt.tv API](https://trakt.docs.apiary.io/), [Heroku](https://www.heroku.com/)",
+                        "Courses": "[Mobile IoT and Computing](http://www.normsadeh.com/ms-course-overview), [Web Application Development](http://www.cs.cmu.edu/~./15-437/2016-fall/)"
+                    }
+                ]
+            }
+        },
+        "pixtory": {
+            "title": "Pixtory",
+            "info": "Maps all images by over 16 million colors.",
+            "year": 2016,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "Python, JS, HTML, CSS, data-vis, UI, UX, new media, code, art, photography, design",
+            "meta": "jQuery, webapp, front end, back end",
+            "course": "60-201 | Concept Studio II: Space & Time",
+            "img": [
+                "pixtory1.jpg",
+                "pixtory2.jpg",
+                "pixtory3.jpg"
+            ],
+            "page": {
+                "description": "Applet that maps all images by over 16 million colors, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code",
+                            "[UI/UX Design](?design + \"ui\")",
+                            "Photography"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, HTML, CSS, Javascript, [jQuery](https://jquery.com/)",
+                        "course": "[Concept Studio: Space and Time](http://coursecatalog.web.cmu.edu/collegeoffinearts/schoolofart/courses/)"
+                    }
+                ]
+            }
+        },
+        "darkthemes": {
+            "title": "CSS Dark Themes",
+            "info": "CSS styles designed to transform a site into a dark theme.",
+            "year": 2017,
+            "style": 4,
+            "btn": "View Project",
+            "tags": "CSS, front end, UI, code, design",
+            "meta": "commission work, tradingview, stocktwits",
+            "img": [
+                "darktheme1.jpg",
+                "darktheme2.jpg",
+                "darktheme3.jpg"
+            ],
+            "page": {
+                "description": "CSS Dark themes by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Design",
+                            "Code"
+                        ],
+                        "years": "[2017](?2017) to present"
+                    },
+                    {
+                        "technologies used": "[userstyles.org](https://userstyles.org/), [Stylus](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=en)",
+                        "download links": "[TradingView](https://userstyles.org/styles/145294/tradingview-flat-dark-theme), [Stocktwits](https://userstyles.org/styles/140939/stocktwits-dark-theme-outdated)"
+                    }
+                ]
+            }
+        },
+        "nickel": {
+            "title": "Nickel",
+            "info": "Stock trend analysis and alert app.",
+            "year": 2017,
+            "style": 4,
+            "btn": "View Project",
+            "tags": "Django, Python, JS, HTML, CSS, UI, UX, code, design",
+            "meta": "commission work, jQuery, webapp, back end, front end, full-stack",
+            "img": [
+                "nickel1.jpg",
+                "nickel2.jpg",
+                "nickel3.jpg"
+            ],
+            "page": {
+                "title": "Automated Stock Analyzer",
+                "subtitle": "Automatically discovers trading opportunities in the stock market.",
+                "description": "Automated screener designed to analyze stocks and find trading opportunities, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Code",
+                            "[UI/UX Design](?design + \"ui\")"
+                        ],
+                        "date": [
+                            "2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, [Django](https://www.djangoproject.com/), HTML5, CSS3, Javascript, [jQuery](https://jquery.com/), [KiBot API](http://www.kibot.com/), [Intrinio API](https://intrinio.com/), [Heroku](https://www.heroku.com/)"
+                    }
+                ]
+            }
+        },
+        "pffl": {
+            "title": "PFFL Scheduler",
+            "info": "Automated football match scheduler.",
+            "year": 2016,
+            "tags": "Django, Python, JS, HTML, CSS, UI, UX, code, design",
+            "meta": "professional work, jQuery, webapp, back end, front end, full-stack",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code"
+                        ],
+                        "year": [
+                            "2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, [Django](https://www.djangoproject.com/), HTML5, CSS3, Javascript, [jQuery](https://jquery.com/), [Heroku](https://www.heroku.com/)",
+                        "client": "[Pittsburgh Flag Football League](https://www.pghflagfootball.com/)"
+                    }
+                ]
+            }
+        },
+        "followerbot": {
+            "title": "Follower-Bot",
+            "info": "Robotic car that chases specific colors.",
+            "year": 2014,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "Arduino, Java, robotics, new media, self driving, RC car, code, art",
+            "meta": "HCI, Slash 4x4",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "img": [
+                "followerbot1.jpg",
+                "followerbot2.jpg",
+                "followerbot3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [Pixy2 Camera](https://pixycam.com/), [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ]
+            }
+        },
+        "missilecommand": {
+            "title": "Multiplayer Missile Command",
+            "info": "A modern twist to a classic game.",
+            "year": 2014,
+            "style": 4,
+            "btn": "View Project",
+            "tags": "Python, game design, cs, code",
+            "course": "15-112 | Fundamentals of Programming and CS",
+            "img": [
+                "missilecommand1.jpg",
+                "missilecommand2.jpg",
+                "missilecommand3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, [Pygame](https://www.pygame.org/news), [Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Fundumentals of Programming and CS](http://www.kosbie.net/cmu/fall-14/15-112/syllabus.html)"
+                    }
+                ]
+            }
+        },
+        "superman": {
+            "title": "Superman",
+            "info": "An Arduino-controlled 8-bit game.",
+            "year": 2014,
+            "tags": "Arduino, Processing, game design, code",
+            "meta": "8-bit, 8bit, HCI, Java",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": "[Art](?art), [Code](?code), [Game Design](?game design),",
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "An Arduino-controlled 8-bit game, by Hızal Çelik."
+            }
+        },
+        "spec": {
+            "title": "Frequency Spectrum Analyzers",
+            "info": "Real-time audio frequency spectrum visualzer.",
+            "year": 2017,
+            "style": 3,
+            "btn": "View Project",
+            "tags": "Processing, After Effects, motion graphics, video, code, design",
+            "meta": "music, sound processing, Java, graphic equalizer, eq",
+            "img": [
+                "spec1.jpg",
+                "spec2.jpg",
+                "spec3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Design",
+                            "Code"
+                        ],
+                        "date": [
+                            "2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), [After Effects](http://www.adobe.com/products/aftereffects.html)"
+                    }
+                ]
+            }
+        },
+        "carscanner": {
+            "title": "Little 3D Car Scanner",
+            "info": "Using an RC car to 3D scan the underside of cars.",
+            "year": 2017,
+            "style": 4,
+            "btn": "View Project",
+            "tags": "Processing, RC car, new media, robotics, 3D modeling, code, art",
+            "meta": "Slash 4x4, HCI, Java",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "img": [
+                "carscanner1.jpg",
+                "carscanner2.jpg",
+                "carscanner3.jpg"
+            ],
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [line laser diode](https://www.adafruit.com/product/1057), [GoPro Hero 3](https://gopro.com/en/us/update/hero3), [Rhino 3D](https://www.rhino3d.com/), [Sketchfab](https://sketchfab.com/), [MakerBot](https://www.makerbot.com/)",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "3drc": {
+            "title": "3D RC Car POV",
+            "info": "3D point of view footage from an RC car around the campus.",
+            "year": 2017,
+            "tags": "3D, RC car, art, video",
+            "meta": "Slash 4x4, experimental, HCI, stereoscopic",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "style": 2,
+            "img": [
+                "3drc2.jpg",
+                "3drc3.jpg",
+                "3drc1.jpg"
+            ],
+            "btn": "Watch Video",
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [GoPro Hero 3](https://gopro.com/en/us/update/hero3),",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "novaxin": {
+            "title": "Novaxin",
+            "info": "Satirizing pharmaceutical advertisements.",
+            "year": 2016,
+            "tags": "art, video",
+            "meta": "found-footage",
+            "course": "60-415 | Satire Through History (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Satire Through History](/assets/media/indie/about/f17_satire.pdf)"
+                    }
+                ],
+                "description": "Satirizing pharmaceutical advertisements, by Hızal Çelik."
+            }
+        },
+        "hayal": {
+            "title": "Hayâl",
+            "info": "Building a world",
+            "year": 2017,
+            "tags": "art, video",
+            "course": "60-417 | Experimental Science Fiction (Studio)",
+            "page": {
+                "subtitle": "Building a world.",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Experimental Science Fiction](/assets/media/indie/about/f17_scifi.pdf)"
+                    }
+                ]
+            }
+        },
+        "mexico": {
+            "title": "Infinite Mexico City",
+            "info": "Building an infinite city.",
+            "year": 2017,
+            "tags": "Photoshop, new media, art, video",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Photography"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Google Earth](https://www.google.com/earth/), [Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "abstract": {
+            "title": "Between the Lines",
+            "info": "An abstract, experimental sci-fi art video.",
+            "year": 2016,
+            "tags": "art, video",
+            "meta": "found-footage, abstract",
+            "course": "60-417 | Experimental Science Fiction (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[After Effects](http://www.adobe.com/products/aftereffects.html), [Premiere Pro](http://www.adobe.com/products/premiere/features.html), [Twixtor Plugin](https://revisionfx.com/products/twixtor/)",
+                        "course": "[Experimental Science Fiction](/assets/media/indie/about/f17_scifi.pdf)"
+                    }
+                ]
+            }
+        },
+        "80s": {
+            "title": "'80s Themed Backdrop",
+            "info": "A performance backdrop for Lunar Gala, a fashion show.",
+            "year": 2015,
+            "tags": "art, video",
+            "meta": "abstract",
+            "course": "60-110 | Electronic Media: Moving Image (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[After Effects](http://www.adobe.com/products/aftereffects.html), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Electronic Media: Moving Image](https://www.youtube.com/channel/UCkMdFwPQpj2gcwxBo0tcUxQ/videos)"
+                    }
+                ]
+            }
+        },
+        "70s": {
+            "title": "Cake Lovers Anonymous",
+            "info": "Re-editing the context of \"That '70s Show\".",
+            "year": 2015,
+            "tags": "art, video",
+            "meta": "found-footage",
+            "course": "60-110 | Electronic Media: Moving Image (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2015"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Electronic Media: Moving Image](https://www.youtube.com/channel/UCkMdFwPQpj2gcwxBo0tcUxQ/videos)"
+                    }
+                ],
+                "description": "Re-editing the context of \"That '70s Show\", by Hızal Çelik.",
+                "ogTitle": "Cake Lovers Anonymous"
+            }
+        },
+        "samsun": {
+            "title": "Volunteering in Turkey",
+            "info": "Documentary of my summer volunteering in Samsun, Turkey.",
+            "year": 2013,
+            "tags": "documentary, video",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Video"
+                        ],
+                        "year": [
+                            "2013"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Sony Vegas Pro](https://www.vegascreativesoftware.com/us/vegas-pro/)"
+                    }
+                ]
+            }
+        },
+        "wwii": {
+            "title": "WWII Fighter Planes",
+            "info": "Student documentary on aerial warfare during WWII.",
+            "year": 2012,
+            "tags": "documentary, video",
+            "meta": "high school, found-footage",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Video"
+                        ],
+                        "year": [
+                            "2012"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Sony Vegas Pro](https://www.vegascreativesoftware.com/us/vegas-pro/)",
+                        "course": "US History I"
+                    }
+                ]
+            }
+        },
+        "chirp": {
+            "title": "Chirp",
+            "info": "A beginner's attempt at 3D deformers and modeling.",
+            "year": 2016,
+            "tags": "Maya, Vue xStream, 3D animation, 3D modeling, art, video",
+            "meta": "animation, 3D deformers",
+            "course": "60-414 | Animation Art and Tech (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Maya](https://www.autodesk.com/products/maya/overview), [Vue xStream](https://info.e-onsoftware.com/vue), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Animation Art and Tech](http://graphics.cs.cmu.edu/courses/AAT/aat_s16/)"
+                    }
+                ]
+            }
+        },
+        "fishbowl": {
+            "title": "Fishbowl",
+            "info": "A short story of a fish discovering a portal network.",
+            "year": 2016,
+            "tags": "Maya, 3D animation, 3D modeling, art, video",
+            "meta": "animation",
+            "course": "60-414 | Animation Art and Tech (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation",
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Maya](https://www.autodesk.com/products/maya/overview), [Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Animation Art and Tech](http://graphics.cs.cmu.edu/courses/AAT/aat_s16/)"
+                    }
+                ]
+            }
+        },
+        "attic": {
+            "title": "Attic",
+            "info": "A 3D project involving textures, lighting, modeling and set design.",
+            "year": 2013,
+            "tags": "3ds Max, 3D modeling, art",
+            "meta": "high school",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2013"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Autodesk 3ds Max](https://www.autodesk.com/products/3ds-max/overview)"
+                    }
+                ]
+            }
+        },
+        "tree": {
+            "title": "Tree Clock",
+            "info": "A 24-hour generative clock in the shape of a tree.",
+            "year": 2016,
+            "tags": "p5js, new media, generative, art, code",
+            "meta": "CGI, JS",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[p5.js](https://p5js.org/)",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ],
+                "description": "A 24-hour generative clock in the shape of a tree, by Hızal Çelik."
+            }
+        },
+        "lightspeed": {
+            "title": "Lightspeed",
+            "info": "An interactive face-tracking lightspeed simulator.",
+            "year": 2016,
+            "tags": "Processing, new media, interactive, generative, art, code",
+            "meta": "FaceOSC, CGI, face-tracking, Java",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), [FaceOSC](https://github.com/CreativeInquiry/FaceOSC-Templates)",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ],
+                "description": "An interactive face-tracking lightspeed simulator, by Hızal Çelik."
+            }
+        },
+        "lineplotter": {
+            "title": "Line Plotter",
+            "info": "Intricate artworks using a robotic drawing machine.",
+            "year": 2016,
+            "tags": "Processing, new media, art, code",
+            "meta": "CGI, Java, looping",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), Custom 2D Line Plotter",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ],
+                "description": "Intricate artworks using a robotic drawing machine, by Hızal Çelik."
+            }
+        },
+        "togetheragain": {
+            "title": "Together Again",
+            "info": "A game of time travelling trial and error to reunite.",
+            "year": 2016,
+            "tags": "p5js, game design, art, code",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "meta": "JS",
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[p5.js](https://p5js.org/)",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ],
+                "description": "A game of time travelling trial and error to reunite, by Hızal Çelik."
+            }
+        },
+        "publicdefense": {
+            "title": "Public Defense Crisis",
+            "info": "Informative website about the indigent defense crisis.",
+            "year": 2016,
+            "tags": "HTML, CSS, JS, art, code",
+            "meta": "research, website, web design",
+            "course": "60-427 | Digital Storytelling and Resistance (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "HTML, CSS, Javascript",
+                        "course": "[Digital Storytelling and Resistance](http://www.washkocourses.com/classes/digital-storytelling/)"
+                    }
+                ]
+            }
+        },
+        "retrotrump": {
+            "title": "Post-Trump Classic Games",
+            "info": "Classic games in post-Trump America.",
+            "year": 2017,
+            "tags": "Photoshop, interactive, art",
+            "meta": "looping",
+            "course": "60-415 | Satire Through History (Studio)",
+            "page": {
+                "subtitle": "Reimaginging classic video games in a post-Trump context.",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Satire Through History](/assets/media/indie/about/f17_satire.pdf)"
+                    }
+                ],
+                "description": "Reimaginging classic video games in a post-Trump context, by Hızal Çelik."
+            }
+        },
+        "shapes": {
+            "title": "Shapes",
+            "info": "A short animation about shapes.",
+            "year": 2017,
+            "tags": "2D animation, art, video",
+            "meta": "drawing, animation",
+            "course": "60-415 | Satire Through History (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Animation"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html), [Premiere Pro](http://www.adobe.com/products/premiere/features.html), [Canon Rebel t4i](https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/support-dslr/eos-rebel-t4i)",
+                        "course": "[Satire Through History](/assets/media/indie/about/f17_satire.pdf)"
+                    }
+                ]
+            }
+        },
+        "minecraftart": {
+            "title": "Public Art in Minecraft",
+            "info": "Creating anonymous artwork on public Minecraft servers.",
+            "year": 2016,
+            "tags": "art",
+            "meta": "public art, Minecraft",
+            "course": "60-280 | Intro to Contextual Practice (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Minecraft](https://www.minecraft.net/en-us/), [Nodus Hacked Client](https://www.wizardhax.com/nodus/)",
+                        "course": "[Intro to Contextual Practice](http://cp.art.cmu.edu/)"
+                    }
+                ],
+                "description": "Creating anonymous artwork on public Minecraft servers, by Hızal Çelik."
+            }
+        },
+        "eak": {
+            "title": "Elaine A. King's Website",
+            "info": "Personal website of a professor at CMU.",
+            "year": 2016,
+            "tags": "HTML, CSS, code, web development",
+            "meta": "commission work, professional work, website",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "HTML, CSS, Javascript",
+                        "client": "[Professor Elaine A. King](https://en.wikipedia.org/wiki/Elaine_A._King)"
+                    }
+                ]
+            }
+        },
+        "gratabookmark": {
+            "title": "Grata Book Club Bookmark",
+            "info": "A.I. generated bookmark design.",
+            "year": 2022,
+            "tags": "ai, midjourney, grata",
+            "meta": "professional work",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "Year": [
+                            "2022"
+                        ]
+                    },
+                    {
+                        "technologies used": "[MidJourney](https://www.midjourney.com/app/), [Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "client": "[Grata](https://grata.com)"
+                    }
+                ]
+            }
+        },
+        "sem": {
+            "title": "Scanning Electron Microscope Photos",
+            "info": "Photography with a million dollar camera.",
+            "year": 2017,
+            "tags": "photography, art",
+            "meta": "scanning electron microscope",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "page": {
+                "heading": "Scanning Electron Microscope Photography",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Photography"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Scanning Electron Microscope](http://www.nano.pitt.edu/node/486)",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ],
+                "description": "Photography with a million dollar camera, by Hızal Çelik."
+            }
+        },
+        "ppt": {
+            "title": "PowerPoints (2013 Showreel)",
+            "info": "PowerPoint games, animations and artworks from before 2013.",
+            "year": 2013,
+            "url": "https://vimeo.com/253038494",
+            "tags": "PowerPoint, game design, 2D animation, art, video",
+            "meta": "high school, showreel, compilation, animation"
+        },
+        "brenizer": {
+            "title": "Brenizer Method Series",
+            "info": "Photography series focused on using the Brenizer Method.",
+            "year": 2016,
+            "tags": "Photoshop, photography, art",
+            "course": "FM-201 | Black and White Photography 3 (Studio)",
+            "page": {
+                "subtitle": "A method of creating unique-looking photographs.",
+                "description": "Brenizer Method Series by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "[Photo](?photography)"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Black and White Photography 3](/assets/media/indie/about/f16_photo.pdf)"
+                    }
+                ]
+            }
+        },
+        "carrig": {
+            "title": "3D Car Rig",
+            "info": "Learning to rig a 3D model car.",
+            "year": 2012,
+            "tags": "3ds Max, 3D modeling, art",
+            "meta": "high school, rig, rigging, 3D",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "year": [
+                            "2012"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Autodesk 3ds Max](https://www.autodesk.com/products/3ds-max/overview), [Vue xStream](https://info.e-onsoftware.com/vue)"
+                    }
+                ]
+            }
+        },
+        "catnbot": {
+            "title": "Cats in Space with No Fuel",
+            "info": "A cat and a robot helper exploring space!",
+            "year": 2017,
+            "tags": "PowerPoint, Unity, game design, illustration, art",
+            "course": "60-419 | Experimental Game Design (Studio)",
+            "page": {
+                "description": "A cat and a robot helper exploring space, by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Game Design",
+                            "Illustration",
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Microsoft PowerPoint](https://products.office.com/en-us/powerpoint), [Unity](https://unity.com/)",
+                        "course": "[Experimental Game Design](http://mycours.es/gamedesign2017/)"
+                    }
+                ]
+            }
+        },
+        "childhoodrevisited": {
+            "title": "Childhood Revisited",
+            "info": "Blending current day me with portraits from my childhood.",
+            "year": 2017,
+            "tags": "Photoshop, photography, art",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Photography"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "coffee": {
+            "title": "Coffee",
+            "info": "A short student film.",
+            "year": 2016,
+            "tags": "video",
+            "meta": "short film",
+            "course": "FM-315 | Technical Directing (Studio)",
+            "page": {
+                "description": "A short student film, with camerawork by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Video"
+                        ],
+                        "date": [
+                            "Spring 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
+                        "course": "[Technical Directing](/assets/media/indie/about/s16_techdir.pdf)"
+                    }
+                ]
+            }
+        },
+        "color": {
+            "title": "Color Theory",
+            "info": "Color theory final in form of presentation.",
+            "year": 2017,
+            "url": "https://vimeo.com/253094856",
+            "tags": "PowerPoint, 2D animation, graphic design, art, video",
+            "meta": "animation, motion graphics, design,",
+            "course": "60-452 | Color (Studio)"
+        },
+        "gtaphoto": {
+            "title": "American West",
+            "info": "Travel photography from inside a video game.",
+            "year": 2017,
+            "tags": "new media, photography, art",
+            "meta": "GTA V, satire, video games",
+            "course": "60-415 | Satire Through History (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "[Photo](?photography)"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Atomos Ninja Assassin](https://www.atomos.com/ninja-assassin), [After Effects](http://www.adobe.com/products/aftereffects.html), [Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "course": "[Satire Through History](/assets/media/indie/about/f17_satire.pdf)"
+                    }
+                ]
+            }
+        },
+        "heyrobot": {
+            "title": "Floating Seat",
+            "info": "Crafting a seat for a floating pod.",
+            "year": 2014,
+            "tags": "3D modeling, CAD, manufacturing, art",
+            "meta": "wood, CNC machine, physical art",
+            "course": "60-130 D2 | 3D Media: Robotic Tools (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Rhino3D](https://www.rhino3d.com/), CNC Machine, Laser Cutter",
+                        "course": "[3D Media Studio II: Robotic Tools](/assets/media/indie/about/f14_3d.pdf)"
+                    }
+                ],
+                "description": "Crafting a seat for a floating pod, by Hızal Çelik."
+            }
+        },
+        "labs": {
+            "title": "Liquidnet Labs",
+            "info": "An experimental landing page exploring parallax techniques.",
+            "year": 2017,
+            "tags": "HTML, CSS, JS, graphic design, UI, UX, design, code",
+            "meta": "professional work, front-end, parallax, web design, website",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Code",
+                            "Graphic Design"
+                        ],
+                        "year": [
+                            "2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "HTML5, CSS3, Javascript",
+                        "client": "[Liquidnet](https://www.liquidnet.com/)"
+                    }
+                ]
+            }
+        },
+        "metals": {
+            "title": "Metal Works",
+            "info": "Small artistic creations made with metals.",
+            "year": 2015,
+            "tags": "manufacturing, art",
+            "meta": "metal",
+            "course": "60-130 C2 | 3D Media: Small Metals (Studio)",
+            "group": [
+                {
+                    "title": "Chamber",
+                    "year": 2015,
+                    "thumb": "metals1.jpg"
+                },
+                {
+                    "title": "Selfie Badge",
+                    "year": 2015,
+                    "thumb": "metals2.jpg"
+                },
+                {
+                    "title": "Heart Trinkets",
+                    "year": 2015,
+                    "thumb": "metals3.jpg",
+                    "doodle": 1
+                }
+            ],
+            "page": {
+                "subtitle": null,
+                "description": "Metal works by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "course": "[3D Media Studio: Small Metals](/assets/media/indie/about/f15_metals.pdf)"
+                    }
+                ]
+            }
+        },
+        "theytalk": {
+            "title": "They Talk",
+            "info": "A short film about a society with telepathic communication.",
+            "year": 2017,
+            "tags": "video",
+            "meta": "short film",
+            "course": "60-417 | Experimental Science Fiction (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Video"
+                        ],
+                        "date": [
+                            "Fall 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html), [Twixtor plugin](https://revisionfx.com/products/twixtor/)",
+                        "course": "[Experimental Science Fiction](/assets/media/indie/about/f17_scifi.pdf)"
+                    }
+                ]
+            }
+        },
+        "ussenterprise": {
+            "title": "USS Enterprise",
+            "info": "My first 3D model (incomplete).",
+            "year": 2013,
+            "tags": "3ds Max, 3D modeling, art",
+            "meta": "high school",
+            "doodle": 1,
+            "page": {
+                "description": "My first 3D model, with camerawork by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "year": [
+                            "2013"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Autodesk 3ds Max](https://www.autodesk.com/products/3ds-max/overview)"
+                    }
+                ]
+            }
+        },
+        "photodata": {
+            "title": "Photographer's Data",
+            "info": "Building a portrait of a photographer through metadata.",
+            "year": 2017,
+            "tags": "data-vis, art, photography, code",
+            "meta": "photographer, portrait",
+            "course": "60-461 | Experimental Capture (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code",
+                            "Photography"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "Python, [Chart.js](https://www.chartjs.org/)",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "lines": {
+            "title": "1, 10, 1000 Lines",
+            "info": "Compositions with 1, 10, and 1000 lines responding to the cursor.",
+            "year": 2014,
+            "tags": "Processing, interactive, new media, art, code",
+            "meta": "Java",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "Compositions with 1, 10, and 1000 lines responding to the cursor, by Hızal Çelik.",
+                "ogTitle": "1/10/1,000 Lines | Hızal Çelik"
+            }
+        },
+        "laptop": {
+            "title": "3D Laptop Scan",
+            "info": "A photogrammetry experiment.",
+            "year": 2017,
+            "tags": "3D, art",
+            "meta": "photogrammetry",
+            "thumb_vid": 1,
+            "doodle": 1,
+            "course": "60-461 | Experimental Capture (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Autodesk 3ds Max](https://www.autodesk.com/products/3ds-max/overview), a photogrammetry iOS app",
+                        "course": "[Experimental Capture](http://golancourses.net/excap17/)"
+                    }
+                ]
+            }
+        },
+        "v1": {
+            "title": "My Original Website",
+            "info": "The first version of hizalcelik.com.",
+            "year": 2014,
+            "tags": "website, web design, code",
+            "meta": "old.hizalcelik.com",
+            "url": "http://old.hizalcelik.com"
+        },
+        "comic": {
+            "title": "Ordinary Comic",
+            "info": "A comic about literally thinking outside the box.",
+            "year": 2015,
+            "tags": "comic, art",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "course": "[Concept Studio: Self and Human Being](http://coursecatalog.web.cmu.edu/collegeoffinearts/schoolofart/courses/)"
+                    }
+                ]
+            }
+        },
+        "spongehizal": {
+            "title": "SpongeHizal SquareFace",
+            "info": "Face-tracking mapped to Spongebob's face.",
+            "year": 2014,
+            "tags": "Processing, new media, interactive, art, code",
+            "meta": "FaceOSC, CGI, Java, face-tracking",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), [FaceOSC](https://github.com/CreativeInquiry/FaceOSC-Templates)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "Face-tracking mapped to Spongebob's face, by Hızal Çelik."
+            }
+        },
+        "monkey": {
+            "title": "Monkey, Monkey",
+            "info": "A desktop Arduino animatronic of a swinging monkey.",
+            "year": 2014,
+            "tags": "Arduino, art, code",
+            "meta": "Java",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "A desktop Arduino animatronic of a swinging monkey, by Hızal Çelik."
+            }
+        },
+        "everlight": {
+            "title": "Everlight",
+            "info": "A simple loop creating expanding rays.",
+            "year": 2014,
+            "tags": "Processing, art, code",
+            "meta": "Java",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "A simple loop creating expanding rays, by Hızal Çelik."
+            }
+        },
+        "cute": {
+            "title": "Something Cute",
+            "info": "An interactive digital creature you can tickle.",
+            "year": 2014,
+            "tags": "Processing, new media, art, code",
+            "meta": "Java, interactive",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "thumb_vid": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "An interactive digital creature you can tickle, by Hızal Çelik."
+            }
+        },
+        "jingleballs": {
+            "title": "Jingle Balls",
+            "info": "Interactive chaos and order.",
+            "year": 2014,
+            "tags": "Processing, new media, art, code",
+            "meta": "Java, interactive",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/)",
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "Interactive chaos and order, by Hızal Çelik."
+            }
+        },
+        "instructions": {
+            "title": "Instruction Experiment",
+            "info": "Seeing how different people follow the same instructions",
+            "year": 2014,
+            "tags": "new media, art",
+            "meta": "interactive",
+            "course": "60-210 | Electronic Media: Interactivity (Studio)",
+            "doodle": 1,
+            "page": {
+                "subtitle": "Seeing how different people follow the same instructions.",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "Fall 2014"
+                        ]
+                    },
+                    {
+                        "course": "[Electronic Media Studio: Interactivity](http://golancourses.net/2014_60210a/)"
+                    }
+                ],
+                "description": "Seeing how different people follow the same instructions, by Hızal Çelik."
+            }
+        },
+        "satstudy": {
+            "title": "Color Study: Saturation",
+            "info": "A study on saturation within a limited value spectrum.",
+            "year": 2017,
+            "tags": "p5js, art, code",
+            "meta": "JS",
+            "course": "60-452 | Color (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "course": "[Color Theory](/assets/media/indie/about/s17_color.pdf)"
+                    }
+                ]
+            }
+        },
+        "diana": {
+            "title": "Diana Connolly's Website",
+            "info": "Personal website of artist Diana Connolly.",
+            "year": 2020,
+            "tags": "HTML, CSS, React, JS, code, web development",
+            "meta": "commission work, website",
+            "page": {
+                "subtitle": "Personal website of artist Dianna Connolly.",
+                "header": [
+                    {
+                        "category": [
+                            "Code"
+                        ],
+                        "year": [
+                            "[2020](?2016)"
+                        ]
+                    },
+                    {
+                        "technologies used": "HTML, CSS, Javascript, [React](https://reactjs.org/)",
+                        "client": "[Diana Connolly](http://dianaconnolly.me/)"
+                    }
+                ]
+            }
+        },
+        "sketches": {
+            "title": "Sketches",
+            "info": "Sketches across different mediums.",
+            "year": 2014,
+            "tags": "graphite, painting, charcoal, illustration, art",
+            "meta": "drawing, still-life",
+            "courses": [
+                "60-150 | 2D Media: Drawing (Studio)",
+                "60-250 | 2D Media: Painting (Studio)"
+            ],
+            "doodle": 1,
+            "group": [
+                {
+                    "title": "Sketches",
+                    "year": 2014,
+                    "thumb": "sketches1.jpg",
+                    "doodle": 1
+                },
+                {
+                    "title": "Sketches",
+                    "year": 2014,
+                    "thumb": "sketches2.jpg",
+                    "doodle": 1
+                }
+            ],
+            "page": {
+                "subtitle": null,
+                "description": "Sketches by Hızal Çelik",
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "dates": [
+                            "Fall 2014",
+                            "Fall 2015"
+                        ]
+                    },
+                    {
+                        "course": "[2D Media Studio: Drawing](/assets/media/indie/about/f14_drawing.pdf), [2D Media Studio: Painting](/assets/media/indie/about/f15_painting.pdf)"
+                    }
+                ]
+            }
+        },
+        "painting3d": {
+            "title": "Girl in Tree",
+            "info": "A 2D composition using physical objects.",
+            "year": 2014,
+            "tags": "graphite, illustration, art",
+            "meta": "sculpture, portrait, 3D painting",
+            "course": "60-250 | 2D Media: Painting (Studio)",
+            "doodle": 1,
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art"
+                        ],
+                        "date": [
+                            "[Fall 2015](?2014)"
+                        ]
+                    },
+                    {
+                        "course": "[2D Media Studio: Painting](/assets/media/indie/about/f15_painting.pdf)"
+                    }
+                ],
+                "description": "A 2D composition using physical objects, by Hızal Çelik."
+            }
+        },
+        "mocap": {
+            "title": "MoCap",
+            "info": "An experimental motion capture visualization.",
+            "year": 2016,
+            "tags": "Processing, new media, art, code",
+            "meta": "CGI, Java, motion capture",
+            "course": "60-212 | Interactivity and Computation (Studio)",
+            "doodle": 1,
+            "thumb_vid": 1,
+            "page": {
+                "heading": "MoCap Skeleton",
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Code"
+                        ],
+                        "date": [
+                            "Fall 2016"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Processing 2](https://processing.org/), [CMU Motion Capture Lab](http://mocap.cs.cmu.edu/)",
+                        "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
+                    }
+                ],
+                "description": "An experimental motion capture visualization, by Hızal Çelik."
+            }
+        }
+    },
+    "gallery": {
+        "code": "nickel, telle, pixtory, yearone, scrabble, missilecommand, sna, followerbot, spec, carscanner, thoughts, clock, galleryend-code",
+        "design": "telle, darkthemes, pixtory, nickel, scrabble, sna, yearone, graphicdesign, galleryend-design",
+        "art": "yearone, city, endless, graphite, time, inverse, oil, thoughts, pixtory, charcoal, galleryend-art",
+        "video": "singularity, endless, piper, bose, moonwalk, 3drc, action, lego, galleryend-video",
+        "photo": "photo-people, photo-place, photo-misc, pro-portrait, pro-wedding, pro-event, pro-sports, pro-misc, galleryend-photo"
+    },
+    "intro": [
+        {
+            "text": "Developer",
+            "img": [
+                "pixtory2.jpg",
+                "scrabble2.jpg",
+                "sna3.jpg",
+                "missilecommand1.jpg",
+                "followerbot2.jpg",
+                "nickel2.jpg"
+            ]
+        },
+        {
+            "text": "Designer",
+            "img": [
+                "telle3.jpg",
+                "scrabble3.jpg",
+                "graphicdesign3.jpg",
+                "yearone1.jpg",
+                "darktheme1.jpg",
+                "telle2.jpg"
+            ]
+        },
+        {
+            "text": "Artist",
+            "img": [
+                "oil1.jpg",
+                "endless2.jpg",
+                "graphite3.jpg",
+                "moonwalk3.jpg",
+                "oil2.jpg",
+                "city1.jpg"
+            ]
+        },
+        {
+            "text": "Photographer",
+            "img": [
+                "pro-sports2.jpg",
+                "pro-wedding2.jpg",
+                "pro-portrait3.jpg",
+                "photo-people2.jpg",
+                "pro-portrait2.jpg",
+                "photo-people1.jpg"
+            ]
+        },
+        {
+            "text": "And More...",
+            "img": [
+                "lego2.jpg",
+                "charcoal1.jpg",
+                "photo-misc1.jpg",
+                "spec1.jpg",
+                "time3.jpg",
+                "piper1.jpg"
+            ]
+        }
+    ]
+}

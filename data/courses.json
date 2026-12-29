@@ -1,0 +1,379 @@
+{
+  "Year One": [
+    {
+      "term": "Fall '14",
+      "courses": [
+        {
+          "name": "Fundumentals of Programming and CS",
+          "field": "cs",
+          "catalog": "15-112 | Fundamentals of Programming and CS",
+          "href": "http://www.kosbie.net/cmu/fall-14/15-112/syllabus.html",
+          "archived": "https://web.archive.org/web/20220627200523/https://www.kosbie.net/cmu/fall-14/15-112/syllabus.html"
+        },
+        {
+          "name": "Electronic Media: Interactivity",
+          "type": "studio",
+          "field": "cs / art",
+          "catalog": "60-210 | Electronic Media: Interactivity (Studio)",
+          "href": "http://golancourses.net/2014_60210a",
+          "archived": "https://web.archive.org/web/20230925024252/http://golancourses.net/2014_60210a/"
+        },
+        {
+          "name": "2D Media: Drawing",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-150 | 2D Media: Drawing (Studio)",
+          "href": "/assets/media/indie/about/f14_drawing.pdf"
+        },
+        {
+          "name": "3D Media: Robotic Tools",
+          "type": "mini studio",
+          "field": "art",
+          "catalog": "60-130 D2 | 3D Media: Robotic Tools (Studio)",
+          "href": "/assets/media/indie/about/f14_3d.pdf"
+        },
+        {
+          "name": "Interpretation and Argument",
+          "catalog": "76-101 | Interpretation and Argument",
+          "href": "/assets/media/indie/about/f14_interp.pdf"
+        }
+      ]
+    },
+    {
+      "term": "Spring '15",
+      "courses": [
+        {
+          "name": "Principles of Imperitive Computation",
+          "field": "cs",
+          "catalog": "15-122 | Principles of Imperitive Computation",
+          "href": "https://www.cs.cmu.edu/~rjsimmon/15122-s15/",
+          "archived": "https://web.archive.org/web/20231002204931/http://www.cs.cmu.edu/~rjsimmon/15122-s15/"
+        },
+        {
+          "name": "Concepts of Mathematics",
+          "field": "cs",
+          "catalog": "21-127 | Concepts of Mathematics",
+          "href": "/assets/media/indie/about/s15_math.pdf"
+        },
+        {
+          "name": "Electronic Media: Moving Image",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-110 | Electronic Media: Moving Image (Studio)",
+          "href": "https://www.youtube.com/channel/UCkMdFwPQpj2gcwxBo0tcUxQ/videos"
+        },
+        {
+          "name": "2D Media: Imaging",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-160 | 2D Media: Imaging (Studio)",
+          "href": "/assets/media/indie/about/s15_imaging.pdf"
+        },
+        {
+          "name": "Roots of Rock and Roll",
+          "catalog": "79-345 | Roots of Rock and Roll",
+          "href": "/assets/media/indie/about/s15_rocknroll.pdf"
+        }
+      ]
+    }
+  ],
+  "Year Two": [
+    {
+      "term": "Fall '15",
+      "courses": [
+        {
+          "name": "Principles of Software Construction",
+          "field": "se",
+          "catalog": "15-214 | Principles of Software Construction",
+          "href": "https://www.cs.cmu.edu/~charlie/courses/15-214/2015-fall/",
+          "archived": "https://web.archive.org/web/20230609212321/https://www.cs.cmu.edu/~charlie/courses/15-214/2015-fall/"
+        },
+        {
+          "name": "Concept Studio I",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-101 | Concept Studio I: Self & the Human Being",
+          "href": "/assets/media/indie/about/f15_concept.pdf"
+        },
+        {
+          "name": "2D Media: Painting",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-250 | 2D Media: Painting (Studio)",
+          "href": "/assets/media/indie/about/f15_painting.pdf"
+        },
+        {
+          "name": "3D Media: Small Metals",
+          "type": "mini studio",
+          "field": "art",
+          "catalog": "60-130 C2 | 3D Media: Small Metals (Studio)",
+          "href": "/assets/media/indie/about/f15_metals.pdf"
+        },
+        {
+          "name": "Photography History",
+          "field": "art",
+          "catalog": "62-371 | Photography History",
+          "href": "/assets/media/indie/about/f15_photo.pdf"
+        },
+        {
+          "name": "Modern Visual Culture",
+          "field": "art",
+          "catalog": "60-205 | Modern Visual Culture",
+          "href": "/assets/media/indie/about/f15_mvc.pdf"
+        },
+        {
+          "name": "Recieved Anne Ophelia Dowden Award",
+          "award": true,
+          "href": "https://www.cmu.edu/fso/winners/2015-2016.html",
+          "archived": "https://web.archive.org/web/20231206213631/https://www.cmu.edu/fso/winners/2015-2016.html"
+        }
+      ]
+    },
+    {
+      "term": "Spring '16",
+      "courses": [
+        {
+          "name": "Mobile IoT and Computing",
+          "type": "graduate lvl",
+          "field": "se",
+          "catalog": "08-781 | Mobile IoT and Computing",
+          "href": "https://web.archive.org/web/20160324043856/http://www.normsadeh.com/ms-course-overview"
+        },
+        {
+          "name": "Mobile IoT and Computing Project",
+          "type": "graduate lvl",
+          "field": "se",
+          "catalog": "08-769 | Mobile IoT and Computing Project",
+          "href": "https://web.archive.org/web/20160324043856/http://www.normsadeh.com/ms-course-overview"
+        },
+        {
+          "name": "Web Application Development",
+          "field": "se",
+          "catalog": "15-437 | Web Application Development",
+          "href": "/assets/media/indie/about/s16_webapp.pdf"
+        },
+        {
+          "name": "Intro to Contextual Practice",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-280 | Intro to Contextual Practice (Studio)",
+          "href": "http://cp.art.cmu.edu/",
+          "archived": "https://web.archive.org/web/20210921045355/http://www.art.cmu.edu/cp/"
+        },
+        {
+          "name": "Animation Art and Tech",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-414 | Animation Art and Tech (Studio)",
+          "href": "http://graphics.cs.cmu.edu/courses/AAT/aat_s16/",
+          "archived": "https://web.archive.org/web/20230529033119/http://graphics.cs.cmu.edu/courses/AAT/aat_s16/"
+        },
+        {
+          "name": "Technical Directing",
+          "type": "studio",
+          "field": "art",
+          "catalog": "FM-315 | Technical Directing (Studio)",
+          "href": "/assets/media/indie/about/s16_techdir.pdf"
+        },
+        {
+          "name": "Museums and Society",
+          "field": "art",
+          "catalog": "60-390 | Museums and Society",
+          "href": "/assets/media/indie/about/s16_museums.pdf"
+        },
+        {
+          "name": "Contemporary Visual Culture",
+          "field": "art",
+          "catalog": "60-206 | Contemporary Visual Culture",
+          "href": "/assets/media/indie/about/s16_cvc.pdf"
+        }
+      ]
+    }
+  ],
+  "Year Three": [
+    {
+      "term": "Fall '16",
+      "courses": [
+        {
+          "name": "Foundations of Software Engineering",
+          "field": "se",
+          "catalog": "15-313 | Foundations of Software Engineering",
+          "href": "http://www.cs.cmu.edu/~ckaestne/15313/2016/",
+          "archived": "https://web.archive.org/web/20211130040039/http://www.cs.cmu.edu/~ckaestne/15313/2016/"
+        },
+        {
+          "name": "Software Engineering Internship Reflection",
+          "field": "se",
+          "catalog": "17-413 | Software Engineering Internship Reflection",
+          "href": "http://www.cs.cmu.edu/~aldrich/courses/17-413/",
+          "archived": "https://web.archive.org/web/20240213155744/http://www.cs.cmu.edu/~aldrich/courses/17-413/"
+        },
+        {
+          "name": "Interactivity and Computation",
+          "type": "studio",
+          "field": "cs / art",
+          "catalog": "60-212 | Interactivity and Computation (Studio)",
+          "href": "https://ems.andrew.cmu.edu/2016-60212",
+          "archived": "https://web.archive.org/web/20230927192102/https://ems.andrew.cmu.edu/2016-60212/"
+        },
+        {
+          "name": "Digital Storytelling and Resistance",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-427 | Digital Storytelling and Resistance (Studio)",
+          "href": "https://web.archive.org/web/20180310222634/http://www.washkocourses.com/classes/digital-storytelling/"
+        },
+        {
+          "name": "Black and White Photography 3",
+          "type": "studio",
+          "field": "art",
+          "catalog": "FM-201 | Black and White Photography 3 (Studio)",
+          "href": "/assets/media/indie/about/f16_photo.pdf"
+        },
+        {
+          "name": "Concept Studio II",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-201 | Concept Studio II: Space & Time",
+          "href": "/assets/media/indie/about/f16_concept.pdf"
+        },
+        {
+          "name": "Intermediate German I",
+          "catalog": "82-221 | Intermediate German I",
+          "href": "/assets/media/indie/about/f16_german.pdf"
+        },
+        {
+          "name": "Social Psychology",
+          "catalog": "85-241 | Social Psychology",
+          "href": "https://www.cmu.edu/dietrich/psychology/gender-relationships-health/courses/social-psychology.html",
+          "archived": "https://web.archive.org/web/20231003152211/https://www.cmu.edu/dietrich/psychology/gender-relationships-health/courses/social-psychology.html"
+        }
+      ]
+    },
+    {
+      "term": "Spring '17",
+      "courses": [
+        {
+          "name": "Software Engineering Practicum",
+          "field": "se",
+          "catalog": "15-413 | Software Engineering Practicum",
+          "href": "https://www.cs.cmu.edu/~charlie/courses/15-413/2016-spring/",
+          "archived": "https://web.archive.org/web/20230602052403/https://www.cs.cmu.edu/~charlie/courses/15-413/2016-spring/"
+        },
+        {
+          "name": "Experimental Capture",
+          "type": "studio",
+          "field": "cs / art",
+          "catalog": "60-461 | Experimental Capture (Studio)",
+          "href": "http://golancourses.net/excap17/",
+          "archived": "https://web.archive.org/web/20180127024822/http://golancourses.net/excap17/"
+        },
+        {
+          "name": "Color",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-452 | Color (Studio)",
+          "href": "/assets/media/indie/about/s17_color.pdf"
+        },
+        {
+          "name": "Soft Sculpture",
+          "type": "mini studio",
+          "field": "art",
+          "catalog": "60-131 B3 | Soft Sculpture (Studio)",
+          "href": "/assets/media/indie/about/s17_softsculpture.pdf"
+        },
+        {
+          "name": "Mixed Media Installations",
+          "type": "mini studio",
+          "field": "art",
+          "catalog": "60-131 C4 | Mixed Media Installations (Studio)",
+          "href": "/assets/media/indie/about/s17_mixedmedia.pdf"
+        },
+        {
+          "name": "The Post Apocalypse",
+          "catalog": "54-590 | The Post Apocalypse",
+          "href": "/assets/media/indie/about/s17_film.pdf"
+        }
+      ]
+    }
+  ],
+  "Year Four": [
+    {
+      "term": "Fall '17",
+      "courses": [
+        {
+          "name": "Software Process Design",
+          "type": "graduate lvl",
+          "field": "se",
+          "catalog": "17-615 | Software Process Design",
+          "href": "https://web.archive.org/web/20180224014313/http://mse.isri.cmu.edu/software-engineering/Courses/17-615-software-process-definition.html"
+        },
+        {
+          "name": "Experimental Game Design",
+          "type": "studio",
+          "field": "cs / art",
+          "catalog": "60-419 | Experimental Game Design (Studio)",
+          "href": "http://mycours.es/gamedesign2017/",
+          "archived": "https://web.archive.org/web/20230927181453/http://mycours.es/gamedesign2017/"
+        },
+        {
+          "name": "Senior Studio",
+          "type": "Senior Thesis",
+          "field": "art",
+          "catalog": "60-401 | Senior Studio",
+          "href": "/assets/media/indie/about/f17_senior.pdf"
+        },
+        {
+          "name": "Satire Through History",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-415 | Satire Through History (Studio)",
+          "href": "/assets/media/indie/about/f17_satire.pdf"
+        },
+        {
+          "name": "Experimental Science Fiction",
+          "type": "studio",
+          "field": "art",
+          "catalog": "60-417 | Experimental Science Fiction (Studio)",
+          "href": "/assets/media/indie/about/f17_scifi.pdf"
+        },
+        {
+          "name": "Social History of Animation",
+          "field": "art",
+          "catalog": "60-398 | Social History of Animation",
+          "href": "/assets/media/indie/about/f17_animation.pdf"
+        }
+      ]
+    },
+    {
+      "term": "Spring '18",
+      "courses": [
+        {
+          "name": "Art and Machine Learning",
+          "type": "studio",
+          "field": "cs / art",
+          "catalog": "60-411 | Art and Machine Learning (Studio)",
+          "href": "https://sites.google.com/site/artml2018/",
+          "archived": "https://web.archive.org/web/20230331202522/https://sites.google.com/site/artml2018/"
+        },
+        {
+          "name": "Extended Studio",
+          "type": "Senior Thesis",
+          "field": "art",
+          "catalog": "60-403 | Extended Studio",
+          "href": "/assets/media/indie/about/s18_senior.pdf"
+        },
+        {
+          "name": "Human-Robot Interaction",
+          "catalog": "16-467 | Human-Robot Interaction",
+          "href": "/assets/media/indie/about/s18_hri.pdf"
+        },
+        {
+          "name": "Intermediate German I",
+          "catalog": "82-221 | Intermediate German I",
+          "href": "/assets/media/indie/about/s18_german.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "poster2.jpg": {"size": "2000x1090", "title": "Design Showcase", "cap": "Mobile prototype design showcase."},
+  "desktop.jpg": {"size": "2000x1250", "title": "Desktop - Main View", "cap": "Main view, with menu on left and show/movie switcher on top right."},
+  "poster.jpg": {"size": "2000x1188", "title": "Design Showcase", "cap": "Mobile prototype design showcase."},
+  "proto.jpg": {"size": "2000x1130", "title": "Wireframe Prototype"},
+  "screen1.jpg": {"size": "1127x2000", "title": "Mobile Screenshot", "cap": "Movie cover page"},
+  "screen2.jpg": {"size": "1127x2000", "title": "Mobile Screenshot", "cap": "Movie actors section"},
+  "screen3.jpg": {"size": "1127x2000", "title": "Mobile Screenshot", "cap": "Actor detail page"},
+  "screen4.jpg": {"size": "1127x2000", "title": "Mobile Screenshot", "cap": "Settings page"},
+  "screen5.jpg": {"size": "1127x2000", "title": "Mobile Screenshot", "cap": "Movie gallery page"},
+  "episode.jpg": {"size": "2000x1948", "title": "Desktop - Episodes Page", "cap": "Episodes page on desktop site"}
+}

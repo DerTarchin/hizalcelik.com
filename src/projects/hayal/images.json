@@ -1,0 +1,12 @@
+{
+  "render2.jpg": {"size": "2000x1333", "title": "World", "cap": "Murky underwater world with a floating city."},
+  "render1.jpg": {"size": "1920x1080", "title": "Floating City", "cap": "The ruins of an abandoned city."},
+  "loc1.jpg": {"size": "2000x1333", "cap": "Artwork on the High Line, in NYC"},
+  "loc2.jpg": {"size": "2000x1333", "cap": "Artwork on the High Line, in NYC"},
+  "setting.jpg": {"size": "1333x2000", "cap": "Artwork on the High Line, in NYC"},
+  "inspo1.jpg": {"size": "1024x552"},
+  "inspo2.jpg": {"size": "1280x657"},
+  "inspo3.jpg": {"size": "2000x1333"},
+  "inspo4.jpg": {"size": "1920x800"},
+  "inspo5.jpg": {"size": "1280x850"}
+}

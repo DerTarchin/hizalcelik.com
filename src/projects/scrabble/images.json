@@ -1,0 +1,10 @@
+{
+  "algo.gif": {"size": "537x526", "title": "Algorithm Demonstration"},
+  "corner.jpg": {"size": "639x639", "title": "Dual-direction Autocomplete Demonstration", "cap": "Visible only in casual mode, but internally used in classic mode."},
+  "screen.jpg": {"size": "1500x938", "title": "Game Layout", "cap": "Modern, minimal design in JAVA Swing."},
+  "bts1.jpg": {"size": "1920x1080", "title": "Eclipse"},
+  "bts2.jpg": {"size": "2000x1250", "title": "Eclipse"},
+  "bts3.jpg": {"size": "2000x1250", "title": "Specials Testing", "cap": "JAVA Swing blocking"},
+  "bts4.jpg": {"size": "1920x1080", "title": "Eclipse"},
+  "bts5.jpg": {"size": "2000x1250", "title": "Test Run"}
+}

@@ -1,0 +1,16 @@
+void setup() {
+  size(1280, 720);
+  background(0);
+}
+void draw() {
+  int orig = 0;
+  int x = int(random(6, 20));
+
+  strokeWeight(1);
+  for (int i=1; i〈width/19; i++) {
+    for (int j=1; j〈height/19; j++) {
+      stroke(#ffffff);
+      line (20*i, 20*j, 10, 10);
+    }
+  }
+}

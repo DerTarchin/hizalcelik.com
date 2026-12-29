@@ -1,0 +1,92 @@
+# Project pages
+
+`src/projects/<id>/` is the page at `hizalcelik.com/<id>/`:
+
+- `index.jsx`: the content. The title, details, footer tags, lightbox and metadata are added around it.
+- `images.json`: the page's images with their size, `title` and `cap` (caption). Sizes come from `npm run images`.
+- `*.txt`: code samples, if any.
+
+Everything else about a project is its entry in `data/directory.json`.
+
+## Components
+
+Import them from `@/components`. Images are filenames from the page's `images.json`.
+
+```jsx
+// Main image; `double` puts two side by side, `gap` adds 5px between them
+<FullImage image="main.jpg" spaced />
+<FullImage images={['a.jpg', 'b.jpg']} double gap spaced />
+
+// Text next to an image; `right` moves the image to the right
+<ImageCard image="sketch.jpg" right>
+  <h3>Title</h3>
+  <p>Text, and <ImageLink image="main">a link that opens main.jpg</ImageLink>.</p>
+</ImageCard>
+
+// Gallery with text below it; `textFirst` puts the text above. Text is optional.
+<GalleryCard images={['1.jpg', '2.jpg', '3.jpg']}>
+  <h3>Title</h3>
+</GalleryCard>
+
+// Gallery without a card
+<ImageGrid images={['1.jpg', '2.jpg']} spaced />
+
+// Text in a card
+<TextCard><h3>Title</h3><p>Text</p></TextCard>
+
+// Video. `autoplay` also loops on Vimeo; YouTube has a separate `loop`
+<Vimeo id="250009027" spaced />
+<YouTube id="bX4GBNSvemQ" spaced />
+
+// Any page in a frame; a demo can live in public/assets/media/indie/<id>/demo/
+<Embed src="/assets/media/indie/eak/demo/index.html" spaced id="demo" />
+
+// Code: import sketch from './sketch.txt?raw'
+<CodeCard code={sketch} title="Sketch" subtitle="Written in Processing"
+  source={<>sketch.pde (<a target="_blank" href="https://…">source</a>)</>} />
+
+// Wide link; icon="source" | "doc" | "media"
+<SourceLink href="https://github.com/…" />
+<SourceLink href="/assets/media/indie/<id>/report.pdf" title="View the document" icon="doc" />
+
+// Tabs, and a link in the text that switches tab
+<Tabs>
+  <Tab id="one" title="One" active>…</Tab>
+  <Tab id="two" title="Two">… <TabLink to="one">back</TabLink></Tab>
+</Tabs>
+
+// Small right-aligned note
+<p className="sub ta-right"><em>…</em></p>
+```
+
+JSX keeps the space between words and tags only within a line. Don't break a line right before or after an inline tag.
+
+## Fields in data/directory.json
+
+The order of `work` is the order on All Works.
+
+| Field | |
+| --- | --- |
+| `title`, `info`, `year` | `info` is the line under the title, and the tooltip on All Works. `year` can be `"2015-16"` or `"2011,2015"` |
+| `tags` | searchable; shown in the footer and the homepage gallery |
+| `meta` | searchable; shown in the footer only |
+| `course` or `courses` | `"60-201 \| Concept Studio II"`, searchable |
+| `doodle` | `1` for sketches and experiments, which All Works can hide |
+| `thumb`, `thumb_vid` | tile files, if not `<id>.jpg`; `thumb_vid: 1` means `<id>.mp4` |
+| `url` | the tile links here instead of to a page |
+| `group` | several tiles for one project |
+| `dirignore` | `1` leaves it off All Works |
+| `img`, `style`, `btn` | homepage gallery: images, layout (1–4 take 3 images, 5 takes 6) and button text |
+
+`gallery` lists which projects each homepage category shows, in order.
+
+`page` holds what's only on the page itself:
+
+| Field | |
+| --- | --- |
+| `header` | the columns of details, as `label: value`. A list (`["Art", "Fall 2016"]`) links each item to a search. Text can contain `[links](https://…)`, `[search links](?art)` and `*italics*` |
+| `subtitle` | instead of `info`; `null` for none |
+| `heading`, `title` | heading on the page and in the browser tab, instead of `title` above |
+| `description` | for search engines and link previews. Default: `<subtitle>, by Hızal Çelik` |
+| `ogTitle` | title in link previews |
+| `flush` | no space under the header |

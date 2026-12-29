@@ -1,0 +1,28 @@
+1.  
+Use two colors.
+Line colors do not matter, but circle colors do.
+
+2.  
+Draw three separate lines.
+
+3.  
+Draw circles connected to ends of each line, with a different color on each end of each line.
+
+4.  
+You may not cross over any existing lines when drawing.
+If possible, connect each circle to two circles of different color from itself.
+
+5.  
+Choose an existing color.
+
+6.  
+While: you have space/patience, {
+    - you may not cross over any existing lines while drawing.
+    - draw a line from the *midpoint* of any existing line 
+    - draw a circle on end of line
+    - if possible, connect circle to two other circles of a different color from itself
+    - switch colors and repeat step 6
+}
+
+7.  
+Thank you for participating.
