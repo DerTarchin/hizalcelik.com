@@ -20,21 +20,22 @@ npm run images -- <project id> [images or folders…] [options]
 const inside = (width, height) => ({ width, height, fit: 'inside', withoutEnlargement: true });
 const square = (size) => ({ width: size, height: size, fit: 'cover' });
 
-// folder: [resize, JPEG quality]
+// folder: [resize, JPEG quality]. 72 looks as good as the site's older images at about 60% of
+// their size. The -xs versions are blurred placeholders, shown until the real image has loaded.
 const PROJECT = {
-  full: [inside(2000, 2000), 82],
-  'thumb-2x': [inside(undefined, 400), 80],
-  thumb: [inside(undefined, 200), 80],
-  'thumb-s': [inside(undefined, 100), 80],
+  full: [inside(2000, 2000), 76],
+  'thumb-2x': [inside(undefined, 400), 72],
+  thumb: [inside(undefined, 200), 72],
+  'thumb-s': [inside(undefined, 100), 72],
   'thumb-xs': [inside(undefined, 100), 10],
 };
 const GALLERY = {
-  'gallery-l': [inside(2000, 2000), 82],
-  'gallery-m': [inside(1200, 1200), 80],
-  'gallery-s': [inside(800, 800), 80],
+  'gallery-l': [inside(2000, 2000), 76],
+  'gallery-m': [inside(1200, 1200), 76],
+  'gallery-s': [inside(800, 800), 76],
   'gallery-xs': [inside(500, 500), 10],
 };
-const TILE = { thumb: [square(500), 82], 'thumb-s': [square(256), 82] };
+const TILE = { thumb: [square(500), 76], 'thumb-s': [square(256), 76] };
 
 const IMAGE = /\.(jpe?g|png|gif|webp|tiff?|avif|heic|heif)$/i;
 
@@ -79,18 +80,35 @@ function webName(file) {
   return clean + (type === '.png' || type === '.gif' ? type : '.jpg');
 }
 
+/** A small copy of a GIF: at most `maxFrames` of its frames, spread over the same time. */
+async function smallGif(source, target, { height, maxFrames, colours }) {
+  const { delay = [], pages = 1 } = await sharp(source, { animated: true }).metadata();
+  const { data, info } = await sharp(source, { animated: true })
+    .resize({ height, withoutEnlargement: true })
+    .ensureAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const count = Math.min(pages, maxFrames);
+  const starts = Array.from({ length: count + 1 }, (_, i) => Math.floor((i * pages) / count));
+  const frameSize = data.length / pages;
+  const frames = starts.slice(0, count).map((frame) => data.subarray(frame * frameSize, (frame + 1) * frameSize));
+  const delays = starts
+    .slice(0, count)
+    .map((from, i) => delay.slice(from, starts[i + 1]).reduce((sum, ms) => sum + ms, 0) || 100);
+  const pageHeight = info.height / pages;
+  const raw = { width: info.width, height: pageHeight * count, channels: 4, pageHeight };
+  await sharp(Buffer.concat(frames), { raw })
+    .gif({ colours, delay: delays, loop: 0, dither: 0, interFrameMaxError: 8 })
+    .toFile(target);
+}
+
 /** GIFs keep their original file, with a tiny animated placeholder. */
 async function projectGif(source, name) {
   const base = path.join(mediaDir, 'indie', id);
-  fs.mkdirSync(base, { recursive: true });
+  for (const folder of ['thumb', 'thumb-xs']) fs.mkdirSync(path.join(base, folder), { recursive: true });
   fs.copyFileSync(source, path.join(base, name));
-  for (const [folder, height] of [['thumb', 100], ['thumb-xs', 25]]) {
-    fs.mkdirSync(path.join(base, folder), { recursive: true });
-    await sharp(source, { animated: true })
-      .resize({ height, withoutEnlargement: true })
-      .gif({ colours: folder === 'thumb-xs' ? 32 : 128 })
-      .toFile(path.join(base, folder, name));
-  }
+  await smallGif(source, path.join(base, 'thumb', name), { height: 100, maxFrames: 48, colours: 64 });
+  await smallGif(source, path.join(base, 'thumb-xs', name), { height: 25, maxFrames: 24, colours: 16 });
   const { width, pageHeight, height } = await sharp(source, { animated: true }).metadata();
   return `${width}x${pageHeight ?? height}`;
 }
