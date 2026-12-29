@@ -45,6 +45,7 @@ Edit `src/projects/<id>/index.jsx`, following the user's outline in their order:
 - Use the user's own text as written. Fix only clear typos, and say so.
 - Add `title` and `cap` in `images.json`, where you know them.
 - Add `course`, more `page.header` columns or a `page.description` to the directory entry if they apply.
+- For a featured project, set `btn` if "View Project" doesn't fit (such as "Watch Video"), and move its id in `gallery` if the user wants a certain position. New ones go last.
 - If a page needs something no component does, prefer a prop on an existing component. Don't add page-specific CSS.
 
 ## 4. Verify
