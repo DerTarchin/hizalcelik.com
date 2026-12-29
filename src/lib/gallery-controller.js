@@ -4,6 +4,7 @@ import { trackPage } from './analytics';
 import { gallery, intro, works } from './directory';
 import { preloadGallery } from './preload-gallery';
 import { reveal } from './revealer';
+import { headFor } from './head';
 import { loadRoute, matchRoute, prefetchRoute } from './routes';
 
 const DURATION = 500;
@@ -287,7 +288,7 @@ export function createGalleryController(setView, elements) {
     closeUrl = window.location.href;
     if (closeUrl !== url.href) {
       window.history.pushState({ overlay: true }, '', url);
-      trackPage(href);
+      trackPage(href, headFor(route).title);
     }
 
     const direction = 'cornertopright';

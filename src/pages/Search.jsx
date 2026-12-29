@@ -1,9 +1,10 @@
-import { memo, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Autocomplete } from '@/components/Autocomplete';
 import { cx } from '@/components/classes';
 import { Page } from '@/components/Page';
 import { trackPage } from '@/lib/analytics';
 import { isMobile } from '@/lib/environment';
+import { headFor } from '@/lib/head';
 import { everything, search, suggestions, tiles } from '@/lib/search-index';
 
 const normalize = (text) => text.toLowerCase().trim();
@@ -20,6 +21,22 @@ function readUrl() {
   return { text: (params.k ?? '').split('/')[0], doodles: params.d !== '0' };
 }
 
+/** Counts a search once: when the typing stops, or when leaving the page before that. */
+function useSearchTracking() {
+  const pending = useRef(null);
+  function send() {
+    if (!pending.current) return;
+    clearTimeout(pending.current.timer);
+    trackPage(pending.current.page, headFor({ page: 'search' }).title);
+    pending.current = null;
+  }
+  useLayoutEffect(() => send, []); // runs before the next page is counted
+  return (page) => {
+    clearTimeout(pending.current?.timer);
+    pending.current = { page, timer: setTimeout(send, 1500) };
+  };
+}
+
 /** "All Works": every project as a tile, with search. */
 export default function Search({ overlay }) {
   const [text, setText] = useState('');
@@ -28,6 +45,7 @@ export default function Search({ overlay }) {
   // The tiles wait until we know what the address asks for, so nothing flashes by.
   const [ready, setReady] = useState(false);
   const input = useRef(null);
+  const trackSearch = useSearchTracking();
 
   useEffect(() => {
     const fromUrl = readUrl();
@@ -46,7 +64,7 @@ export default function Search({ overlay }) {
     const params = [next.query && `k=${next.query}`, !nextDoodles && 'd=0'].filter(Boolean).join('&');
     const query = params && `?${params}`;
     window.history.replaceState(window.history.state, '', window.location.href.split('?')[0] + query);
-    trackPage(`/search/${query}`);
+    trackSearch(`/search/${query}`);
   }
 
   const visible = useMemo(
