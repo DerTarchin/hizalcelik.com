@@ -8,13 +8,15 @@
 MAIN
 - Art ML projects
 	> GTA GAN (expand repo in GitHub)
-	> *include* photos from exhibition
+		> *include* photos from exhibition
+	> eye project (code art -> ml class)
 - splat squared
 - looky-findy
 - hizalcelik.com
 - fractals (sr proj)
 - "viz" for grata repos
 - senior show (VR fractals)
+
 
 
 GRATA:
@@ -29,19 +31,39 @@ POST-COLLEGE:
 - grata work
 - grata logo
 - grata ext
-- deltapoint
-- josh gift (Smash)
+- deltapoint (v1 and v2?)
+- josh gift (Smash) 
 - LiveEQ / ZoomEQ
 - anne birthday fractals (YT: https://youtu.be/93nnhh3Lniw)
 - coupon gifts to Diana
 - activity booklet (diana)
 - Bean ?
-- (if completed): security cam scan code
+- (if completed): security cam scan code [2026 update: wth is this lol]
 - ai artworks in general?
-- cem amca .NET UI
+- cem amca .NET UI (tumormanager)
 - Bean illustrations + art
+	> credit card designs
+	> custom bean art
 - Bean photography
 - Vidya's V Magazines
+- Diana's "Map of Us" drawing
+- Leaf Puzzle for diana
+- HP audiobooks?
+- any other gifts to diana or others over the years
+- SVP recordings
+- Chartly
+- madison commuter app
+- diana's CD mix covers (belle CDs, etc)
+- tiktok bulk downloader and its abilities
+- music sweeper script (metadata updates)
+- music <> spotify sync app
+- music downloader script
+- dot by letter app & artworks
+- backup script
+- any custom gifts i may have forgotten?
+- bear art (t-shirts, sleep wallpaper)
+- penny iphone wallpaper
+- nevin Dogs of Grata poster
 
 
 ENHANCEMENTS:
@@ -98,6 +120,13 @@ DUMP? (add info icon (?) to page to explain)
 - activity booklet (d)
 - review every project in Projects folder, every bday gift, etc
 - drawing of nicole + chanel : "Nicole Chanel 1.jpg"
+- isadora long strip brenizer collage night time "4am" project w/ video (see insta post), linking back to original brenizer project link/post as well (include "photo strip", video, and full length photo)
+- all pottery painting (salt shakers, olive dish, nicole creatures mug)
+- "diana's favorites" graphics for plex (when done)
+- 3CC ID badge
+- custom bean instructions for mechanics
 
 
 ** review all old files from Kuat Drive Yards, college, and high school (as well as before)
+also review all files in grata company and project archives folders
+also maybe add "ai-assisted" tag to projects using ai? (graphics, coding, etc)
