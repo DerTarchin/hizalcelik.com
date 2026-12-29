@@ -91,7 +91,7 @@ function PanelOverlay({ panel }) {
   const tags = panel?.work.tags?.split(', ').filter((tag) => !categories.includes(tag)) ?? [];
   return (
     <div className="gallery-overlay" id="overlay">
-      <a className="overlay-btn anim-btn" id="overlay-btn" target="_blank" {...panel?.button}>
+      <a className="overlay-btn anim-btn doors" id="overlay-btn" target="_blank" {...panel?.button}>
         <span id="overlay-btn-txt">{panel?.work.btn}</span>
         <span className="line-left" />
         <span className="line-top" />
@@ -99,7 +99,7 @@ function PanelOverlay({ panel }) {
         <span className="line-bottom" />
       </a>
       <div className="overlay-tags-wrapper">
-        <ul className="overlay-tags" id="overlay-tags">
+        <ul className="overlay-tags doors" id="overlay-tags">
           {tags.map((tag) => (
             <li key={tag}>
               <a url={`/search/?k=${tag.toLowerCase()}`}>{tag}</a>

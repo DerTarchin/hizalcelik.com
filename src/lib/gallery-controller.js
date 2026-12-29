@@ -1,6 +1,7 @@
 import { flushSync } from 'react-dom';
 import anime from '@/vendor/anime';
 import { trackPage } from './analytics';
+import { aimDoors } from './barn-doors';
 import { gallery, intro, works } from './directory';
 import { preloadGallery } from './preload-gallery';
 import { reveal } from './revealer';
@@ -8,6 +9,8 @@ import { headFor } from './head';
 import { loadRoute, matchRoute, prefetchRoute } from './routes';
 
 const DURATION = 500;
+// How long before the pictures are all in place the button and tags start to open.
+const OVERLAY_LEAD = 700;
 
 export const initialView = {
   category: '',
@@ -60,6 +63,29 @@ export function createGalleryController(setView, elements) {
   function setTransitioning(value) {
     transitioning = value;
     body().toggle('galleryTransitioning', value);
+    if (!value) showOverlay();
+  }
+
+  // The button and tags have their own timing, so they can open before a transition is over.
+  let overlayTimer;
+  let infoIsCurrent = false; // whether they already belong to the new project
+  let openOnInfo = false;
+  function hideOverlay() {
+    clearTimeout(overlayTimer);
+    infoIsCurrent = openOnInfo = false;
+    body().add('overlayHidden');
+  }
+  function showOverlay() {
+    clearTimeout(overlayTimer);
+    body().remove('overlayHidden');
+  }
+  /** @param picturesDone  milliseconds until the last picture is in place */
+  function showOverlayBefore(picturesDone) {
+    clearTimeout(overlayTimer);
+    overlayTimer = setTimeout(() => {
+      if (infoIsCurrent) showOverlay();
+      else openOnInfo = true;
+    }, picturesDone - OVERLAY_LEAD);
   }
 
   // ---------------------------------------------------------------- address bar
@@ -86,7 +112,11 @@ export function createGalleryController(setView, elements) {
       duration: 250,
       opacity: 0,
       easing: 'linear',
-      begin: () => alive && setTransitioning(true),
+      begin() {
+        if (!alive) return;
+        setTransitioning(true);
+        hideOverlay();
+      },
       complete() {
         if (!alive) return;
         render(({ panel }) => ({ frames: [], panel: panel && { ...panel, button: {}, showInfo: false } }));
@@ -104,8 +134,16 @@ export function createGalleryController(setView, elements) {
     render(({ frames }) => ({ frames: [...frames, frame] }));
   }
 
-  const showFrames = () =>
+  function showFrames() {
     render(({ frames }) => ({ frames: frames.map((frame) => ({ ...frame, hidden: false })) }));
+    aimOverlay();
+  }
+
+  /** Points the button and tags at the line behind them in the newest frame. */
+  function aimOverlay() {
+    if (!alive || !category) return;
+    aimDoors(elements.gallery.current.lastElementChild, elements.view.current.querySelectorAll('.doors'));
+  }
 
   function setInfo() {
     if (!alive) return;
@@ -113,6 +151,9 @@ export function createGalleryController(setView, elements) {
     const work = currentWork();
     const button = work.url ? { href: work.url } : { url: `/${work.id}/` };
     render({ panel: { key: nextKey++, work, button, showInfo: true } });
+    aimOverlay();
+    infoIsCurrent = true;
+    if (openOnInfo) showOverlay();
     if (button.url) prefetchRoute(button.url);
   }
 
@@ -148,8 +189,10 @@ export function createGalleryController(setView, elements) {
 
   function startGallery() {
     body().remove('isHome');
+    hideOverlay();
     addFrame('');
     setInfo();
+    showOverlayBefore(500 + (shards().length - 1) * 200 + 1000);
     timeline?.pause();
     timeline = anime
       .timeline()
@@ -185,6 +228,7 @@ export function createGalleryController(setView, elements) {
     if (!category || gallery[category].length === 1 || transitioning) return;
     index = (index + step + gallery[category].length) % gallery[category].length;
     setTransitioning(true);
+    hideOverlay();
 
     render(({ frames }) => ({ frames: frames.map((frame) => ({ ...frame, state: 'out' })) }));
     addFrame('in');
@@ -196,6 +240,8 @@ export function createGalleryController(setView, elements) {
     }
     const stagger = (el, i) => i * (DURATION / 5);
     const overlap = DURATION * 0.7;
+    const enterAt = leaving.length > 5 ? overlap * 1.33 : overlap;
+    showOverlayBefore(enterAt + stagger(null, entering.length - 1) + DURATION);
 
     anime
       .timeline()
@@ -223,7 +269,7 @@ export function createGalleryController(setView, elements) {
         duration: DURATION,
         delay: stagger,
         easing: 'easeOutCubic',
-        offset: leaving.length > 5 ? overlap * 1.33 : overlap,
+        offset: enterAt,
         begin() {
           if (!alive) return;
           showFrames();
@@ -359,11 +405,12 @@ export function createGalleryController(setView, elements) {
 
   const listeners = Object.entries({
     popstate: onPopState,
+    resize: aimOverlay,
     keydown: onKeyDown,
     touchstart: onTouchStart,
     touchmove: onTouchMove,
   });
-  const targetFor = (type) => (type === 'popstate' ? window : document);
+  const targetFor = (type) => (type === 'popstate' || type === 'resize' ? window : document);
   listeners.forEach(([type, listener]) => targetFor(type).addEventListener(type, listener));
 
   setView((view) => ({ ...view, category }));
@@ -381,12 +428,13 @@ export function createGalleryController(setView, elements) {
     },
 
     openPage(href) {
-      if (!transitioning) openOverlay(href);
+      if (!body().contains('overlayHidden')) openOverlay(href);
     },
 
     destroy() {
       alive = false;
       timeline?.pause();
+      showOverlay();
       endReveal?.();
       endHide?.();
       listeners.forEach(([type, listener]) => targetFor(type).removeEventListener(type, listener));

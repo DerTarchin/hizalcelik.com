@@ -447,12 +447,48 @@ template {
           align-items: center;
 }
 
-.hover body:not(.galleryTransitioning) .gallery-overlay:hover .overlay-btn,
-.hover body:not(.galleryTransitioning) .gallery-overlay:hover .overlay-tags,
-.no-hover body:not(.galleryTransitioning) .gallery-overlay .overlay-btn,
-.no-hover body:not(.galleryTransitioning) .gallery-overlay .overlay-tags {
+/* Barn doors: the button and tags open outwards from the line between the pictures behind them.
+   --seam is where that line crosses, --lean how far it leans; see src/lib/barn-doors.js.
+   The outline draws and the text fades in once the doors are open. */
+.doors,
+.overlay-btn:before {
+  --slack: max(var(--lean), -1 * var(--lean));
+  --left: 0px;
+  --right: 0px;
+  clip-path: polygon(
+    calc(var(--seam) - var(--lean) - var(--left)) 0,
+    calc(var(--seam) - var(--lean) + var(--right)) 0,
+    calc(var(--seam) + var(--lean) + var(--right)) 100%,
+    calc(var(--seam) + var(--lean) - var(--left)) 100%
+  );
+}
+.doors {
+  --seam: 50%;
+  --lean: 0px;
+  transition: clip-path .2s ease-in;
+}
+.doors > span,
+.doors > li { opacity: 0; transition: opacity .1s; }
+
+.hover body:not(.overlayHidden) .gallery-overlay:hover .doors,
+.no-hover body:not(.overlayHidden) .gallery-overlay .doors,
+.hover body:not(.overlayHidden) .gallery-overlay:hover .overlay-btn:before,
+.no-hover body:not(.overlayHidden) .gallery-overlay .overlay-btn:before {
+  --left: calc(var(--seam) + var(--slack));
+  --right: calc(100% - var(--seam) + var(--slack));
+}
+.hover body:not(.overlayHidden) .gallery-overlay:hover .doors,
+.no-hover body:not(.overlayHidden) .gallery-overlay .doors {
+  transition: clip-path .55s cubic-bezier(.65, 0, .2, 1);
+}
+.hover body:not(.overlayHidden) .gallery-overlay:hover .overlay-btn:before,
+.no-hover body:not(.overlayHidden) .gallery-overlay .overlay-btn:before {
+  transition: clip-path .6s cubic-bezier(.65, 0, .2, 1) .25s;
+}
+.hover body:not(.overlayHidden) .gallery-overlay:hover .doors > *,
+.no-hover body:not(.overlayHidden) .gallery-overlay .doors > * {
   opacity: 1;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=100)";
+  transition: opacity .4s .45s;
 }
 
 .overlay-btn {
@@ -466,13 +502,26 @@ template {
   padding: 1em .5em 1em 1em;
   text-transform: uppercase;
   border: .5em solid white;
-  box-shadow: inset 0 0 0 1px black;
   cursor: pointer;
-  opacity: 0;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
   outline: none!important;
   user-select: none;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-overlay .doors,
+  .gallery-overlay .doors > *,
+  .gallery-overlay .overlay-btn:before { transition: none !important; }
+}
+
+/* The outline. While the mouse is on the button, the moving lines take over. */
+.overlay-btn:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid black;
+  transition: clip-path .1s;
+}
+.overlay-btn:hover:before { visibility: hidden; }
 
 .overlay-tags-wrapper {
   position: absolute;
@@ -490,12 +539,11 @@ template {
   padding: .5em;
   background: white;
   max-width: 90%;
-  opacity: 0;
   overflow: auto;
   white-space: nowrap;
   position: relative;
-  -ms-filter:"progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
 }
+.overlay-tags:empty { display: none; }
 .overlay-tags::-webkit-scrollbar {
   display: none;
 }
@@ -1088,7 +1136,17 @@ template {
   .fullpage { padding: 45px 10px; }
   .close-container { height: 45px; padding: 0 10px; }
   #nav-mobile { display: block; }
-  body:not(.galleryTransitioning) .gallery-overlay .overlay-btn { opacity: 1; }
+  /* always open, with or without a mouse */
+  body:not(.overlayHidden) .gallery-overlay .overlay-btn,
+  body:not(.overlayHidden) .gallery-overlay .overlay-btn:before {
+    --left: calc(var(--seam) + var(--slack));
+    --right: calc(100% - var(--seam) + var(--slack));
+    transition: clip-path .55s cubic-bezier(.65, 0, .2, 1);
+  }
+  body:not(.overlayHidden) .gallery-overlay .overlay-btn > span {
+    opacity: 1;
+    transition: opacity .4s .45s;
+  }
   .overlay-title { font-size: 15px; }
   .overlay-tags { display: none; }
 }
