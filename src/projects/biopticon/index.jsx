@@ -81,11 +81,6 @@ export default function Content() {
           of my comfort zone!
         </p>
       </ImageCard>
-      <p>
-        By the end, I had designed and built over two dozen pages with working example data, along with
-        documentation describing how each component works and behaves, so their developers could take it from
-        there.
-      </p>
       <GalleryCard
         images={[
           'group.jpg',
@@ -98,6 +93,26 @@ export default function Content() {
         ]}
       >
         <h3>Showcase</h3>
+      </GalleryCard>
+      <p>
+        By the end, I had designed and built over two dozen pages with working example data, along with
+        documentation describing how each component works and behaves, so their developers could take it from
+        there.
+      </p>
+      <GalleryCard
+        images={[
+          'scanner_stand.jpg',
+          'scanner_front.jpg',
+          'scanner_down.jpg',
+          'scanner_straight.jpg',
+          'scanner.jpg',
+          'scanner_handheld.jpg',
+          'scanner_lift.jpg',
+          'scanner_lab.jpg',
+        ]}
+      >
+        <h3>Product Photography</h3>
+        <p>I was also hired to do some product photography of their patented 3D imaging device.</p>
       </GalleryCard>
     </>
   );

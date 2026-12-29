@@ -5,6 +5,8 @@ description: Add a project page to hizalcelik.com from a description and a folde
 
 # Add a project page
 
+The site is in `/Users/hizal/dev/sites/hizalcelik.com`. Every path and command below is relative to that folder, so work from there wherever this skill was started. Resolve the user's own paths (such as the image folder) first.
+
 You turn the user's material into `src/projects/<id>/` and an entry in `data/directory.json`. Scripts do the images and the scaffolding; you do the content. Read `src/projects/README.md` first: it has every component and directory field.
 
 ## 1. Collect
@@ -57,5 +59,8 @@ Edit `src/projects/<id>/index.jsx`, following the user's outline in their order:
 ## 5. Finish
 
 - Show the user the page and list anything you assumed.
-- Point out the rest of the checklist in `readme.txt` that applies (the "To add" sections in Todoist, `shorturl -sync` after publishing, video descriptions).
+- Point out the rest of the checklist in `readme.txt` that applies (the "To add" sections in Todoist, video descriptions).
 - Don't commit or push until the user says so. A push to `master` publishes the site.
+- **Always create the hiz.al short link for a new page.** It's part of publishing, so do it without asking. Once the deploy has finished and the page is live (the link copies its title and description from there), run `shorturl <id> http://hizalcelik.com/<id>`. It commits and pushes to the `hiz.al` repo by itself. Then check that `https://hiz.al/<id>` opens the page.
+- Don't use `shorturl -sync`: it looks for page folders at the top of this repo, where they no longer are, and would publish a link to `dist` instead.
+- If you later change the page's title or description, run the same command again to update the link.

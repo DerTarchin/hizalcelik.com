@@ -23,5 +23,13 @@
   "tables.jpg": {"size": "2000x1125", "title": "Components - Tables"},
   "tgi.jpg": {"size": "2000x1611", "title": "Tumor Growth Inhibition"},
   "sidebar.jpg": {"size": "900x1000", "title": "Navigation", "cap": "Early design of the expandable sidebar."},
-  "parameters.jpg": {"size": "620x670", "title": "Inputs and Controls", "cap": "Dropdown, toggles, text inputs and checkboxes."}
+  "parameters.jpg": {"size": "620x670", "title": "Inputs and Controls", "cap": "Dropdown, toggles, text inputs and checkboxes."},
+  "scanner.jpg": {"size": "2000x1334", "title": "3D Imaging Device"},
+  "scanner_front.jpg": {"size": "1334x2000", "title": "3D Imaging Device", "cap": "On its stand."},
+  "scanner_handheld.jpg": {"size": "2000x1334", "title": "3D Imaging Device"},
+  "scanner_lab.jpg": {"size": "2000x1333", "title": "3D Imaging Device", "cap": "In use in the lab, with the original software in the background."},
+  "scanner_stand.jpg": {"size": "1334x2000", "title": "3D Imaging Device", "cap": "On its stand."},
+  "scanner_down.jpg": {"size": "1334x2000", "title": "3D Imaging Device", "cap": "Facing down, on its stand."},
+  "scanner_lift.jpg": {"size": "2000x1334", "title": "3D Imaging Device", "cap": "Lifting it off its stand."},
+  "scanner_straight.jpg": {"size": "1334x2000", "title": "3D Imaging Device", "cap": "Front view, on its stand."}
 }

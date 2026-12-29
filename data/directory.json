@@ -213,14 +213,15 @@
             "title": "Tumor Imaging Software Design",
             "info": "A redesign and component library for Biopticon.",
             "year": 2019,
-            "tags": ".NET, UI, UX, code, design",
+            "tags": ".NET, UI, UX, code, design, photography",
             "meta": "professional work, front end",
             "page": {
                 "header": [
                     {
                         "category": [
                             "[UI/UX Design](?design + \"ui\")",
-                            "Code"
+                            "Code",
+                            "[Photo](?photography)"
                         ],
                         "date": [
                             "2019"
