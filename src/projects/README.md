@@ -13,7 +13,7 @@ Everything else about a project is its entry in `data/directory.json`.
 Import them from `@/components`. Images are filenames from the page's `images.json`.
 
 ```jsx
-// Main image; `double` puts two side by side, `gap` adds 5px between them
+// Main image; `double` puts two side by side, `gap` adds 5px between them, `even` matches heights
 <FullImage image="main.jpg" spaced />
 <FullImage images={['a.jpg', 'b.jpg']} double gap spaced />
 

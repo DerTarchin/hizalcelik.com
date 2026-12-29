@@ -6,14 +6,14 @@ import { cx } from './classes';
 import { useImages, useIsOverlay, useProjectId } from './ProjectContext';
 
 /** One zoomable image: a tiny blurred placeholder that sharpens once it's on screen. */
-function Thumbnail({ image, isFull, hidden }) {
+function Thumbnail({ image, isFull, hidden, style }) {
   const sources = isFull
     ? { 'data-src': image.full }
     : image.isGif
       ? { 'data-src': image.full }
       : { 'data-src-s': image.medium, 'data-src': `${image.medium}|${image.large}` };
   return (
-    <a href={image.full} data-size={image.size} id={image.id}>
+    <a href={image.full} data-size={image.size} id={image.id} style={style}>
       <img
         className={cx('b-lazy', isFull && 'img-single')}
         {...sources}
@@ -34,8 +34,14 @@ function Thumbnail({ image, isFull, hidden }) {
 const clickedIndex = (event) =>
   [...event.currentTarget.children].indexOf(event.target.closest('a'));
 
+/** Shares a row's width by shape, so images of different shapes end up the same height. */
+function evenStyle(image) {
+  const [width, height] = image.size.split('x').map(Number);
+  return { flex: `${width / height} 1 0`, minWidth: 0 };
+}
+
 /** A set of images that open together in the lightbox. The other components build on this. */
-export function ImageGroup({ images, isFull, className, ...rest }) {
+export function ImageGroup({ images, isFull, even, className, ...rest }) {
   const resolved = useImages(images);
   function onClick(event) {
     event.preventDefault();
@@ -45,18 +51,22 @@ export function ImageGroup({ images, isFull, className, ...rest }) {
   return (
     <div className={cx('ps-img', className)} onClick={onClick} {...rest}>
       {resolved.map((image, i) => (
-        <Thumbnail key={i} image={image} isFull={isFull} />
+        <Thumbnail key={i} image={image} isFull={isFull} style={even ? evenStyle(image) : undefined} />
       ))}
     </div>
   );
 }
 
-/** Full-width image. With `double`, two side by side (`gap` puts 5px between them). */
-export function FullImage({ image, images = [image], spaced, double, gap, className, ...rest }) {
+/**
+ * Full-width image. With `double`, two side by side: `gap` puts 5px between them, and `even`
+ * gives them the same height when their shapes differ.
+ */
+export function FullImage({ image, images = [image], spaced, double, gap, even, className, ...rest }) {
   return (
     <ImageGroup
       images={images}
       isFull
+      even={even}
       className={cx('full', spaced && 'spaced', double && 'img-double', gap && 'with-gap', className)}
       {...rest}
     />

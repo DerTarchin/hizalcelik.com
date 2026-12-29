@@ -209,6 +209,30 @@
                 "endphoto6.jpg"
             ]
         },
+        "biopticon": {
+            "title": "Tumor Imaging Software Design",
+            "info": "A redesign and component library for Biopticon.",
+            "year": 2019,
+            "tags": ".NET, UI, UX, code, design",
+            "meta": "professional work, front end",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "[UI/UX Design](?design + \"ui\")",
+                            "Code"
+                        ],
+                        "date": [
+                            "2019"
+                        ]
+                    },
+                    {
+                        "technologies used": "[.NET](https://dotnet.microsoft.com/), [WPF](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/), [MahApps.Metro](https://mahapps.com/), LiveCharts, [Microsoft PowerPoint](https://products.office.com/en-us/powerpoint)",
+                        "client": "[Biopticon](https://biopticon.com/)"
+                    }
+                ]
+            }
+        },
         "singularity": {
             "title": "Singularity",
             "info": "Fractal-generated sci-fi music video for De Lirium's Order.",

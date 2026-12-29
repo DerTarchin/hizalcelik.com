@@ -440,6 +440,11 @@ blockquote .code-window .srclink {
   margin-top: 20px;
 }
 
+/* Paragraphs in a row. Captions and notes (.sub) keep their distance from the text after them. */
+.project-content > p:not(.sub) + p:not(.sub, .spaced) {
+  margin-top: 20px;
+}
+
 .project-content > :first-child {
   margin-top: 0!important;
 }
