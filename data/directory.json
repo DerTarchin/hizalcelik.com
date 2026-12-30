@@ -212,7 +212,7 @@
         "biopticon": {
             "title": "Tumor Imaging Software Design",
             "info": "A redesign and component library for Biopticon.",
-            "year": 2019,
+            "year": "2015-16, 2019",
             "tags": ".NET, UI, UX, code, design, photography",
             "meta": "professional work, front end, product photography",
             "page": {
@@ -224,6 +224,8 @@
                             "[Photo](?photography)"
                         ],
                         "date": [
+                            "2015",
+                            "2016",
                             "2019"
                         ]
                     },

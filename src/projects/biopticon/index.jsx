@@ -112,7 +112,9 @@ export default function Content() {
         ]}
       >
         <h3>Product Photography</h3>
-        <p>I was also hired to do some product photography of their patented 3D imaging device.</p>
+        <p>
+          I was also hired in 2015 and 2016 to do some product photography of their patented 3D imaging device.
+        </p>
       </GalleryCard>
     </>
   );
