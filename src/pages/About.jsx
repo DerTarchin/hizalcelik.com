@@ -49,7 +49,7 @@ export default function About() {
         <p style={{ margin: '0 0 20px 0' }}>
            Studied <a href="https://www.isri.cmu.edu/index.html" target="_blank">
             Software Engineering
-          </a> and <a href="Darya Kharabi" target="_blank">
+          </a> and <a href="https://art.cmu.edu/" target="_blank">
             Electronic and Time-Based Media
           </a> at Carnegie Mellon University, Class of 2018. </p>
         <Tabs>

@@ -23,7 +23,7 @@ export default function Content() {
         This project was created with <a href="http://www.adelakapuscinska.com" target="_blank">
           Adela Kapuścińska
         </a>
-        , starring <a href="https://daryakharabi.com/INFO" target="_blank">
+        , starring <a href="https://daryakharabi.com/" target="_blank">
           Darya Kharabi
         </a>
         , <a href="https://www.linkedin.com/in/eleutherado/" target="_blank">
@@ -220,7 +220,7 @@ export default function Content() {
       <p id="planning">
         We spent weeks brainstorming, researching and discussing this concept of telepathic projection of
         thoughts for communication and connection purposes, and all the ways such a society might be different
-        from ours. We came up with <a href="futures">a few different "steps" of history</a> for this concept,
+        from ours. We came up with <a href="#futures">a few different "steps" of history</a> for this concept,
         ranging from now to the far future, and settled on making the film about two people from a time when
         everyone has been "implanted" with this technology, but it is still new for many people (perhaps only
         10-20 years of mainstream adoption of the tech).
@@ -383,7 +383,7 @@ export default function Content() {
           Suzie Silver
         </a> (a sci-fi enthusiast and experimental video artist). The project spanned several months, revolving
         around <a href="#planning">planning</a>, <a href="#locs">location scouting</a>, <a href="#intro">filming</a>, and <ImageLink image="editing1">editing</ImageLink>. It also involved
-        countless hours of <a href="references">research</a>, <a href="#brainstorming">brainstorming</a> and <a href="#experiments">thought experiments</a> with my partner Adela. We also met with <a target="_blank" href="https://www.linkedin.com/in/awiscomb/">
+        countless hours of <a href="#references">research</a>, <a href="#brainstorming">brainstorming</a> and <a href="#experiments">thought experiments</a> with my partner Adela. We also met with <a target="_blank" href="https://www.linkedin.com/in/awiscomb/">
           Ph.D. Candidate Avery J. Wiscomb
         </a>
         , who has done significant work in the field of telepathy and other futuristic concepts. Ultimately,

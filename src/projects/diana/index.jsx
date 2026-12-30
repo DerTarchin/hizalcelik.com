@@ -9,15 +9,15 @@ export default function Content() {
         for Diana to add new projects and pages with limited coding needed.
       </p>
       <p className="sub muted">
-        You can view the website by visiting <a target="_blank" href="http://dianaconnolly.me/">
+        You can view the website by visiting <a target="_blank" href="https://dianaconnolly.me/">
           dianaconnolly.me
         </a>
         , or find it below.
       </p>
-      <Embed src="http://dianaconnolly.me/" spaced id="demo" />
+      <Embed src="https://dianaconnolly.me/" spaced id="demo" />
       <p className="sub ta-right">
         <em>
-          <a href="http://dianaconnolly.me/" target="_blank">
+          <a href="https://dianaconnolly.me/" target="_blank">
             Click here
           </a> to view in fullscreen.
         </em>
