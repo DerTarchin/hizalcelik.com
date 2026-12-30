@@ -13,7 +13,7 @@ export default function Content() {
         <em>
           You can view the original project documentation <a
             target="_blank"
-            href="http://golancourses.net/2014_60210a/hc/12/12/final-project-follower-robot/"
+            href="https://ems.andrew.cmu.edu/2014_60210a/hc/12/12/final-project-follower-robot/"
           >
             on the class website
           </a>

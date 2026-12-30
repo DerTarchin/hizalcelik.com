@@ -19,7 +19,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can view the original project documentation <a target="_blank" href="http://golancourses.net/excap17/hizlik/02/14/hizlik-portraits-temp/">
+          You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/02/14/hizlik-portraits-temp/">
             on the class website
           </a>
           , and Soonho's interpretation of this portrait assignment <a target="_blank" href="/childhoodrevisited">

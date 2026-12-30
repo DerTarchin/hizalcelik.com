@@ -13,15 +13,15 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can view the original project documentation on our class website for the <a target="_blank" href="http://golancourses.net/2014_60210a/hc/10/01/one-line-game-keep-it-up/">
+          You can view the original project documentation on our class website for the <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/one-line-game-keep-it-up/">
             one line
           </a>
-          , <a target="_blank" href="http://golancourses.net/2014_60210a/hc/10/01/ten-lines-evade-the-lines/">
+          , <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/ten-lines-evade-the-lines/">
             ten line
           </a>
           , and <a
             target="_blank"
-            href="http://golancourses.net/2014_60210a/hc/10/01/one-thousand-lines-perlin-mess/"
+            href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/one-thousand-lines-perlin-mess/"
           >
             thousand line
           </a> projects.

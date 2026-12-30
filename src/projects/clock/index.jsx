@@ -13,7 +13,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can view the original project documentation <a target="_blank" href="http://golancourses.net/2014_60210a/hc/10/01/clock-in-clock-wip/">
+          You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/clock-in-clock-wip/">
             on the class website
           </a>
           , or download and run the <a target="_blank" href="https://drive.google.com/open?id=1DRYG444NcpsKXxk0INxGHEzs_dINdkhV">

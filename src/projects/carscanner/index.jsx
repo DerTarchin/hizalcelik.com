@@ -10,7 +10,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can view the original project documentation <a target="_blank" href="http://golancourses.net/excap17/hizlik/05/10/hizlik-final/">
+          You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/05/10/hizlik-final/">
             on the class website
           </a>
           . This was part of a class-wide experimental capture capstone project, and was part of a <a href="#exhibition">class exhibition</a>. This project is also <a
@@ -108,7 +108,7 @@ export default function Content() {
           ways-first I used an average of the edges to cut off outliers. Then I extended the points closest to
           the edge horizontally until they reached the edge. And lastly, any missing points inside the mesh
           would be filled in using linear interpolation between the two nearest points on either side. This
-          helped create a watertight top-side mesh. Then with the help of student <a href="http://golancourses.net/excap17/author/gloeilamp/" target="_blank">
+          helped create a watertight top-side mesh. Then with the help of student <a href="https://ems.andrew.cmu.edu/excap17/author/gloeilamp/" target="_blank">
             gloeilamp
           </a>
           , the watertight 3D model was created in Rhino 3D and readied for printing using the MakerBot.
@@ -162,7 +162,7 @@ export default function Content() {
         , teaching assistant <a href="http://www.clairesophie.com/contact-1/" target="_blank">
           Claire Hentschker
         </a>
-        , and <a href="http://golancourses.net/excap17/author/gloeilamp/" target="_blank">
+        , and <a href="https://ems.andrew.cmu.edu/excap17/author/gloeilamp/" target="_blank">
           Gloeilamp
         </a>
       </p>

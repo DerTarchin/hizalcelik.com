@@ -14,7 +14,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can view the original project documentation <a target="_blank" href="http://golancourses.net/2014_60210a/hc/09/24/everlight/">
+          You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/09/24/everlight/">
             on the class website
           </a>
           .

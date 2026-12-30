@@ -47,7 +47,7 @@ export default function About() {
 
       <div>
         <p style={{ margin: '0 0 20px 0' }}>
-           Studied <a href="https://www.isri.cmu.edu/index.html" target="_blank">
+           Studied <a href="https://s3d.cmu.edu/" target="_blank">
             Software Engineering
           </a> and <a href="https://art.cmu.edu/" target="_blank">
             Electronic and Time-Based Media
