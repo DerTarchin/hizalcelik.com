@@ -28,7 +28,8 @@ Import them from `@/components`. Images are filenames from the page's `images.js
   <h3>Title</h3>
 </GalleryCard>
 
-// Gallery without a card
+// Gallery without a card. Either way, images keep their order and fill the width in rows of
+// equal height, whatever their shapes (src/lib/justify.js)
 <ImageGrid images={['1.jpg', '2.jpg']} spaced />
 
 // Text in a card

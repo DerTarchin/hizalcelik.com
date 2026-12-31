@@ -7,7 +7,16 @@
 // freezes scrolling for a moment.
 const MARGIN = { frame: '100%', other: '100px' };
 
+/** Images in a grid: the smallest file that looks sharp at the height it's shown at. */
+function gridSourceOf(element) {
+  // More than twice the pixels is hard to see, and so is a file that's stretched a little.
+  const height = (element.clientHeight * Math.min(window.devicePixelRatio, 2)) / 1.5;
+  const source = (name) => element.getAttribute(name);
+  return source(height <= 200 ? 'data-src-200' : height <= 400 ? 'data-src-400' : 'data-src');
+}
+
 function sourceOf(element) {
+  if (element.hasAttribute('data-src-200')) return gridSourceOf(element);
   const { srcS, srcM, src } = element.dataset;
   const width = window.screen.width;
   const [normal, dense] = ((width <= 767 && srcS) || (width > 767 && width <= 1200 && srcM) || src || '').split('|');
@@ -39,7 +48,7 @@ async function load(element) {
   } else if ('src' in element) element.src = src;
   else element.style.backgroundImage = `url("${src}")`;
   element.classList.add('b-loaded');
-  for (const name of ['data-src', 'data-src-s', 'data-src-m']) element.removeAttribute(name);
+  for (const name of ['data-src', 'data-src-s', 'data-src-m', 'data-src-200', 'data-src-400']) element.removeAttribute(name);
 }
 
 export function initLazyLoading() {

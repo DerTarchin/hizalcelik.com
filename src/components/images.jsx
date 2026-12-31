@@ -1,19 +1,29 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { animateCardImage, fitCardImage } from '@/lib/card-image';
 import { canHover } from '@/lib/environment';
+import { justify } from '@/lib/justify';
 import { openLightbox } from '@/lib/lightbox';
 import { cx } from './classes';
 import { useImages, useIsOverlay, useProjectId } from './ProjectContext';
+
+/** Images in a grid come in many sizes, so lazy.js picks the file by the height it's shown at. */
+const gridSources = (image) => ({ 'data-src-200': image.medium, 'data-src-400': image.large, 'data-src': image.full });
+
+/** Width / height of an image's file. */
+function ratioOf(image) {
+  const [width, height] = (image.fullShape ?? image.shape).split('/').map(Number);
+  return width / height;
+}
 
 /**
  * One zoomable image: a tiny blurred placeholder that sharpens once it's on screen.
  * An .mp4 plays like a GIF: silent, looping and without controls.
  */
-function Thumbnail({ image, isFull, hidden, style }) {
-  const sources = isFull
+function Thumbnail({ image, isFull, inGrid, hidden, style }) {
+  const sources = isFull || image.isGif
     ? { 'data-src': image.full }
-    : image.isGif
-      ? { 'data-src': image.full }
+    : inGrid
+      ? gridSources(image)
       : { 'data-src-s': image.medium, 'data-src': `${image.medium}|${image.large}` };
   const shared = {
     className: cx('b-lazy', isFull && 'img-single'),
@@ -59,8 +69,9 @@ function evenStyle(image) {
 }
 
 /** A set of images that open together in the lightbox. The other components build on this. */
-export function ImageGroup({ images, isFull, even, className, ...rest }) {
+export function ImageGroup({ images, isFull, even, grid, className, ...rest }) {
   const resolved = useImages(images);
+  const styles = grid ? justify(resolved.map(ratioOf), grid === 'small') : even ? resolved.map(evenStyle) : [];
   function onClick(event) {
     event.preventDefault();
     const index = clickedIndex(event);
@@ -69,7 +80,7 @@ export function ImageGroup({ images, isFull, even, className, ...rest }) {
   return (
     <div className={cx('ps-img', className)} onClick={onClick} {...rest}>
       {resolved.map((image, i) => (
-        <Thumbnail key={i} image={image} isFull={isFull} style={even ? evenStyle(image) : undefined} />
+        <Thumbnail key={i} image={image} isFull={isFull} inGrid={Boolean(grid)} style={styles[i]} />
       ))}
     </div>
   );
@@ -91,12 +102,13 @@ export function FullImage({ image, images = [image], spaced, double, gap, even, 
   );
 }
 
-/** Rows of thumbnails. */
+/** Rows of images that fill the width, each row as high as its images allow. */
 export function ImageGrid({ images, spaced, small, className, ...rest }) {
   return (
     <ImageGroup
       images={images}
-      className={cx('img-grid', small && 'img-small', spaced && 'spaced', className)}
+      grid={small ? 'small' : 'normal'}
+      className={cx('img-grid', spaced && 'spaced', className)}
       {...rest}
     />
   );
@@ -173,15 +185,16 @@ export function ImageLink({ image, children }) {
   );
 }
 
-/** A grid of thumbnails that link somewhere else instead of opening the lightbox. */
+/** A grid of images that link somewhere else instead of opening the lightbox. */
 export function LinkedImages({ items }) {
-  const base = `/assets/media/indie/${useProjectId()}`;
+  const images = useImages(items.map(({ image }) => image));
+  const styles = justify(images.map(ratioOf));
   return (
     <div className="img-grid">
       {!useIsOverlay() && <style>{'.img-grid a:hover { opacity: .5; cursor: pointer!important; }'}</style>}
-      {items.map(({ href, image }) => (
-        <a key={href} target="_blank" href={href}>
-          <img className="b-lazy" data-src={`${base}/full/${image}`} src={`${base}/thumb-xs/${image}`} />
+      {items.map(({ href }, i) => (
+        <a key={href} target="_blank" href={href} style={styles[i]}>
+          <img className="b-lazy" {...gridSources(images[i])} src={images[i].tiny} alt={images[i].title ?? ''} />
         </a>
       ))}
     </div>

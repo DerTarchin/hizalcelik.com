@@ -121,11 +121,6 @@ blockquote .card-img-static img { height: 60px; }
 blockquote .card-img-static img.doc { height: 80px; }
 blockquote .card-gallery { padding: 10px; }
 blockquote .card-gallery.black { background: black; }
-blockquote .card-gallery .img-grid { 
-  justify-content: center;
-  align-items: center;
-  margin: 5px 0 0 0;
-}
 blockquote.source a { text-decoration: none; cursor: pointer; }
 blockquote.source:hover { filter: brightness(2); }
 blockquote .code-window {
@@ -217,33 +212,38 @@ blockquote .code-window .srclink {
   flex-grow: 0;
 }
 
+/* Rows that fill the width. src/lib/justify.js sets the shape of each image, and its width for
+   five sizes of grid. The widths leave a pixel to spare and the images grow into it, so that
+   rounding never pushes one to the next row. */
 .img-grid {
+  container-type: inline-size;
   width: 100%;
-  min-height: 10px;
-  display: -webkit-box;
-  display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
-  -ms-flex-item-align: start;
-      align-self: flex-start;
-  overflow: hidden;
-}
-
-.img-grid img, .img-grid video {
-  margin: 5px;
-  height: 200px;
-  display: inline-block;
-  -ms-flex-negative: 0;
-      flex-shrink: 0;
-  outline: none;
+  flex-wrap: wrap;
+  gap: 10px; /* also in justify.js */
 }
 
 .img-grid a {
-  margin: 5px;
+  --width: var(--xl);
+  flex: var(--ratio) 1 calc(var(--width) - 1px);
+  min-width: 0;
+  aspect-ratio: var(--ratio);
   overflow: hidden;
-  display: flex;
   position: relative;
+}
+@container (max-width: 1020px) { .img-grid a { --width: var(--l); } }
+@container (max-width: 760px) { .img-grid a { --width: var(--m); } }
+@container (max-width: 560px) { .img-grid a { --width: var(--s); } }
+@container (max-width: 410px) { .img-grid a { --width: var(--xs); } }
+
+.img-grid img, .img-grid video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  outline: none;
 }
 
 .ps-img.full {
@@ -275,10 +275,6 @@ blockquote .code-window .srclink {
   -webkit-transform: scale(1.2) translate(-50%, -50%);
       -ms-transform: scale(1.2) translate(-50%, -50%);
           transform: scale(1.2) translate(-50%, -50%);
-}
-
-.img-grid.img-small img, .img-grid.img-small video {
-  height: 75px;
 }
 
 .img-grid .b-lazy {
@@ -326,8 +322,6 @@ blockquote .code-window .srclink {
 .parallel.v-mid { -webkit-box-align: center; -ms-flex-align: center; -ms-grid-row-align: center; align-items: center; }
 .parallel > * { width: 100%; }
 .parallel .img-grid { margin-bottom: 0; }
-.parallel .img-grid img,
-.parallel > *:first-child.img-grid { -webkit-box-pack: end; -ms-flex-pack: end; justify-content: flex-end; }
 .parallel > * > *:first-child { margin-top: 0; }
 
 .parallel .width25 {
@@ -940,10 +934,7 @@ div.awesomplete {
     width: 100%;
   }
   .parallel .ta-right { text-align: left; }
-  .parallel > *:first-child.img-grid { -webkit-box-pack: start; -ms-flex-pack: start; justify-content: flex-start; }
   .parallel .img-grid { -webkit-box-ordinal-group: 100; -ms-flex-order: 99; order: 99; }
-  .img-grid img, .img-grid video { margin: 3px; height: 115px; }
-  .img-grid.img-small img, .img-grid.img-small video { height: 50px; }
   .fullpage { font-size: 15px; }
   .project-header { margin-bottom: 35px; }
   .indie .project-header { margin-top: 35px; }
@@ -994,13 +985,6 @@ div.awesomplete {
   }
   .projindex .thumb-overlay span {
     border: 0;
-  }
-  .img-grid img, .img-grid video {
-    margin: 2px;
-    height: 75px;
-  }
-  .img-grid.img-small img, .img-grid.img-small video {
-    height: 30px;
   }
   .footer-tags a {
     padding: .8em .8em .8em 1.2em;
