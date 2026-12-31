@@ -671,7 +671,7 @@ Equivalence
             </a>
             {`
 > `}
-            <a target="_blank" href="http://www.eyetap.org/papers/docs/UberveillanceBook.pdf">
+            <a target="_blank" href="https://www.igi-global.com/book/uberveillance-social-implications-microchip-implants/76728">
               Uberveillance
             </a>
             {`

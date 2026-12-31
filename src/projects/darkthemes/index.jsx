@@ -14,7 +14,7 @@ export default function Content() {
         >
           Stylus
         </a>
-        . Some of these styles were initiall started as a project for <a target="_blank" href="http://tradethetrend.guru">
+        . Some of these styles were initiall started as a project for <a target="_blank" href="https://web.archive.org/web/20180818224108/http://www.tradethetrend.guru/">
           TradeTheTrend
         </a>
         .
