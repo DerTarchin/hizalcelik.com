@@ -13,7 +13,7 @@ export default function Content() {
         </em>
       </p>
       <p>
-        <a target="_blank" href="https://www.deliriumsorder.net/">
+        <a target="_blank" href="https://deliriumsorder.bandcamp.com/">
           De Lirium's Order
         </a>
         , a Finnish technical death metal band, contacted me earlier this year with the opportunity to create

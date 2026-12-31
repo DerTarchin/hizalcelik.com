@@ -5,7 +5,7 @@ export default function Content() {
     <>
       <p>
         This wild, colorful video was designed as a backdrop to a team performing in Pittsburgh's annual
-        fashion show <a href="https://lunargala.org/" target="_blank">
+        fashion show <a href="https://www.lunargala.org/" target="_blank">
           Lunar Gala
         </a> (this is the <a href="https://www.youtube.com/watch?v=qA_eEz5e2Go" target="_blank">
           2015 promo

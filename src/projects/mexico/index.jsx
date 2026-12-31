@@ -113,7 +113,7 @@ export default function Content() {
         </p>
         <p>
           The <ImageLink image="explorations8">circle/Pac-Man shaped patterns</ImageLink> turned out to be
-          farmland using <a href="https://livinghistoryfarm.org/farminginthe50s/water_07.html" target="_blank">
+          farmland using <a href="https://livinghistoryfarm.org/farming-in-the-1950s/water/how-pivots-work/" target="_blank">
             center pivot irrigation systems
           </a>
           , which spin around to water a field in a circular motion. The <ImageLink image="explorations6">desert-like areas with spots</ImageLink> of baldness, like a

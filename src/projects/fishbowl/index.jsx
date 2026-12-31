@@ -11,13 +11,13 @@ export default function Content() {
         we learned throughout the semester.
       </p>
       <p className="sub">
-        This project was created by <a href="https://www.emilyzhou.space/" target="_blank">
+        This project was created by <a href="https://www.linkedin.com/in/emily-zhou-62a16485/" target="_blank">
           Emily Zhou
         </a>
         , <a href="https://www.vidyavinnakota.com/" target="_blank">
           Vidya Vinnakota
         </a>
-        , <a href="https://keithmaverick.com/#/">Keith Yeung</a>, <a href="https://www.stkuo.com/" target="_blank">
+        , <a href="https://keithmaverick.com/#/">Keith Yeung</a>, <a href="https://www.linkedin.com/in/shih-tsui-ariel-kuo-34721393/" target="_blank">
           Ariel Kuo
         </a> and myself.
       </p>

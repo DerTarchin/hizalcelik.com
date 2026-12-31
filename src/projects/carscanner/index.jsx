@@ -159,7 +159,7 @@ export default function Content() {
         Special thanks to Professor <a className="http://www.flong.com/contact/" target="_blank">
           Golan Levin
         </a>
-        , teaching assistant <a href="http://www.clairesophie.com/contact-1/" target="_blank">
+        , teaching assistant <a href="https://clairesophie.com/" target="_blank">
           Claire Hentschker
         </a>
         , and <a href="https://ems.andrew.cmu.edu/excap17/author/gloeilamp/" target="_blank">

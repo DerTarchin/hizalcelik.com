@@ -20,7 +20,7 @@ export default function Content() {
         concept.
       </p>
       <p className="sub">
-        This project was created with <a href="http://www.adelakapuscinska.com" target="_blank">
+        This project was created with <a href="https://www.linkedin.com/in/akapx/" target="_blank">
           Adela Kapuścińska
         </a>
         , starring <a href="https://daryakharabi.com/" target="_blank">
@@ -473,7 +473,7 @@ export default function Content() {
             </a>
             {`
 > `}
-            <a target="_blank" href="https://serendip.brynmawr.edu/exchange/jingber/speech-and-thought">
+            <a target="_blank" href="https://web.archive.org/web/20170923044243/http://serendip.brynmawr.edu/exchange/jingber/speech-and-thought">
               Speech &amp; Thought
             </a>
             {`
@@ -504,7 +504,7 @@ export default function Content() {
 
 On LOT
 > `}
-            <a target="_blank" href="http://host.uniroma3.it/progetti/kant/field/lot.html">
+            <a target="_blank" href="https://web.archive.org/web/20190105184724/http://host.uniroma3.it/progetti/kant/field/lot.html">
               Kant: LOT
             </a>
             {`
@@ -624,13 +624,13 @@ Equivalence
 > `}
             <a
               target="_blank"
-              href="https://www.charityscience.com/blog/what-does-it-take-to-be-a-truly-transparent-organization"
+              href="https://web.archive.org/web/20181231173528/http://www.charityscience.com/blog/what-does-it-take-to-be-a-truly-transparent-organization"
             >
               To Be A Truly Transparent Org
             </a>
             {`
 > `}
-            <a target="_blank" href="http://declineofscarcity.com/?p=2023">
+            <a target="_blank" href="https://web.archive.org/web/20190522134529/http://declineofscarcity.com/?p=2023">
               Can We Really Expect Privacy Controls in a Transparent Society
             </a>
             {`

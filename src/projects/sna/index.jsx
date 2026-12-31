@@ -158,7 +158,7 @@ Sentiment (SentimentEnum)`}</code>
             </p>
             <h4>SimpleJson Parsing</h4>
             <p>
-              These classes are wrappers around the <a href="http://www.json.org/java/" target="_blank">
+              These classes are wrappers around the <a href="https://github.com/stleary/JSON-java" target="_blank">
                 Json parsing library
               </a>
               . We call it <code>'Simple'</code> because all the JSON parsing methods in the library throw an

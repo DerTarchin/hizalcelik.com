@@ -264,7 +264,7 @@
                     },
                     {
                         "technologies used": "[Mandelbulb 3D](http://mandelbulb.com/), [Premiere Pro](https://www.adobe.com/products/premiere.html), [After Effects](https://www.adobe.com/products/aftereffects.html), [Photoshop](https://www.adobe.com/products/photoshop.html)",
-                        "client": "[De Lirium's Order](https://www.deliriumsorder.net/)"
+                        "client": "[De Lirium's Order](https://deliriumsorder.bandcamp.com/)"
                     }
                 ]
             }
@@ -725,7 +725,7 @@
                         ]
                     },
                     {
-                        "technologies used": "Modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate)",
+                        "technologies used": "Modified [Traxxas Slash 4x4](https://traxxas.com/slash-4x4-brushless-68454-4)",
                         "course": "[Intro to Contextual Practice](http://cp.art.cmu.edu/)"
                     }
                 ],
@@ -1269,7 +1269,7 @@
                         ]
                     },
                     {
-                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [Pixy2 Camera](https://pixycam.com/), [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/slash-4x4-brushless-68454-4), [Pixy2 Camera](https://pixycam.com/), [Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3)",
                         "course": "[Electronic Media Studio: Interactivity](https://ems.andrew.cmu.edu/2014_60210a/)"
                     }
                 ]
@@ -1300,7 +1300,7 @@
                         ]
                     },
                     {
-                        "technologies used": "Python, [Pygame](https://www.pygame.org/news), [Photoshop](http://www.adobe.com/products/photoshop.html)",
+                        "technologies used": "Python, [Pygame](https://www.pygame.org/docs/), [Photoshop](http://www.adobe.com/products/photoshop.html)",
                         "course": "[Fundumentals of Programming and CS](http://www.kosbie.net/cmu/fall-14/15-112/syllabus.html)"
                     }
                 ]
@@ -1323,7 +1323,7 @@
                         ]
                     },
                     {
-                        "technologies used": "[Processing 2](https://processing.org/), [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "technologies used": "[Processing 2](https://processing.org/), [Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3)",
                         "course": "[Electronic Media Studio: Interactivity](https://ems.andrew.cmu.edu/2014_60210a/)"
                     }
                 ],
@@ -1388,7 +1388,7 @@
                         ]
                     },
                     {
-                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [line laser diode](https://www.adafruit.com/product/1057), [GoPro Hero 3](https://gopro.com/en/us/update/hero3), [Rhino 3D](https://www.rhino3d.com/), [Sketchfab](https://sketchfab.com/), [MakerBot](https://www.makerbot.com/)",
+                        "technologies used": "[Processing 2](https://processing.org/), modified [Traxxas Slash 4x4](https://traxxas.com/slash-4x4-brushless-68454-4), [line laser diode](https://www.adafruit.com/product/1057), [GoPro Hero 3](https://gopro.com/en/us/update/hero3), [Rhino 3D](https://www.rhino3d.com/), [Sketchfab](https://sketchfab.com/), [MakerBot](https://www.makerbot.com/)",
                         "course": "[Experimental Capture](https://ems.andrew.cmu.edu/excap17/)"
                     }
                 ]
@@ -1421,7 +1421,7 @@
                         ]
                     },
                     {
-                        "technologies used": "modified [Traxxas Slash 4x4](https://traxxas.com/products/models/electric/slash-4x4-ultimate), [GoPro Hero 3](https://gopro.com/en/us/update/hero3),",
+                        "technologies used": "modified [Traxxas Slash 4x4](https://traxxas.com/slash-4x4-brushless-68454-4), [GoPro Hero 3](https://gopro.com/en/us/update/hero3),",
                         "course": "[Experimental Capture](https://ems.andrew.cmu.edu/excap17/)"
                     }
                 ]
@@ -2442,7 +2442,7 @@
                         ]
                     },
                     {
-                        "technologies used": "[Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)",
+                        "technologies used": "[Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3)",
                         "course": "[Electronic Media Studio: Interactivity](https://ems.andrew.cmu.edu/2014_60210a/)"
                     }
                 ],
@@ -2697,7 +2697,7 @@
                         ]
                     },
                     {
-                        "technologies used": "[Processing 2](https://processing.org/), [CMU Motion Capture Lab](http://mocap.cs.cmu.edu/)",
+                        "technologies used": "[Processing 2](https://processing.org/), [CMU Motion Capture Lab](https://web.archive.org/web/20231229173125/http://mocap.cs.cmu.edu/)",
                         "course": "[Interactivty and Computation](https://ems.andrew.cmu.edu/2016-60212/)"
                     }
                 ],
