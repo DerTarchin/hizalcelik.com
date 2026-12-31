@@ -11,11 +11,8 @@ function measure(img) {
   const boxWidth = box.offsetWidth;
   const boxHeight = box.offsetHeight;
   const ratio = width / height;
-  const boxRatio = boxWidth / boxHeight;
-  const flip = (width > height && ratio < boxRatio) || (width < height && ratio > boxRatio);
-
-  const fillsHeight =
-    (width > height && !flip) || (width < height && flip) || (width === height && boxWidth <= boxHeight);
+  // Wider than the box: as high as the box, with the sides cut off. Otherwise the other way around.
+  const fillsHeight = ratio >= boxWidth / boxHeight;
   return {
     current: { width: img.offsetWidth || width, height: img.offsetHeight || height },
     fillsHeight,
@@ -28,37 +25,27 @@ function measure(img) {
   };
 }
 
+/** Makes the image fill its box, or fit inside it while zoomed out. Again whenever the box changes shape. */
 export function fitCardImage(img) {
-  if (measure(img).fillsHeight) img.style.height = '100%';
-  else img.style.width = '100%';
-}
-
-/** Swaps the animated pixel sizes for relative ones, so the image keeps up with resizing. */
-function settle(img) {
-  const { style } = img;
-  style.width = '';
-  style.height = '';
-  if (img.classList.contains('zoom-out')) {
-    style.maxWidth = '100%';
-    style.maxHeight = '100%';
-    return;
-  }
-  style.maxWidth = 'none';
-  style.maxHeight = 'none';
-  const { offsetWidth: w, offsetHeight: h } = img;
-  const { offsetWidth: boxW, offsetHeight: boxH } = img.parentNode;
-  const flip = (w > h && w / h < boxW / boxH) || (w < h && w / h > boxW / boxH);
-  if ((w > h && !flip) || (w < h && flip) || (w === h && boxW < boxH)) style.height = '100%';
-  else style.width = '100%';
+  const isOut = img.classList.contains('zoom-out');
+  const { fillsHeight } = measure(img);
+  Object.assign(img.style, {
+    width: isOut || fillsHeight ? '' : '100%',
+    height: !isOut && fillsHeight ? '100%' : '',
+    maxWidth: isOut ? '100%' : 'none',
+    maxHeight: isOut ? '100%' : 'none',
+  });
 }
 
 // Each image's latest zoom. A hover that interrupts one reverses it; other cards aren't affected.
 const zooms = new WeakMap();
 
+export const isZooming = (img) => zooms.get(img)?.completed === false;
+
 /** @param zoom "in" or "out" */
 export function animateCardImage(zoom, img) {
-  const running = zooms.get(img);
-  if (running && !running.completed) {
+  if (isZooming(img)) {
+    const running = zooms.get(img);
     running.play();
     running.reverse();
     return;
@@ -75,7 +62,8 @@ export function animateCardImage(zoom, img) {
       img.style.maxWidth = 'none';
       img.style.maxHeight = 'none';
     },
-    complete: () => settle(img),
+    // Relative sizes again, instead of the pixels it just animated.
+    complete: () => fitCardImage(img),
   });
   zooms.set(img, animation);
 }

@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { animateCardImage, fitCardImage } from '@/lib/card-image';
+import { animateCardImage, fitCardImage, isZooming } from '@/lib/card-image';
 import { canHover } from '@/lib/environment';
 import { justify } from '@/lib/justify';
 import { openLightbox } from '@/lib/lightbox';
@@ -122,8 +122,12 @@ export function CardImage({ image, align }) {
   const images = useImages(image);
 
   useLayoutEffect(() => {
-    box.current.querySelectorAll('img, video').forEach(fitCardImage);
+    const fit = () => box.current?.querySelectorAll('img, video').forEach((img) => isZooming(img) || fitCardImage(img));
+    fit();
     setMeasured(true);
+    const observer = new ResizeObserver(fit);
+    observer.observe(box.current);
+    return () => observer.disconnect();
   }, []);
 
   const firstImage = () => box.current.querySelector('img, video');
