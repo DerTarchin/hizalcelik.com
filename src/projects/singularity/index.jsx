@@ -133,7 +133,7 @@ export default function Content() {
         , <a href="https://www.deviantart.com/viperv6" target="_blank">
           viperv6
         </a>
-        , <a href="https://www.deviantart.com/hairbrainedscenes" target="_blank">
+        , <a href="https://web.archive.org/web/20160502181024/http://hairbrainedscenes.deviantart.com/" target="_blank">
           HairBrainedScenes
         </a>
         , <a href="https://www.deviantart.com/undead-academy" target="_blank">

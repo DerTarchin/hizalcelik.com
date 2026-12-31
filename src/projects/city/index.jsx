@@ -9,7 +9,7 @@ export default function Content() {
         games. However many of today’s movies and media depict rather dark themes like drugs and crime. I
         wanted to recreate that atmosphere but transform violence to love and friction to unity, with the
         lives of millions all working together in unison in an immense metropolitan universe. I was inspired
-        to recreate <a target="_blank" href="https://jonasdero.deviantart.com/art/Payoff-214576589">
+        to recreate <a target="_blank" href="https://web.archive.org/web/20151107221134/http://jonasdero.deviantart.com/art/Payoff-214576589">
           this image
         </a> in one of my personal favorites for an artistic medium, PowerPoint, but change it to reflect a more
         positive, romantic image.
