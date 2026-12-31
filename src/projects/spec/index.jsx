@@ -55,7 +55,7 @@ export default function Content() {
         </p>
       </TextCard>
       <YouTube id="cMCBEp5XiP0" spaced />
-      <GalleryCard images={['test1.gif', 'test2.gif', 'test3.gif', 'test4.gif']}>
+      <GalleryCard images={['test1.mp4', 'test2.mp4', 'test3.mp4', 'test4.mp4']}>
         <h3>Development Tests</h3>
       </GalleryCard>
       <SourceLink href="https://github.com/DerTarchin/Spectrum-Analyzer" title="View the source code" />

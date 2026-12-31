@@ -44,9 +44,12 @@ async function projectImages(id) {
   return Object.fromEntries(
     await Promise.all(
       entries.map(async ([name, image]) => {
-        const isGif = name.includes('.gif');
-        const full = await shape(path.join(media, isGif ? '' : 'full', name));
-        const thumb = isGif ? full : await shape(path.join(media, 'thumb', name));
+        const isGif = name.endsWith('.gif');
+        const isVideo = name.endsWith('.mp4');
+        const full = await shape(
+          isVideo ? path.join(media, 'thumb', name.replace('.mp4', '.jpg')) : path.join(media, isGif ? '' : 'full', name)
+        );
+        const thumb = isGif || isVideo ? full : await shape(path.join(media, 'thumb', name));
         return [name, { ...image, shape: thumb, ...(full !== thumb && { fullShape: full }) }];
       })
     )

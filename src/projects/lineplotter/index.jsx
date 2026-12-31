@@ -21,7 +21,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <GalleryCard images={['green.gif', 'bw.gif', 'sketches.jpg']}>
+      <GalleryCard images={['green.mp4', 'bw.mp4', 'sketches.jpg']}>
         <h3>Cycloid Circles</h3>
         <p>
           The code for my plot designs are actually based on this earlier assignment, one that focused on
@@ -35,7 +35,7 @@ export default function Content() {
           .
         </p>
       </GalleryCard>
-      <ImageCard image="draw.gif">
+      <ImageCard image="draw.mp4">
         <p>
           The designs actually use a modified version of the code to create the <ImageLink image="green">cycloid circles</ImageLink>.
         </p>
@@ -45,7 +45,7 @@ export default function Content() {
           intricate, delicate looking pattern.
         </p>
       </ImageCard>
-      <ImageCard image="zoom.gif" right>
+      <ImageCard image="zoom.mp4" right>
         <p>
           In order to use a line plotter, the designs needed to be exported as a generic vector file format,
           which in this case was a PDF file. Dots, lines and fills are all accepted shape formats. The layers

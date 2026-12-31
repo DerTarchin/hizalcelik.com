@@ -3,7 +3,7 @@ import { FullImage } from '@/components';
 export default function Content() {
   return (
     <>
-      <FullImage image="photogrammetry.gif" spaced />
+      <FullImage image="photogrammetry.mp4" spaced />
       <p>
         <a href="https://en.wikipedia.org/wiki/Photogrammetry" target="_blank">
           Photogrammetry

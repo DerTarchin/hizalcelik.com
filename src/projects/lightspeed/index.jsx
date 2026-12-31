@@ -23,7 +23,7 @@ export default function Content() {
       <p className="sub ta-right">
         Demonstartion the software, the face-tracking debug mode, and the view from a user.
       </p>
-      <ImageCard image="loop.gif">
+      <ImageCard image="loop.mp4">
         <p>
           The viewer can move their head side to side, or turn their head side to side. Doing so adjusts the
           angle of their vision through lightspeed and hyperspace.

@@ -22,7 +22,7 @@ export default function Content() {
           attributes of each team (the rank, division, and conferance). You can see a demonstration of it <ImageLink image="demo_light">here</ImageLink>.
         </p>
       </ImageCard>
-      <FullImage images={['demo_light.gif', 'demo_dark.gif']} spaced double />
+      <FullImage images={['demo_light.mp4', 'demo_dark.mp4']} spaced double />
       <p className="sub ta-right">Light and dark theme demos.</p>
       <SourceLink href="https://github.com/DerTarchin/PFFL-Scheduler" title="View the source code" />
     </>

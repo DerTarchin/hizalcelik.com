@@ -11,9 +11,9 @@ export default function Content() {
       </p>
       <GalleryCard
         images={[
-          'walk1.gif',
-          'walk2.gif',
-          'walk3.gif',
+          'walk1.mp4',
+          'walk2.mp4',
+          'walk3.mp4',
           'process1.jpg',
           'process2.jpg',
           'process3.jpg',

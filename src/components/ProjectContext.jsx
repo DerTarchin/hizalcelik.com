@@ -11,16 +11,20 @@ export function useImages(names) {
     const { img: file, ...overrides } = typeof entry === 'string' ? { img: entry } : entry;
     if (!images[file]) throw new Error(`${file} is not in src/projects/${id}/images.json (run: npm run images ${id})`);
     const base = `${MEDIA}/${id}`;
-    const isGif = file.includes('.gif');
+    const isGif = file.endsWith('.gif');
+    const isVideo = file.endsWith('.mp4');
+    // A video's placeholder and lightbox picture is its first frame.
+    const picture = isVideo ? file.replace('.mp4', '.jpg') : file;
     return {
       ...images[file],
       ...overrides,
       id: file.replace(/\.[^.]*$/, ''),
-      full: isGif ? `${base}/${file}` : `${base}/full/${file}`,
+      full: isGif || isVideo ? `${base}/${file}` : `${base}/full/${file}`,
       large: `${base}/thumb-2x/${file}`,
-      medium: `${base}/thumb/${file}`,
-      tiny: `${base}/thumb-xs/${file}`,
+      medium: `${base}/thumb/${picture}`,
+      tiny: `${base}/thumb-xs/${picture}`,
       isGif,
+      isVideo,
     };
   });
 }

@@ -3,7 +3,7 @@ import { Embed, FullImage, ImageCard } from '@/components';
 export default function Content() {
   return (
     <>
-      <FullImage image="banner.gif" double />
+      <FullImage image="banner.mp4" double />
       <p className="sub ta-right">
         <em>Reimaginging classic video games in a Post-Trump context.</em>
       </p>
@@ -20,7 +20,7 @@ export default function Content() {
           </a> to view in fullscreen.
         </em>
       </p>
-      <ImageCard image="mario.gif">
+      <ImageCard image="mario.mp4">
         <h3>Mario</h3>
         <p>
           One of Trump's policies and beliefs is rolling back environmental protection and climate change
@@ -28,7 +28,7 @@ export default function Content() {
           world shows what might happen to coastal cities and homes if Trump continues his policies.
         </p>
       </ImageCard>
-      <ImageCard image="metroid.gif" right>
+      <ImageCard image="metroid.mp4" right>
         <h3>Metroid</h3>
         <p>
           Trump is an impulsive, dramatic person, making it a scary possibilty that someone with access to the
@@ -36,7 +36,7 @@ export default function Content() {
           like this is an underground bunker after nuclear fallout from Trump's nuclear warfare.
         </p>
       </ImageCard>
-      <ImageCard image="kirby.gif">
+      <ImageCard image="kirby.mp4">
         <h3>Kirby</h3>
         <p>
           Kirby's airy, cute cloud-filled skies are the background for all of his floaty, bouncy adventures.
@@ -45,7 +45,7 @@ export default function Content() {
           the air.
         </p>
       </ImageCard>
-      <ImageCard image="pokemon.gif" right>
+      <ImageCard image="pokemon.mp4" right>
         <h3>Pokémon</h3>
         <p>
           Pokémon games are all about travelling, exploring and interacting with people and creatures. One of
@@ -53,7 +53,7 @@ export default function Content() {
           Mexico. In this post-Trump world, Pokémon players are met with a border wall that Trump has built.
         </p>
       </ImageCard>
-      <ImageCard image="zelda.gif">
+      <ImageCard image="zelda.mp4">
         <h3>Zelda</h3>
         <p>
           In the original game, Zelda is fighting these little monsters. Trump and many of his followers have

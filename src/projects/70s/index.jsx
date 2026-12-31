@@ -14,7 +14,7 @@ export default function Content() {
         </a>
         .
       </p>
-      <FullImage image="compare.gif" spaced />
+      <FullImage image="compare.mp4" spaced />
       <p>
         I ran into some difficulties editing this scene together. When filming, we had to make sure the
         background was a similar distance from the subjects, the lighting was dark and dusty, and the camera

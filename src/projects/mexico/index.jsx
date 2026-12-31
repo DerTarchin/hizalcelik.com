@@ -47,7 +47,7 @@ export default function Content() {
           seams manually in Photoshop as best I could. Here is a close-up of the block duplicated 4 times.
         </p>
       </ImageCard>
-      <ImageCard image="toggle.gif" right>
+      <ImageCard image="toggle.mp4" right>
         <h3>Removing Repeating Landmarks</h3>
         <p>
           After creating the tiled composition, I started going in and finding obviously repetitive locations
@@ -57,7 +57,7 @@ export default function Content() {
           compare the before/after of the “cleaning” I&nbsp;did.
         </p>
       </ImageCard>
-      <ImageCard image="zoom.gif">
+      <ImageCard image="zoom.mp4">
         <h3 />
         <p>
           Lastly, after giving the entire image a overlaid texture to simulate different lighting conditions

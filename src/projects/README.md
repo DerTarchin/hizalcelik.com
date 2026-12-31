@@ -10,7 +10,7 @@ Everything else about a project is its entry in `data/directory.json`.
 
 ## Components
 
-Import them from `@/components`. Images are filenames from the page's `images.json`.
+Import them from `@/components`. Images are filenames from the page's `images.json`. An `.mp4` works anywhere an image does, and plays like a GIF; `npm run images` makes one from any GIF or video.
 
 ```jsx
 // Main image; `double` puts two side by side, `gap` adds 5px between them, `even` matches heights

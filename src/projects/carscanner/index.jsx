@@ -31,14 +31,14 @@ export default function Content() {
         car allowed it to fit under most vehicle types, including sedans.
       </GalleryCard>
       {/* day */}
-      <ImageCard image="day.gif">
+      <ImageCard image="day.mp4">
         When driven underneath vehicles at a constant rate of speed (capturing footage at 60fps), I am able to
         scan the 3D formations of the underside of a vehicle by observing the distortions of the straight line
         of the laser. The wide angle lens at such a close proximity to the "surface" only allows for about 1ft
         of horizontal resolution per frame.
       </ImageCard>
       {/* night */}
-      <ImageCard image="night.gif" right>
+      <ImageCard image="night.mp4" right>
         <h3>1. Scan</h3>
         <p>
           After some experimentation, I realized scanning at night provided a much better video of the laser
@@ -47,7 +47,7 @@ export default function Content() {
         </p>
       </ImageCard>
       {/* algo */}
-      <ImageCard image="algo.gif">
+      <ImageCard image="algo.mp4">
         <h3>2. Extract</h3>
         <p>
           After experimenting with Photoshop and After Effects color-matching filters, I decided to write my
@@ -61,7 +61,7 @@ export default function Content() {
         </p>
       </ImageCard>
       {/* pointcloud */}
-      <ImageCard image="pointcloud.gif" right>
+      <ImageCard image="pointcloud.mp4" right>
         <h3>3. Point Cloud</h3>
         <p>
           Imagine each frame of the footage is a card. Now try stacking all of the cards on top of each other.
@@ -76,7 +76,7 @@ export default function Content() {
         </p>
       </ImageCard>
       {/* poly */}
-      <ImageCard image="poly.gif">
+      <ImageCard image="poly.mp4">
         <h3>4. Polygon Mesh</h3>
         <p>
           By connecting the point cloud data with polygons, one can create a seamless 3D mesh of the surface.
@@ -89,7 +89,7 @@ export default function Content() {
         </p>
       </ImageCard>
       {/* car gifs */}
-      <GalleryCard images={['subaru1.gif', 'subaru2.gif', 'volvo1.gif', 'volvo2.jpeg', 'volvo3.jpeg']}>
+      <GalleryCard images={['subaru1.mp4', 'subaru2.mp4', 'volvo1.mp4', 'volvo2.jpeg', 'volvo3.jpeg']}>
         Images of the 3D models uploaded to Sketchfab. The vehicles scanned are <a href="https://sketchfab.com/3d-models/subaru-886a8aa4883e4457a2a73cade32dc629" target="_blank">
           Subaru Outback
         </a> (red) and <a href="https://sketchfab.com/3d-models/volvo-xc60-1bdff1b7b3fb47f29d4aa8fccc670624" target="_blank">
@@ -114,7 +114,7 @@ export default function Content() {
           , the watertight 3D model was created in Rhino 3D and readied for printing using the MakerBot.
         </p>
       </div>
-      <GalleryCard images={['3d1.jpg', '3d2.jpg', '3d3.gif', '3d4.jpeg', '3d5.jpeg']}>
+      <GalleryCard images={['3d1.jpg', '3d2.jpg', '3d3.mp4', '3d4.jpeg', '3d5.jpeg']}>
         The process and results of the 3D printed scans.
       </GalleryCard>
       {/* exhibition */}
@@ -145,7 +145,7 @@ export default function Content() {
         </p>
       </GalleryCard>
       {/* issues */}
-      <GalleryCard images={['issues1.jpg', 'issues2.gif', 'issues3.gif']} textFirst id="exhibition">
+      <GalleryCard images={['issues1.jpg', 'issues2.mp4', 'issues3.mp4']} textFirst id="exhibition">
         <h3>Issues</h3>
         <p>
           I had a few hiccups along the development of this app. The first was, embarrassingly&nbsp;enough,

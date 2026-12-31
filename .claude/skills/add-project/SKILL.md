@@ -1,6 +1,6 @@
 ---
 name: add-project
-description: Add a project page to hizalcelik.com from a description and a folder of images, or add images to an existing page. Use when the user wants a new project, portfolio page or documentation page on the site, gives a folder of project images, or describes a page as sections (body text, blockquotes, galleries, videos).
+description: Add a project page to hizalcelik.com from a description and a folder of images, or add images to an existing page. Use when the user wants a new project, portfolio page or documentation page on the site, gives a folder of project images, or describes a page as sections (body text, blockquotes, galleries, videos). Also writes the article and plans the layout, in the user's own voice, when they don't provide them.
 ---
 
 # Add a project page
@@ -14,6 +14,8 @@ You turn the user's material into `src/projects/<id>/` and an entry in `data/dir
 - Look at every image in the folder, so you can choose placement, captions and the tile. Leave the originals alone.
 - Read two or three existing pages with similar content in `src/projects/`, for tone and structure.
 - Needed: id, title, one-line info, year, tags. Take them from the user's words and files. Reuse existing tags (`npm run dev`, All Works, or search `data/directory.json`) before inventing new ones.
+- If the user gave a folder but no article, read everything else in it too: notes, readmes, proposals, class posts, presentations, emails, code and dates. That's where the story and the facts are.
+- Look for a "before", sketches and early versions, not only final images.
 - Ask, in one go, only for facts you can't find. Never make up facts, dates, courses, clients, collaborators or links.
 - Rename copies of images with meaningless names (`IMG_2041.HEIC` → `workbench.jpg`) in a temporary folder: the filename becomes the image's address.
 
@@ -32,7 +34,7 @@ npm run new -- <id> --title "…" --info "…" --year 2026 --tags "art, code" --
 
 ## 3. Write the page
 
-Edit `src/projects/<id>/index.jsx`, following the user's outline in their order:
+Edit `src/projects/<id>/index.jsx`. If the user gave the text and layout, follow their outline in their order. For whatever they left out (the text, the layout or both), see "When you write it" below.
 
 | They say | Use |
 | --- | --- |
@@ -41,14 +43,47 @@ Edit `src/projects/<id>/index.jsx`, following the user's outline in their order:
 | blockquote, card | `TextCard`, or `ImageCard` if it has one image |
 | gallery | `GalleryCard`, or `ImageGrid` without a card |
 | video | `Vimeo`, `YouTube` |
+| GIF, short loop, animation | any image component, with an `.mp4` (never a GIF, see below) |
 | code | `CodeCard` with a `.txt` file |
 | repo, PDF, file link | `SourceLink` |
 
-- Use the user's own text as written. Fix only clear typos, and say so.
+- Text the user gave you: use it as written. Fix only clear typos, and say so.
 - Add `title` and `cap` in `images.json`, where you know them.
 - Add `course`, more `page.header` columns or a `page.description` to the directory entry if they apply.
 - For a featured project, set `btn` if "View Project" doesn't fit (such as "Watch Video"), and move its id in `gallery` if the user wants a certain position. New ones go last.
+- **Never put a GIF on the site. Always use a video that plays like one**: silent, looping, starting by itself, no controls. The image components already play any `.mp4` this way, in cards, grids and the lightbox.
+  - Look for the original footage, screen recording or render first, and make the loop from that. Convert the GIF itself only if there's nothing better.
+  - Cut the clip to the part that matters and keep its original speed, unless the user wants it sped up. GIFs were often sped up only to save space.
+  - `npm run images -- <id> <clip or GIF>` makes the video (up to 1280 wide) and its placeholders. Compare it with the original, and check the file size.
+  - The one exception is an image that needs a see-through background, which video can't do in every browser. The script keeps those as GIFs; tell the user when that happens.
 - If a page needs something no component does, prefer a prop on an existing component. Don't add page-specific CSS.
+
+### When you write it
+
+**Learn the voice first.** Read four or five pages the user wrote: the closest in subject, plus some from the same years. Read their own writing in the project folder too. Before drafting, note how they open, how long their paragraphs are, which words they repeat, and how they talk about what went wrong. `src/projects/biopticon/` is an approved example of a page written this way; `carscanner`, `missilecommand` and `time` are their own writing. What to expect:
+
+- First person, past tense, plain words, short paragraphs. It sounds like showing the project to a friend, not like a case study or a sales page.
+- Opens with what it is and why they made it: the class, the client or the idea.
+- Explains how it was made step by step, naming the actual tools, and why each choice was made.
+- Honest about what was hard, went wrong or ran out of time, with a little humor. An exclamation mark now and then, not in every paragraph.
+- Short, plain headings ("Design Process", "Challenges"). A subtitle (`info`) of one short line.
+- No marketing words, no big claims, no summary at the end that repeats the page.
+
+Don't copy their typos, or reuse sentences from other pages.
+
+**Plan the layout from the material:**
+
+1. Strongest image or the video at the top, then one or two paragraphs of introduction.
+2. Before and after next, if there is one, with matching crops side by side.
+3. The process in the order it happened: an `ImageCard` where one image explains the text, alternating sides with `right`; a `GalleryCard` where several do.
+4. Challenges, or what they'd do differently, only if the material supports it.
+5. The remaining good images in a gallery, then links to the source, files or video.
+
+Use the best images, not all of them; leave out near duplicates. Break up long text with images, and keep each image next to the text about it. Look at how similar pages are laid out, and don't give every page the same structure.
+
+**Stay truthful.** Every fact, reason and feeling has to come from the user or their files. If the story needs something you don't have (why they chose it, what was hardest), ask, or leave it out. Respect anything they asked not to mention, in captions, filenames, tags and images too.
+
+**Then reread it** next to one of their own pages, and rewrite whatever doesn't sound like them. When you show it, say that the text and layout are yours to review, and list which statements you inferred and from what.
 
 ## 4. Verify
 

@@ -14,10 +14,12 @@ var onMouseUp = function(e) {
 var onClick = function(e) {
   if(state === 'red') {
     state = 'blue';
+    gif2020.currentTime = gif1980.currentTime;
     gif2020.classList.remove('inv');
     gif1980.classList.add('inv');
   } else {
-    state = 'red'
+    state = 'red';
+    gif1980.currentTime = gif2020.currentTime;
     gif2020.classList.add('inv');
     gif1980.classList.remove('inv');
   }

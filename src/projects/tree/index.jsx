@@ -32,7 +32,7 @@ export default function Content() {
           be grown from.
         </p>
       </GalleryCard>
-      <ImageCard image="24hr.gif">
+      <ImageCard image="24hr.mp4">
         <h3>24 Hour Clock</h3>
         <p>
           The tree clock grows every second of the day. To read the clock, this is what you need to look for:
@@ -52,14 +52,14 @@ export default function Content() {
           </li>
         </ul>
       </ImageCard>
-      <ImageCard image="change.gif" right>
+      <ImageCard image="change.mp4" right>
         <h3>Falling Petals</h3>
         <p>
           Every minute, all of the blossoms that have grown each second beautifully fall off, signalling a new
           minute.
         </p>
       </ImageCard>
-      <ImageCard image="grow.gif">
+      <ImageCard image="grow.mp4">
         <h3>Generative Growth</h3>
         <p>
           Each time the clock is run, the tree grows in a unique way. No two trees are ever the same. You can

@@ -4,7 +4,7 @@ import code_cute from './cute.txt?raw';
 export default function Content() {
   return (
     <>
-      <ImageCard image="cute.gif">
+      <ImageCard image="cute.mp4">
         <p>
           A basic, interacrtive character that changes color when you click, cheers and waves at your mouse,
           and gets tickled if the mouse is too close.

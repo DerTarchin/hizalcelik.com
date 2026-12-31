@@ -1,6 +1,6 @@
 {
   "light.jpg": {"size": "2000x1279", "title": "PFFL Scheduler", "cap": "Automated football match scheduler."},
   "dark.jpg": {"size": "2000x1599"},
-  "demo_light.gif": {"size": "1272x682", "title": "Light Theme"},
-  "demo_dark.gif": {"size": "1272x682", "title": "Dark Theme"}
+  "demo_light.mp4": {"size": "1272x682", "title": "Light Theme"},
+  "demo_dark.mp4": {"size": "1272x682", "title": "Dark Theme"}
 }

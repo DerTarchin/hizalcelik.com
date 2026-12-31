@@ -5,27 +5,45 @@ import { openLightbox } from '@/lib/lightbox';
 import { cx } from './classes';
 import { useImages, useIsOverlay, useProjectId } from './ProjectContext';
 
-/** One zoomable image: a tiny blurred placeholder that sharpens once it's on screen. */
+/**
+ * One zoomable image: a tiny blurred placeholder that sharpens once it's on screen.
+ * An .mp4 plays like a GIF: silent, looping and without controls.
+ */
 function Thumbnail({ image, isFull, hidden, style }) {
   const sources = isFull
     ? { 'data-src': image.full }
     : image.isGif
       ? { 'data-src': image.full }
       : { 'data-src-s': image.medium, 'data-src': `${image.medium}|${image.large}` };
+  const shared = {
+    className: cx('b-lazy', isFull && 'img-single'),
+    'data-caption': image.cap ?? '',
+    style: {
+      // The shape of the sharp image, so nothing moves when it replaces the placeholder.
+      aspectRatio: isFull ? (image.fullShape ?? image.shape) : image.shape,
+      visibility: hidden ? 'hidden' : undefined,
+    },
+  };
   return (
     <a href={image.full} data-size={image.size} id={image.id} style={style}>
-      <img
-        className={cx('b-lazy', isFull && 'img-single')}
-        {...sources}
-        src={isFull ? image.medium : image.tiny}
-        alt={image.title ?? ''}
-        data-caption={image.cap ?? ''}
-        style={{
-          // The shape of the sharp image, so nothing moves when it replaces the placeholder.
-          aspectRatio: isFull ? (image.fullShape ?? image.shape) : image.shape,
-          visibility: hidden ? 'hidden' : undefined,
-        }}
-      />
+      {image.isVideo ? (
+        <video
+          {...shared}
+          data-src={image.full}
+          data-picture={image.medium}
+          poster={isFull ? image.medium : image.tiny}
+          role="img"
+          aria-label={image.title ?? ''}
+          autoPlay
+          loop
+          muted
+          playsInline
+          disablePictureInPicture
+          disableRemotePlayback
+        />
+      ) : (
+        <img {...shared} {...sources} src={isFull ? image.medium : image.tiny} alt={image.title ?? ''} />
+      )}
     </a>
   );
 }
@@ -92,11 +110,11 @@ export function CardImage({ image, align }) {
   const images = useImages(image);
 
   useLayoutEffect(() => {
-    box.current.querySelectorAll('img').forEach(fitCardImage);
+    box.current.querySelectorAll('img, video').forEach(fitCardImage);
     setMeasured(true);
   }, []);
 
-  const firstImage = () => box.current.querySelector('img');
+  const firstImage = () => box.current.querySelector('img, video');
 
   function onHover(zoom) {
     if (!canHover()) return;

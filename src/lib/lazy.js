@@ -28,7 +28,15 @@ async function load(element) {
     });
     if (!isLoaded) return element.classList.add('b-error');
   }
-  if ('src' in element) element.src = src;
+  if (element.matches('.ps-img video')) {
+    // The placeholder stays until the first frame is there.
+    await new Promise((resolve) => {
+      element.addEventListener('loadeddata', resolve, { once: true });
+      element.src = src;
+      // Browsers can refuse to start it, like iPhones saving power. Then a tap does.
+      element.play().catch(() => document.addEventListener('touchend', () => element.play().catch(() => {}), { once: true }));
+    });
+  } else if ('src' in element) element.src = src;
   else element.style.backgroundImage = `url("${src}")`;
   element.classList.add('b-loaded');
   for (const name of ['data-src', 'data-src-s', 'data-src-m']) element.removeAttribute(name);

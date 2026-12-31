@@ -10,7 +10,7 @@ export default function Content() {
         expectations, in a class of over 400.
       </p>
       <YouTube id="q_G_itBxGhs" autoplay spaced />
-      <ImageCard image="algo.gif" right id="algo">
+      <ImageCard image="algo.mp4" right id="algo">
         <h3>Predictive Algorithm</h3>
         <p>
           I felt this desktop game needed a new approach to user experience- it doesn't feel right using

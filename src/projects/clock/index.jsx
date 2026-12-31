@@ -39,7 +39,7 @@ export default function Content() {
           each clock.
         </p>
       </ImageCard>
-      <ImageCard image="clock.gif" right>
+      <ImageCard image="clock.mp4" right>
         <p>
           Another challenge was digitally displaying the clocks, which involves writing the calculations for
           the angles and circular animations of the clock hands.

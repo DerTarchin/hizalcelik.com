@@ -17,7 +17,7 @@ export default function Content() {
         </em>
         .
       </p>
-      <FullImage image="time.gif" spaced />
+      <FullImage image="time.mp4" spaced />
       <GalleryCard images={['step1.jpg', 'step2.jpg', 'step3.jpg', 'bts.jpg']}>
         <h3>Creation Process</h3>
       </GalleryCard>

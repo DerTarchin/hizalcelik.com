@@ -21,7 +21,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <ImageCard image="superman.gif">
+      <ImageCard image="superman.mp4">
         <p>
           Players can use the slider to control the up/down movement of Superman as he tries to avoid flying
           into clouds.

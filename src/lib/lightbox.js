@@ -3,18 +3,70 @@ import { animateCardImage } from './card-image';
 
 const escape = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
+/**
+ * PhotoSwipe only knows pictures. A video opens as its first frame, and this puts the video on
+ * top of that, as far along as it was on the page.
+ */
+function playVideos(lightbox, items) {
+  const root = document.querySelector('.pswp');
+  const playing = new Map(); // picture in the lightbox → its video
+  const isShown = (img) => lightbox.currItem.container?.contains(img);
+
+  function update() {
+    for (const [img, video] of playing) {
+      if (!img.isConnected) {
+        video.remove();
+        playing.delete(img);
+        continue;
+      }
+      video.style.width = img.style.width;
+      video.style.height = img.style.height;
+      if (!isShown(img)) video.pause();
+      else if (video.paused) video.play().catch(() => {});
+    }
+  }
+
+  function add() {
+    for (const item of items) {
+      if (!item.video) continue;
+      for (const img of item.container?.querySelectorAll('.pswp__img') ?? []) {
+        if (playing.has(img) || img.matches('.pswp__img--placeholder')) continue;
+        const video = document.createElement('video');
+        Object.assign(video, { muted: true, loop: true, playsInline: true, className: 'pswp__video' });
+        video.src = item.el.getAttribute('href');
+        video.currentTime = item.video.currentTime;
+        img.after(video);
+        playing.set(img, video);
+      }
+    }
+    update();
+  }
+
+  const observer = new MutationObserver(add);
+  observer.observe(root, { childList: true, subtree: true });
+  lightbox.listen('afterChange', update);
+  lightbox.listen('resize', () => requestAnimationFrame(update));
+  lightbox.listen('destroy', () => {
+    observer.disconnect();
+    for (const video of playing.values()) video.remove();
+    playing.clear();
+  });
+}
+
 /** Opens the images in a group (see ImageGroup) in the full-screen viewer. */
 export function openLightbox(group, index, { animate = true } = {}) {
   const items = [...group.children].map((link) => {
     const img = link.firstElementChild;
     const [w, h] = link.dataset.size.split('x').map(Number);
+    const { picture, caption } = img.dataset;
     return {
-      msrc: img.getAttribute('src'),
-      src: link.getAttribute('href'),
+      msrc: picture ?? img.getAttribute('src'),
+      src: picture ?? link.getAttribute('href'),
+      video: picture && img,
       w,
       h,
       el: link,
-      title: `<strong>${escape(img.alt)}</strong> <em>${escape(img.dataset.caption)}</em>`,
+      title: `<strong>${escape(img.alt ?? img.getAttribute('aria-label'))}</strong> <em>${escape(caption)}</em>`,
     };
   });
   const lightbox = new PhotoSwipe(document.querySelector('.pswp'), PhotoSwipeUI, items, {
@@ -27,6 +79,7 @@ export function openLightbox(group, index, { animate = true } = {}) {
       return { x: left, y: top + window.scrollY, w: width };
     },
   });
+  if (items.some(({ video }) => video)) playVideos(lightbox, items);
   lightbox.init();
 
   // Card images zoomed out to match the opened picture, so let them zoom back in.
@@ -36,7 +89,7 @@ export function openLightbox(group, index, { animate = true } = {}) {
     const img = link.firstElementChild;
     link.parentNode.classList.remove('freeze');
     img.classList.remove('zoom-out');
-    img.src = link.href;
+    if (img instanceof HTMLImageElement) img.src = link.href;
     setTimeout(() => animateCardImage('in', img), lightbox.options.showAnimationDuration);
   });
   return lightbox;

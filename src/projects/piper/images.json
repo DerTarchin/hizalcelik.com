@@ -5,12 +5,12 @@
   "forest.jpg": {"size": "2315x500", "title": "Town Entrance"},
   "town.jpg": {"size": "2315x500", "title": "Town Entrance"},
   "lake.jpg": {"size": "2315x500", "title": "Town Entrance"},
-  "puppet.gif": {"size": "208x400", "title": "Puppet Tool Test", "cap": "Animated using puppet tools in After Effects."},
-  "walk.gif": {"size": "365x365", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
-  "run.gif": {"size": "365x365", "title": "Run Cycle", "cap": "Animated using puppet tools in After Effects."},
-  "rat.gif": {"size": "585x439", "title": "Run Cycle", "cap": "Animated using puppet tools in After Effects."},
-  "girl.gif": {"size": "500x500", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
-  "boy.gif": {"size": "500x500", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
+  "puppet.mp4": {"size": "208x400", "title": "Puppet Tool Test", "cap": "Animated using puppet tools in After Effects."},
+  "walk.mp4": {"size": "732x732", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
+  "run.mp4": {"size": "732x732", "title": "Run Cycle", "cap": "Animated using puppet tools in After Effects."},
+  "rat.mp4": {"size": "1170x878", "title": "Run Cycle", "cap": "Animated using puppet tools in After Effects."},
+  "girl.mp4": {"size": "822x822", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
+  "boy.mp4": {"size": "822x822", "title": "Walk Cycle", "cap": "Animated using puppet tools in After Effects."},
   "moodboard1.jpg": {"size": "2000x1125", "title": "Inspirations"},
   "moodboard2.jpg": {"size": "2000x1125", "title": "Inspirations"}
 }

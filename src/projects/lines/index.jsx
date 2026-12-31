@@ -27,7 +27,7 @@ export default function Content() {
           </a> projects.
         </em>
       </p>
-      <ImageCard image="one.gif" id="one">
+      <ImageCard image="one.mp4" id="one">
         <h3>One Line</h3>
         <p>
           My interpretation of this assignment was to create a keep-it-up game, where each end of a line is
@@ -35,7 +35,7 @@ export default function Content() {
           keep the line from touching the bottom of the window, the more points you get.
         </p>
       </ImageCard>
-      <ImageCard image="ten.gif" right id="ten">
+      <ImageCard image="ten.mp4" right id="ten">
         <h3>Ten Lines</h3>
         <p>
           This interpretation of ten interactive lines is not responding to the cursor but instead the arrow
@@ -44,7 +44,7 @@ export default function Content() {
           time.
         </p>
       </ImageCard>
-      <ImageCard image="thousand.gif" id="thousand">
+      <ImageCard image="thousand.mp4" id="thousand">
         <h3>Thousand Lines</h3>
         <p>
           I didn't have enough time to make this piece interactive, however it does use perlin noise to

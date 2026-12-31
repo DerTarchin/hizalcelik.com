@@ -21,7 +21,7 @@ export default function Content() {
           </a> by Pixar Studios.
         </p>
       </GalleryCard>
-      <ImageCard image="process.gif">
+      <ImageCard image="process.mp4">
         <h3>Environment</h3>
         <p>
           The software Vue xStream allows an artist to create any shape or form and apply photorealistic
@@ -29,7 +29,7 @@ export default function Content() {
           than a 3D render.
         </p>
       </ImageCard>
-      <GalleryCard images={['vue.jpg', 'chirp.gif', 'bounce1.gif', 'bounce2.gif', 'drop.gif']} textFirst>
+      <GalleryCard images={['vue.jpg', 'chirp.mp4', 'bounce1.mp4', 'bounce2.mp4', 'drop.mp4']} textFirst>
         <h3>Animation and modeling</h3>
       </GalleryCard>
       <FullImage image="panavision.jpg" spaced />

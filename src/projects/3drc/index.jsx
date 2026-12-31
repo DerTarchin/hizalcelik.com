@@ -22,7 +22,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <ImageCard image="rendevous.gif">
+      <ImageCard image="rendevous.mp4">
         <h3>Inspiration</h3>
         <p>
           I inspired by <em>
@@ -39,7 +39,7 @@ export default function Content() {
           various scenes.
         </p>
       </ImageCard>
-      <ImageCard image="loop0.gif" right>
+      <ImageCard image="loop0.mp4" right>
         There is something very intimate about the underside of a vehicle, says Professor Golan Levin.
         Something almost not meant to be seen and a fascinatingly unique perspective. Professor Levin
         specifically enjoyed the test footage of me <a href="https://youtu.be/sDvMslQs_UI?t=230" target="_blank">
@@ -99,7 +99,7 @@ export default function Content() {
           <ImageLink image="loop3">Here's the final shot</ImageLink>.
         </p>
       </ImageCard>
-      <ImageCard image="driving.gif" right>
+      <ImageCard image="driving.mp4" right>
         Testing the driving ability of the car, including underneath other cars (at the end of the clip), in a
         zippy and control fashion.
       </ImageCard>
@@ -141,7 +141,7 @@ export default function Content() {
           a retro feel to it!
         </p>
       </ImageCard>
-      <GalleryCard images={['loop1.gif', 'loop2.gif', 'loop3.gif', 'loop4.gif']} />
+      <GalleryCard images={['loop1.mp4', 'loop2.mp4', 'loop3.mp4', 'loop4.mp4']} />
     </>
   );
 }

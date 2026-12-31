@@ -181,13 +181,14 @@ blockquote .code-window .srclink {
 .card-img.bottom a { -webkit-box-align: end; -ms-flex-align: end; -ms-grid-row-align: flex-end; align-items: flex-end; }
 .card-img.left a { -webkit-box-pack: start; -ms-flex-pack: start; justify-content: flex-start; }
 .card-img:hover a { opacity: .5; -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; }
-.card-img img { position: absolute; }
+.card-img img, .card-img video { position: absolute; }
 .card-img-static img {
   position: absolute;
   max-height: 100%;
 }
 /* IE hotfix */
 .no-clippath .card-img img,
+.no-clippath .card-img video,
 .no-clippath .card-img-static img {
   top: 50%;
   left: 50%;
@@ -229,7 +230,7 @@ blockquote .code-window .srclink {
   overflow: hidden;
 }
 
-.img-grid img {
+.img-grid img, .img-grid video {
   margin: 5px;
   height: 200px;
   display: inline-block;
@@ -276,7 +277,7 @@ blockquote .code-window .srclink {
           transform: scale(1.2) translate(-50%, -50%);
 }
 
-.img-grid.img-small img {
+.img-grid.img-small img, .img-grid.img-small video {
   height: 75px;
 }
 
@@ -285,11 +286,15 @@ blockquote .code-window .srclink {
   -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=100)"
 }
 
-.hover .ps-img img:hover { 
+.hover .ps-img img:hover, .hover .ps-img video:hover { 
   opacity: .5; 
   -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)"; 
   cursor: zoom-in; 
 }
+
+/* Videos that play like GIFs. Phones saving power would put a play button on them. */
+.ps-img video::-webkit-media-controls { display: none !important; }
+.pswp__video { position: absolute; top: 0; left: 0; pointer-events: none; }
 
 .pswp__caption__center { 
   text-align: center; 
@@ -937,8 +942,8 @@ div.awesomplete {
   .parallel .ta-right { text-align: left; }
   .parallel > *:first-child.img-grid { -webkit-box-pack: start; -ms-flex-pack: start; justify-content: flex-start; }
   .parallel .img-grid { -webkit-box-ordinal-group: 100; -ms-flex-order: 99; order: 99; }
-  .img-grid img { margin: 3px; height: 115px; }
-  .img-grid.img-small img { height: 50px; }
+  .img-grid img, .img-grid video { margin: 3px; height: 115px; }
+  .img-grid.img-small img, .img-grid.img-small video { height: 50px; }
   .fullpage { font-size: 15px; }
   .project-header { margin-bottom: 35px; }
   .indie .project-header { margin-top: 35px; }
@@ -990,11 +995,11 @@ div.awesomplete {
   .projindex .thumb-overlay span {
     border: 0;
   }
-  .img-grid img {
+  .img-grid img, .img-grid video {
     margin: 2px;
     height: 75px;
   }
-  .img-grid.img-small img {
+  .img-grid.img-small img, .img-grid.img-small video {
     height: 30px;
   }
   .footer-tags a {

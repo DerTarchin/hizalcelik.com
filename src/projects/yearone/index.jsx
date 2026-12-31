@@ -24,7 +24,7 @@ export default function Content() {
         </em>
       </p>
       <Vimeo id="189265930" showTitle spaced />
-      <ImageCard image="365.gif">
+      <ImageCard image="365.mp4">
         <h3>Beautiful generative watercolor cities</h3>
         <p>
           Each day's cityscape is rendered with a unique generative watercolor/painted effect, which is from a

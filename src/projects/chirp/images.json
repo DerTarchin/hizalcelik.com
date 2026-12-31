@@ -4,11 +4,11 @@
   "bts1.jpg": {"size": "2000x1371", "cap": "Placement of the bird."},
   "bts2.jpg": {"size": "2000x1250", "cap": "Placement of the bird."},
   "rendered.jpg": {"size": "1280x545", "cap": "Final Render."},
-  "process.gif": {"size": "640x293", "title": "Environment Creation", "cap": "Several iterations of environment development."},
+  "process.mp4": {"size": "640x292", "title": "Environment Creation", "cap": "Several iterations of environment development."},
   "vue.jpg": {"size": "2000x1250", "title": "Environment", "cap": "Creating the environment in Vue xStream."},
-  "chirp.gif": {"size": "372x222", "title": "Bird Chirping"},
-  "bounce1.gif": {"size": "372x222", "title": "Bird Bouncing"},
-  "bounce2.gif": {"size": "372x222", "title": "Bird Bouncing"},
-  "drop.gif": {"size": "372x222", "title": "Bird Falling"},
+  "chirp.mp4": {"size": "372x222", "title": "Bird Chirping"},
+  "bounce1.mp4": {"size": "372x222", "title": "Bird Bouncing"},
+  "bounce2.mp4": {"size": "372x222", "title": "Bird Bouncing"},
+  "drop.mp4": {"size": "372x222", "title": "Bird Falling"},
   "panavision.jpg": {"size": "1562x681", "title": "Environment", "cap": "A screengrab from the environment in the final video."}
 }

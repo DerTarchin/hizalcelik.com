@@ -1,6 +1,6 @@
 {
-  "rendevous.gif": {"size": "640x360", "title": "Inspiration", "cap": "C’était un rendez-vous (1976)"},
-  "loop0.gif": {"size": "634x357", "title": "Driving Under Cars"},
+  "rendevous.mp4": {"size": "640x360", "title": "Inspiration", "cap": "C’était un rendez-vous (1976)"},
+  "loop0.mp4": {"size": "1280x720", "title": "Driving Under Cars"},
   "car1.JPG": {"size": "2000x1333", "title": "Low-Profile Form-Factor"},
   "car2.JPG": {"size": "2000x1333", "title": "Dual Cameras"},
   "car3.JPG": {"size": "2000x1333", "title": "Dual Cameras"},
@@ -11,14 +11,14 @@
   "car9.JPG": {"size": "2000x1333", "title": "View from the Cameras"},
   "car10.jpeg": {"size": "2000x1500", "title": "Building the Mount"},
   "bus.jpeg": {"size": "1280x722", "title": "Waiting to Drive under the Bus"},
-  "driving.gif": {"size": "500x280", "title": "Test Driving"},
+  "driving.mp4": {"size": "1280x720", "title": "Test Driving"},
   "screen.jpg": {"size": "1024x574", "title": "YouTube 3D format", "cap": "Aspect ratios required by YouTube for 3D formatting"},
   "screenshot.jpg": {"size": "1516x848", "title": "YouTube 3D format", "cap": "Non-3D view of the edited YouTube video"},
   "vr.jpg": {"size": "1200x800", "title": "Google Cardboard VR Goggles"},
   "3d.jpg": {"size": "504x260", "title": "Anaglyphic 3D", "cap": "Requires red/green or red/blue glasses"},
   "class.jpeg": {"size": "2000x1500", "title": "Class Presentation / Critique", "cap": "All students had to wear red/green anaglyphic 3D glasses"},
-  "loop1.gif": {"size": "500x280", "title": "Biker", "cap": "Clip from the final video"},
-  "loop2.gif": {"size": "500x280", "title": "Tire", "cap": "Clip from the final video"},
-  "loop3.gif": {"size": "500x280", "title": "Bus", "cap": "Clip from the final video"},
-  "loop4.gif": {"size": "500x280", "title": "Police", "cap": "Clip from the final video"}
+  "loop1.mp4": {"size": "1280x720", "title": "Biker", "cap": "Clip from the final video"},
+  "loop2.mp4": {"size": "1280x720", "title": "Tire", "cap": "Clip from the final video"},
+  "loop3.mp4": {"size": "1280x720", "title": "Bus", "cap": "Clip from the final video"},
+  "loop4.mp4": {"size": "1280x720", "title": "Police", "cap": "Clip from the final video"}
 }

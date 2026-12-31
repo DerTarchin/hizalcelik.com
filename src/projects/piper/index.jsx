@@ -35,7 +35,7 @@ export default function Content() {
       <p className="muted sub ta-right">
         Lake <em>- set design</em>
       </p>
-      <GalleryCard images={['puppet.gif', 'walk.gif', 'run.gif', 'rat.gif', 'girl.gif', 'boy.gif']}>
+      <GalleryCard images={['puppet.mp4', 'walk.mp4', 'run.mp4', 'rat.mp4', 'girl.mp4', 'boy.mp4']}>
         <h3>Walk Cycles</h3>
       </GalleryCard>
       <div className="parallel spaced">

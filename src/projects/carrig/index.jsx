@@ -4,7 +4,7 @@ export default function Content() {
   return (
     <>
       <FullImage image="carrig2.jpg" />
-      <ImageCard image="carrig.gif">
+      <ImageCard image="carrig.mp4">
         <p>
           The purpose of this project was to learn how to rig a vehicle in a 3D modeling software. I used a
           downloaded Dodge Challenger model, placed within a basic world in the environmental software Vue,

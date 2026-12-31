@@ -46,6 +46,7 @@ scripts/              the commands above, and the build
 >> IMAGE SIZES (npm run images makes these)
 
 project page   full 2000 longest side, thumb-2x 400 high, thumb 200 high, thumb-s 100 high,
-               thumb-xs 100 high at quality 10 (GIFs: 25 high, 24 frames)
+               thumb-xs 100 high at quality 10
+               GIFs and videos become a silent looping mp4, up to 1280 wide (see-through GIFs stay GIFs)
 homepage       gallery-l 2000, gallery-m 1200, gallery-s 800, gallery-xs 500 at quality 10 (longest side)
 All Works      thumb 500 square, thumb-s 256 square, video 500 square mp4 without sound

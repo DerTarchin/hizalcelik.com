@@ -37,7 +37,7 @@ const GALLERY = {
 };
 const TILE = { thumb: [square(500), 76], 'thumb-s': [square(256), 76] };
 
-const IMAGE = /\.(jpe?g|png|gif|webp|tiff?|avif|heic|heif)$/i;
+const IMAGE = /\.(jpe?g|png|gif|webp|tiff?|avif|heic|heif|mp4|mov|m4v)$/i;
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -87,44 +87,47 @@ async function write(source, target, [resize, quality]) {
 const skip = (target) => fs.existsSync(target) && !values.force;
 
 /** "My Photo (1).HEIC" → "my_photo_1.jpg" */
-function webName(file) {
+async function webName(file) {
   const { name, ext } = path.parse(file);
   const clean = name.normalize('NFKD').replace(/[^\w-]+/g, '_').replace(/^_+|_+$/g, '').toLowerCase();
   const type = ext.toLowerCase();
-  return clean + (type === '.png' || type === '.gif' ? type : '.jpg');
+  if (['.gif', '.mp4', '.mov', '.m4v'].includes(type)) return clean + ((await isTransparent(file)) ? '.gif' : '.mp4');
+  return clean + (type === '.png' ? type : '.jpg');
 }
 
-/** A small copy of a GIF: at most `maxFrames` of its frames, spread over the same time. */
-async function smallGif(source, target, { height, maxFrames, colours }) {
-  const { delay = [], pages = 1 } = await sharp(source, { animated: true }).metadata();
-  const { data, info } = await sharp(source, { animated: true })
-    .resize({ height, withoutEnlargement: true })
-    .ensureAlpha()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-  const count = Math.min(pages, maxFrames);
-  const starts = Array.from({ length: count + 1 }, (_, i) => Math.floor((i * pages) / count));
-  const frameSize = data.length / pages;
-  const frames = starts.slice(0, count).map((frame) => data.subarray(frame * frameSize, (frame + 1) * frameSize));
-  const delays = starts
-    .slice(0, count)
-    .map((from, i) => delay.slice(from, starts[i + 1]).reduce((sum, ms) => sum + ms, 0) || 100);
-  const pageHeight = info.height / pages;
-  const raw = { width: info.width, height: pageHeight * count, channels: 4, pageHeight };
-  await sharp(Buffer.concat(frames), { raw })
-    .gif({ colours, delay: delays, loop: 0, dither: 0, interFrameMaxError: 8 })
-    .toFile(target);
+/** A GIF with see-through parts stays one: videos can't have those in every browser. */
+const isTransparent = async (source) => /\.gif$/i.test(source) && !(await sharp(source, { animated: true }).stats()).isOpaque;
+
+/** GIFs and videos become a silent, looping mp4, with its first frame as the placeholder. */
+async function projectVideo(source, name) {
+  const base = path.join(mediaDir, 'indie', id);
+  const target = path.join(base, name);
+  fs.mkdirSync(base, { recursive: true });
+  const filter = "scale='trunc(min(1280,iw)/2)*2':-2:flags=lanczos:out_color_matrix=bt709:out_range=tv,format=yuv420p";
+  const colours = ['-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709'];
+  const options = ['-an', '-vf', filter, '-c:v', 'libx264', '-crf', '27', '-preset', 'slow', ...colours, '-movflags', '+faststart'];
+  let frame;
+  try {
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', source, ...options, target], { stdio: 'inherit' });
+    frame = execFileSync('ffmpeg', ['-v', 'error', '-i', target, '-frames:v', '1', '-f', 'image2pipe', '-c:v', 'png', '-'], { maxBuffer: 1e8 });
+  } catch (error) {
+    fail(error.code === 'ENOENT' ? 'GIFs and videos need ffmpeg: brew install ffmpeg' : `ffmpeg could not convert ${source}.`);
+  }
+  const { width, height } = await sharp(frame).metadata();
+  const picture = name.replace('.mp4', '.jpg');
+  await write(frame, path.join(base, 'thumb', picture), [inside(width, height), 72]);
+  await write(frame, path.join(base, 'thumb-xs', picture), PROJECT['thumb-xs']);
+  return `${width}x${height}`;
 }
 
-/** GIFs keep their original file, with a tiny animated placeholder. */
+/** See-through GIFs keep their original file, with a tiny still as the placeholder. */
 async function projectGif(source, name) {
   const base = path.join(mediaDir, 'indie', id);
-  for (const folder of ['thumb', 'thumb-xs']) fs.mkdirSync(path.join(base, folder), { recursive: true });
+  fs.mkdirSync(path.join(base, 'thumb-xs'), { recursive: true });
   fs.copyFileSync(source, path.join(base, name));
-  await smallGif(source, path.join(base, 'thumb', name), { height: 100, maxFrames: 48, colours: 64 });
-  await smallGif(source, path.join(base, 'thumb-xs', name), { height: 25, maxFrames: 24, colours: 16 });
-  const { width, pageHeight, height } = await sharp(source, { animated: true }).metadata();
-  return `${width}x${pageHeight ?? height}`;
+  await sharp(source).resize({ height: 25, withoutEnlargement: true }).gif({ colours: 16 }).toFile(path.join(base, 'thumb-xs', name));
+  const { width, height } = await sharp(source).metadata();
+  return `${width}x${height}`;
 }
 
 async function projectImage(source, name) {
@@ -151,7 +154,7 @@ if (sources.length) {
   // The name without extension is the image's anchor on the page, so it has to be unique.
   const byAnchor = new Map();
   for (const file of files) {
-    const anchor = path.parse(webName(file)).name;
+    const anchor = path.parse(await webName(file)).name;
     if (!anchor) fail(`Rename ${file}: its name has no usable characters.`);
     if (byAnchor.has(anchor)) fail(`${file} and ${byAnchor.get(anchor)} would both be called "${anchor}". Rename one.`);
     byAnchor.set(anchor, file);
@@ -159,15 +162,15 @@ if (sources.length) {
 
   const images = readJson(path.join(projectDir(id), 'images.json'), {});
   for (const file of files) {
-    const name = webName(file);
-    const isGif = name.endsWith('.gif');
-    const main = path.join(mediaDir, 'indie', id, isGif ? '' : 'full', name);
+    const name = await webName(file);
+    const convert = name.endsWith('.gif') ? projectGif : name.endsWith('.mp4') ? projectVideo : projectImage;
+    const main = path.join(mediaDir, 'indie', id, convert === projectImage ? 'full' : '', name);
     if (images[name] && skip(main)) {
       console.log(`  ${name}  already there, skipped (--force replaces it)`);
       continue;
     }
     const { size: _, ...caption } = images[name] ?? {};
-    images[name] = { size: await (isGif ? projectGif : projectImage)(file, name), ...caption };
+    images[name] = { size: await convert(file, name), ...caption };
     writeImages(id, images);
     const heavy = fs.statSync(main).size > 3e6 ? '  ← heavy, consider making it smaller' : '';
     console.log(`  ${name}  ${images[name].size}  ${kb(main)}${heavy}`);

@@ -49,8 +49,16 @@ for (const id of ids) {
   const images = readJson(path.join(projectDir(id), 'images.json'), {});
   const source = fs.readFileSync(path.join(projectDir(id), 'index.jsx'), 'utf8');
   for (const [file, { size }] of Object.entries(images)) {
-    const gif = file.includes('.gif');
+    const gif = file.endsWith('.gif');
+    const video = file.endsWith('.mp4');
     if (!/^\d+x\d+$/.test(size)) errors.push(`${at}/images.json: ${file} has no size`);
+    if (video) {
+      const picture = file.replace('.mp4', '.jpg');
+      for (const part of [file, `thumb/${picture}`, `thumb-xs/${picture}`]) {
+        if (!media('indie', id, ...part.split('/'))) errors.push(`${at}: missing ${part}`);
+      }
+      continue;
+    }
     for (const folder of gif ? ['', 'thumb-xs'] : ['full', 'thumb-2x', 'thumb', 'thumb-xs']) {
       if (!media('indie', id, folder, file)) (folder === 'thumb-xs' ? warnings : errors).push(`${at}: missing ${path.join(folder, file)}`);
     }

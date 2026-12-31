@@ -1,6 +1,6 @@
 {
   "banner.jpg": {"size": "2000x797", "title": "Lightspeed", "cap": "An interactive face-tracking lightspeed simulator."},
-  "loop.gif": {"size": "480x270", "title": "Light Streaks", "cap": "Demonstration of the angles created by the software."},
+  "loop.mp4": {"size": "480x270", "title": "Light Streaks", "cap": "Demonstration of the angles created by the software."},
   "diagram1.jpg": {"size": "980x1278", "cap": "Planning the visual effects and look of the lights."},
   "diagram2.jpg": {"size": "986x712", "cap": "Star particles vs streaks."},
   "diagram3.jpg": {"size": "982x636", "cap": "Head tracking and \"user controls\"."},

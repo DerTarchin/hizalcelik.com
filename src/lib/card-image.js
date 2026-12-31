@@ -52,11 +52,12 @@ function settle(img) {
   else style.width = '100%';
 }
 
-// Shared by all cards: a hover that interrupts a running zoom reverses that one.
-let running;
+// Each image's latest zoom. A hover that interrupts one reverses it; other cards aren't affected.
+const zooms = new WeakMap();
 
 /** @param zoom "in" or "out" */
 export function animateCardImage(zoom, img) {
+  const running = zooms.get(img);
   if (running && !running.completed) {
     running.play();
     running.reverse();
@@ -64,7 +65,7 @@ export function animateCardImage(zoom, img) {
   }
   const sizes = measure(img);
   const { current, [zoom]: target } = sizes;
-  running = anime({
+  const animation = anime({
     targets: img,
     width: [`${current.width}px`, `${target.width}px`],
     height: [`${current.height}px`, `${target.height}px`],
@@ -76,4 +77,5 @@ export function animateCardImage(zoom, img) {
     },
     complete: () => settle(img),
   });
+  zooms.set(img, animation);
 }

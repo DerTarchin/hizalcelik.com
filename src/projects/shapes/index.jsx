@@ -13,7 +13,7 @@ export default function Content() {
         down.
       </p>
       <Vimeo id="240554161" spaced />
-      <ImageCard image="smile.gif">
+      <ImageCard image="smile.mp4">
         <h3>Method</h3>
         <p>
           Because I don't really have the tools for drawing on a computer, I decided to make an old-fashioned,
