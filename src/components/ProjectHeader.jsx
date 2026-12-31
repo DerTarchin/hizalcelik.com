@@ -1,20 +1,22 @@
+import { Fragment } from 'react';
 import { projectSubtitle } from '@/lib/project-meta';
 import { RichText, SearchLinks } from './RichText';
 
 /** Title, subtitle and details of a project, all from its entry in data/directory.json. */
 export function ProjectHeader({ work }) {
   const { heading = work.title, header = [], flush, unfinished } = work.page;
+  const labels = [unfinished && 'Unfinished', work.ai_assisted && 'AI-assisted'].filter(Boolean);
   const subtitle = projectSubtitle(work);
   return (
     <section className="project-header" style={flush ? { marginBottom: 0 } : undefined}>
       <h1>
         {heading}
-        {unfinished && (
-          <>
+        {labels.map((label) => (
+          <Fragment key={label}>
             {' '}
-            <span className="unfinished">Unfinished</span>
-          </>
-        )}
+            <span className="project-label">{label}</span>
+          </Fragment>
+        ))}
       </h1>
       {subtitle && (
         <p className="info-subtitle light">

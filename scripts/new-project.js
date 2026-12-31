@@ -20,6 +20,7 @@ The id is the address: hizalcelik.com/<id>/
   --gallery <image>      homepage gallery image; repeat it: 3 for styles 1–4, 6 for style 5
   --style <1–5>          layout of the homepage gallery images (default 1)
   --feature <a, b>       homepage categories to appear in: code, design, art, video, photo
+  --ai-assisted          AI helped make it (generated images, or AI-written code or designs)
   --doodle               a sketch or experiment, which All Works can hide
   --after <project id>   place in All Works (default: first)
 `;
@@ -31,7 +32,7 @@ const { values: v, positionals } = parseArgs({
   options: {
     title: text, info: text, year: text, tags: text, meta: text, category: text, date: text, tech: text,
     images: many, thumb: text, 'thumb-video': text, gallery: many, style: text, feature: text,
-    doodle: { type: 'boolean' }, after: text, help: { type: 'boolean' },
+    'ai-assisted': { type: 'boolean' }, doodle: { type: 'boolean' }, after: text, help: { type: 'boolean' },
   },
 });
 const [id] = positionals;
@@ -72,6 +73,7 @@ const entry = {
   tags: list(v.tags).join(', '),
   ...(v.meta && { meta: list(v.meta).join(', ') }),
   ...(v['thumb-video'] && { thumb_vid: 1 }),
+  ...(v['ai-assisted'] && { ai_assisted: 1 }),
   ...(v.doodle && { doodle: 1 }),
   page: { header },
 };

@@ -28,6 +28,7 @@ npm run new -- <id> --title "…" --info "…" --year 2026 --tags "art, code" --
 ```
 
 - `npm run new -- --help` lists everything, including `--thumb-video`, `--doodle` and `--after`.
+- Add `--ai-assisted` if AI helped make the project: generated images, or code or designs written with AI. A project that is only *about* AI doesn't count, and neither does your help with the page itself. If the files don't make it clear and the project is from 2022 or later, ask. For an existing project it's `"ai_assisted": 1` in `data/directory.json`. It shows a label next to the heading and is searchable; don't also add it to `--tags` or `--meta`, which show in the footer.
 - Put the project in the homepage gallery only if the user asks: `--gallery` (3 images, or 6 for `--style 5`) with `--feature code,art`.
 - The tile is cropped to a centered square. Crop a copy first if the subject isn't in the middle.
 - More images later: `npm run images -- <id> <files>`.

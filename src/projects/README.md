@@ -77,6 +77,7 @@ The order of `work` is the order on All Works.
 | `tags` | searchable; shown in the footer and the homepage gallery |
 | `meta` | searchable; shown in the footer only |
 | `course` or `courses` | `"60-201 \| Concept Studio II"`, searchable |
+| `ai_assisted` | `1` if AI helped make it: generated images, or code or designs made with AI. Not for projects that are only about AI. Shows an "AI-assisted" label next to the heading, and makes it searchable, but isn't in the footer |
 | `doodle` | `1` for sketches and experiments, which All Works can hide |
 | `thumb`, `thumb_vid` | tile files, if not `<id>.jpg`; `thumb_vid: 1` means `<id>.mp4` |
 | `url` | the tile links here instead of to a page |

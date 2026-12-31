@@ -20,6 +20,8 @@ const ABBREVIATIONS = {
   datavis: 'data visualization',
   excap: 'experimental capture',
 };
+// However it's typed. Only the first is suggested.
+const AI_ASSISTED_TAGS = ['ai-assisted', 'ai assisted', 'a.i. assisted', 'a.i.-assisted'];
 const COLLEGE_TAGS = ['course', 'academic', 'college', 'coursework', 'classwork', 'assignment'];
 
 const expand = (text) =>
@@ -82,6 +84,11 @@ function buildIndex() {
     if (data.doodle) {
       addTo(hiddenTags, 'doodle', tile);
       addTo(hiddenTags, 'creative experiment', tile);
+    }
+    if (data.ai_assisted || parent?.ai_assisted) {
+      const [suggested, ...others] = AI_ASSISTED_TAGS;
+      addTag(suggested);
+      others.forEach((tag) => addTo(hiddenTags, tag, tile));
     }
     if (parent) {
       for (const category of categories) {
