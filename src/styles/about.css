@@ -71,6 +71,9 @@
 @media screen and (max-width: 767px) {
   #helloworld {font-size: 18px}
   .parallel .img-single img { width: 200px; }
-  .parallel.courses { font-size: .8em; }
+  .parallel.courses { font-size: 16px; }
+  .parallel.courses sub { font-size: 12px; }
+  .parallel.courses h4 { margin-left: 0; }
+  .parallel.courses a { padding: 10px 0; }
 }
 
