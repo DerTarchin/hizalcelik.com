@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "donkz.jpg", "y": 0.45},
+    {"file": "circus_trap.jpg"},
+    {"file": "susbeats.jpg"}
+  ]
+}

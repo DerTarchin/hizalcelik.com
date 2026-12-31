@@ -1,0 +1,8 @@
+{
+  "layout": "3c",
+  "images": [
+    {"file": "game1.jpg"},
+    {"file": "game2.jpg"},
+    {"file": "game3.jpg"}
+  ]
+}

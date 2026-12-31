@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "cola.jpg", "zoom": 1.2},
+    {"file": "shoe.jpg", "zoom": 1.2},
+    {"file": "car.jpg", "x": 0.4, "y": 0.55, "zoom": 1.15}
+  ]
+}

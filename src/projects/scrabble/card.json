@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "corner.jpg", "x": 0.4, "y": 0.45},
+    {"file": "screen.jpg", "x": 0.38, "y": 0.45, "zoom": 1.1}
+  ]
+}

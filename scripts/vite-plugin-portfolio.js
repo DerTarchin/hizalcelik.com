@@ -59,10 +59,11 @@ async function projectImages(id) {
 async function projectModule(id) {
   const { title, info, tags, meta, page = {} } = readDirectory().work[id] ?? {};
   if (!title) throw new Error(`src/projects/${id} has no entry in data/directory.json`);
+  const hasCard = fs.existsSync(path.join(root, 'public/assets/media/share', `${id}.jpg`));
   return [
     `import Content from ${JSON.stringify(path.join(projectsDir, id, 'index.jsx'))};`,
     `const images = ${JSON.stringify(await projectImages(id))};`,
-    `export default { id: ${JSON.stringify(id)}, Content, images, work: ${JSON.stringify({ title, info, tags, meta, page })} };`,
+    `export default { id: ${JSON.stringify(id)}, Content, images, hasCard: ${hasCard}, work: ${JSON.stringify({ title, info, tags, meta, page })} };`,
   ].join('\n');
 }
 

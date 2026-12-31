@@ -85,15 +85,59 @@ Use the best images, not all of them; leave out near duplicates. Break up long t
 
 **Then reread it** next to one of their own pages, and rewrite whatever doesn't sound like them. When you show it, say that the text and layout are yours to review, and list which statements you inferred and from what.
 
-## 4. Verify
+## 4. Make the share card
+
+Every project has its own picture for link previews (`public/assets/media/share/<id>.jpg`, wide, 1200x630). It's either one strong image or several cut into slanted shards. Make it by eye; never let a script or the file order choose.
+
+**Choose the images.** Look at every image of the project, and pick your favorites by hand.
+
+- If a video has a title card or a good Vimeo or YouTube thumbnail, prefer that. Otherwise take the best frame from the original video.
+- Look in the user's project folders for higher-resolution originals. Put stills, originals and finished pieces for the card in a temporary folder, and pass it with `--from`.
+- Show final results, not behind-the-scenes shots, unless the process is the point: then pair them, such as a final render beside its wireframe, or sketches beside the results.
+- Respect whatever the user asked not to mention. Text in screenshots is readable at this size.
+
+**Choose the number of shards from the material**, not the other way around.
+
+- One strong image often beats shards: a title card, a logo, the final render, the best photo. Start by asking whether one is enough.
+- Use 2 to 6 shards when the project is really about several things, and each one still reads at a small size.
+- Many similar items (poses, characters, generated cities) work better as a tidy grid without divider lines, each item whole. Make that picture yourself and use `--image`.
+
+**Put it together** in `src/projects/<id>/card.json` (`npm run card -- --help` has the layouts and fields):
+
+```json
+{
+  "layout": "3b",
+  "images": [
+    {"file": "final.jpg", "x": 0.4, "y": 0.5, "zoom": 1.2},
+    {"file": "sketch.jpg"},
+    {"file": "loop.mp4", "at": 2.5}
+  ]
+}
+```
+
+```bash
+npm run card -- <id> --preview <temporary file.jpg>   # large, to look at
+npm run card -- <id>                                  # the real one
+npm run card -- <id> --image <finished picture>       # instead of card.json
+```
+
+- The main subject of each shard is fully visible, and centered in the shard's own slanted shape, not in the box around it. `x` and `y` are the point of the image that goes there.
+- Related shards show their subjects at the same scale.
+- Crop out window edges, toolbars, the desktop, paper and table edges, black bars, on-screen controls and stray slivers.
+- Titles and logos are centered both ways.
+- Use a white divider where a black one disappears into dark images.
+
+**Look at the preview at full size**, fix what's off, and repeat until nothing is. Then show it to the user. Changes to the card never change the article's images, unless the user asks.
+
+## 5. Verify
 
 1. `npm run check` has no errors, and `npm run build` succeeds.
 2. Open `/<id>/` with `npm run dev`, at desktop and phone width: images load, the lightbox opens, nothing overflows, no console errors.
 3. Find it on `/search/` by title and by a tag. If it's featured, open it from the homepage gallery too.
 
-## 5. Finish
+## 6. Finish
 
-- Show the user the page and list anything you assumed.
+- Show the user the page and the share card, and list anything you assumed.
 - Point out the rest of the checklist in `readme.txt` that applies (the "To add" sections in Todoist, video descriptions).
 - Don't commit or push until the user says so. A push to `master` publishes the site.
 - **Always create the hiz.al short link for a new page.** It's part of publishing, so do it without asking. Once the deploy has finished and the page is live (the link copies its title and description from there), run `shorturl <id> http://hizalcelik.com/<id>`. It commits and pushes to the `hiz.al` repo by itself. Then check that `https://hiz.al/<id>` opens the page.

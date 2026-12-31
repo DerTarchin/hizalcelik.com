@@ -1,0 +1,8 @@
+{
+  "layout": "3c",
+  "images": [
+    {"file": "figure02.jpg", "y": 0.35},
+    {"file": "faces02.jpg", "x": 0.65, "y": 0.45},
+    {"file": "faces01_detail.jpg", "x": 0.25}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "chamber1.jpeg"},
+    {"file": "hearts3.jpeg", "x": 0.45, "y": 0.45},
+    {"file": "selfie_bts.jpeg"}
+  ]
+}

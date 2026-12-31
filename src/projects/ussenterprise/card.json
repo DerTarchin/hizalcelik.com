@@ -1,0 +1,9 @@
+{
+  "layout": "3b",
+  "divider": "white",
+  "images": [
+    {"file": "uss_enterprise_3D_model_2.jpg"},
+    {"file": "uss_enterprise_3D_model_1.jpg"},
+    {"file": "uss_enterprise_3D_model_4.jpg", "x": 0.75}
+  ]
+}

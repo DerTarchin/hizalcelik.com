@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "brother2.jpg"},
+    {"file": "eye.jpg"},
+    {"file": "cell1.jpg"},
+    {"file": "temple.jpg"}
+  ]
+}

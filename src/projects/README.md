@@ -4,6 +4,7 @@
 
 - `index.jsx`: the content. The title, details, footer tags, lightbox and metadata are added around it.
 - `images.json`: the page's images with their size, `title` and `cap` (caption). Sizes come from `npm run images`.
+- `card.json`: how the picture for link previews is put together, for `npm run card -- <id>` (`--help` explains it). Cards that were made from other pictures don't have one.
 - `*.txt`: code samples, if any.
 
 Everything else about a project is its entry in `data/directory.json`.

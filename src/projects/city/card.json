@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "step3.jpg", "x": 0.7},
+    {"file": "blocking.jpg", "zoom": 1.5}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "gta8.jpeg"},
+    {"file": "gta5.jpeg"},
+    {"file": "gta2.jpg"},
+    {"file": "gta22.jpeg", "y": 0.52}
+  ]
+}

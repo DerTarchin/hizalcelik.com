@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "tv_white.jpg", "x": 0.45},
+    {"file": "tradingview1.jpg", "x": 0.65}
+  ]
+}

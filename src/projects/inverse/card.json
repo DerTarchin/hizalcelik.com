@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "curves.jpg"},
+    {"file": "bts1.jpg", "y": 0.32, "zoom": 1.7}
+  ]
+}

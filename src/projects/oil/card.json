@@ -1,0 +1,9 @@
+{
+  "layout": "4a",
+  "images": [
+    {"file": "dress.jpg", "y": 0.45},
+    {"file": "selfportrait.jpg", "y": 0.4},
+    {"file": "lily.jpg", "y": 0.4},
+    {"file": "uncanny.jpg", "y": 0.45}
+  ]
+}

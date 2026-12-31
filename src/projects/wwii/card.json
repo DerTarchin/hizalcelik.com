@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "plane12.jpg"},
+    {"file": "plane17.jpg"},
+    {"file": "plane8.jpg"},
+    {"file": "plane20.jpg", "y": 0.6}
+  ]
+}

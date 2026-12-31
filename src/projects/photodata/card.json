@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "ambience-s.jpg", "x": 0.6, "y": 0.6},
+    {"file": "focal.jpg"},
+    {"file": "aperture.jpg"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "rendered.jpg"},
+    {"file": "bird.jpg", "x": 0.33, "y": 0.45}
+  ]
+}

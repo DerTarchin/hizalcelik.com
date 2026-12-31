@@ -63,6 +63,7 @@ for (const id of ids) {
       if (!media('indie', id, folder, file)) (folder === 'thumb-xs' ? warnings : errors).push(`${at}: missing ${path.join(folder, file)}`);
     }
   }
+  if (!media('share', `${id}.jpg`)) warnings.push(`${at}: no share card, so links to it show the general one (npm run card -- ${id})`);
   if (source.includes('TODO')) errors.push(`${at}: still has a TODO`);
   const anchors = new Set(Object.keys(images).map((file) => file.replace(/\.[^.]*$/, '')));
   for (const [, target] of source.matchAll(/<ImageLink image="([^"]+)"/g)) {

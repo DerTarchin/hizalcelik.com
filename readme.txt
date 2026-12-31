@@ -21,6 +21,10 @@ then edit src/projects/myproject/index.jsx. Components and fields: src/projects/
 More images later:
 $ npm run images -- myproject new-photo.jpg
 
+Picture for link previews (put it together in src/projects/myproject/card.json, or use a finished one):
+$ npm run card -- myproject
+$ npm run card -- myproject --image ~/Desktop/card.jpg
+
 Checklist
 1) npm run check has no errors
 2) Todoist updated (project "hizalcelik.com", the "To add" sections)
@@ -50,3 +54,4 @@ project page   full 2000 longest side, thumb-2x 400 high, thumb 200 high, thumb-
                GIFs and videos become a silent looping mp4, up to 1280 wide (see-through GIFs stay GIFs)
 homepage       gallery-l 2000, gallery-m 1200, gallery-s 800, gallery-xs 500 at quality 10 (longest side)
 All Works      thumb 500 square, thumb-s 256 square, video 500 square mp4 without sound
+link previews  share 1200x630 (npm run card). Other pages, and projects without one, use card-thumb.jpg

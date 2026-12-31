@@ -1,0 +1,7 @@
+{
+  "layout": "2",
+  "images": [
+    {"file": "banner.jpg", "x": 0.31, "y": 0.4},
+    {"file": "slider.jpg"}
+  ]
+}

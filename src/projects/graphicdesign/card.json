@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "volunteer_stakesign.jpg"},
+    {"file": "latenight_tv.jpg"},
+    {"file": "rhd.jpg"},
+    {"file": "apply_web.jpg", "x": 0.65}
+  ]
+}

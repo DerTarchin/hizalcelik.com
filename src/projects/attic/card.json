@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "attic25.jpg", "y": 0.4},
+    {"file": "attic24.jpg"},
+    {"file": "attic13.jpg", "x": 0.55, "y": 0.6}
+  ]
+}

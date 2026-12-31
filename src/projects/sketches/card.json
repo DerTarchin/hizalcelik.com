@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "arch.jpg", "x": 0.47},
+    {"file": "thecut.jpg", "x": 0.45, "y": 0.62},
+    {"file": "nicole.jpg", "x": 0.53, "y": 0.295, "zoom": 1.05},
+    {"file": "home.jpg", "y": 0.44}
+  ]
+}

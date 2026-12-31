@@ -1,0 +1,9 @@
+{
+  "layout": "4b",
+  "images": [
+    {"file": "boat.jpg", "x": 0.4},
+    {"file": "dollhouse.jpg", "y": 0.45},
+    {"file": "toys.jpg", "x": 0.55},
+    {"file": "cake.jpg", "x": 0.45, "y": 0.45}
+  ]
+}
