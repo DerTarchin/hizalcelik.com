@@ -1684,6 +1684,7 @@
             "meta": "high school",
             "doodle": 1,
             "page": {
+                "unfinished": 1,
                 "header": [
                     {
                         "category": [

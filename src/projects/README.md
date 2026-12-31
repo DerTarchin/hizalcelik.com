@@ -49,6 +49,10 @@ Import them from `@/components`. Images are filenames from the page's `images.js
 <SourceLink href="https://github.com/…" />
 <SourceLink href="/assets/media/indie/<id>/report.pdf" title="View the document" icon="doc" />
 
+// Links to audio files play in a bar at the bottom of the page; `data-track` is the name it shows
+<SourceLink href="/assets/media/indie/<id>/talk.mp3" title="Listen to the talk" icon="media" data-track="The Talk" />
+<a href="/assets/media/indie/<id>/talk.mp3" target="_blank" data-track="The Talk">Listen</a>
+
 // Tabs, and a link in the text that switches tab
 <Tabs>
   <Tab id="one" title="One" active>…</Tab>

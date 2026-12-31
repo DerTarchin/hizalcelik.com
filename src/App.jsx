@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
+import { AudioPlayer } from '@/components/AudioPlayer';
 import { trackPage } from '@/lib/analytics';
 import { applyHead } from '@/lib/head';
 import { loadedRoute, loadRoute, matchRoute, prefetchRoute } from '@/lib/routes';
@@ -83,5 +84,10 @@ export default function App({ initialRoute }) {
     if (visit > 0) applyHead(route);
   }, [route, visit]);
 
-  return <route.Component key={visit} project={route.project} />;
+  return (
+    <>
+      <route.Component key={visit} project={route.project} />
+      <AudioPlayer />
+    </>
+  );
 }

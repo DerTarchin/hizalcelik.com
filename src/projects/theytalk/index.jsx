@@ -295,6 +295,7 @@ export default function Content() {
       <SourceLink
         href="/assets/media/indie/theytalk/brainstorming.mp3"
         title="Listen to a brainstorming session"
+        data-track="Brainstorming Session"
         icon="media"
       />
       <ImageCard image="editing2.jpeg" right textId="blinks">
@@ -352,21 +353,21 @@ export default function Content() {
         a society could have with this technology.
       </p>
       <p className="sub">
-        You can listen to experiments <a href="/assets/media/indie/theytalk/experiment1.mp3" target="_blank">
+        You can listen to experiments <a href="/assets/media/indie/theytalk/experiment1.mp3" target="_blank" data-track="Experiment 1">
           1
         </a>
-        , <a href="/assets/media/indie/theytalk/experiment2.mp3" target="_blank">
+        , <a href="/assets/media/indie/theytalk/experiment2.mp3" target="_blank" data-track="Experiment 2">
           2
         </a>
-        , <a href="/assets/media/indie/theytalk/experiment3.mp3" target="_blank">
+        , <a href="/assets/media/indie/theytalk/experiment3.mp3" target="_blank" data-track="Experiment 3">
           3
         </a>
-        , <a href="/assets/media/indie/theytalk/experiment4.mp3" target="_blank">
+        , <a href="/assets/media/indie/theytalk/experiment4.mp3" target="_blank" data-track="Experiment 4">
           4
         </a>
-        , <a href="/assets/media/indie/theytalk/experiment5.mp3" target="_blank">
+        , <a href="/assets/media/indie/theytalk/experiment5.mp3" target="_blank" data-track="Experiment 5">
           5
-        </a> and <a href="/assets/media/indie/theytalk/experiment6.mp3" target="_blank">
+        </a> and <a href="/assets/media/indie/theytalk/experiment6.mp3" target="_blank" data-track="Experiment 6">
           6
         </a>
         . You can also read the transcriptions <a target="_blank" href="/assets/media/indie/theytalk/experiments1.docx">
