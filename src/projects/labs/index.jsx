@@ -10,7 +10,7 @@ export default function Content() {
         screenshots (to make it more interesting to look at), as well as an "exploded view" of a minimalist
         iPad app graphic.
       </p>
-      <Embed src="/assets/media/indie/labs/demo/" spaced id="demo" />
+      <Embed src="/assets/media/indie/labs/demo/" spaced id="demo" scrollHint />
       <p className="sub ta-right">
         <em>
           <a href="/assets/media/indie/labs/demo/" target="_blank">

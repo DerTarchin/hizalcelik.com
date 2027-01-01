@@ -42,6 +42,17 @@ function parseYears(year) {
     });
 }
 
+/** The latest date of a project, as a number: Fall 2016 -> 2016.75. Without a season, mid-year. */
+const SEASONS = { Spring: 0.25, Summer: 0.5, Fall: 0.75 };
+function latestDate(year, terms = []) {
+  const latest = Math.max(...parseYears(year));
+  const seasons = terms
+    .map((term) => term.split(' '))
+    .filter(([, termYear]) => Number(termYear) === latest)
+    .map(([season]) => SEASONS[season]);
+  return latest + (seasons.length ? Math.max(...seasons) : 0.5);
+}
+
 /**
  * @returns tiles        one per project, or one per item for projects with a "group"
  *          tags         Map of searchable tag -> tiles
@@ -62,6 +73,7 @@ function buildIndex() {
       info: data.info ?? parent?.info,
       doodle: !!(data.doodle || parent?.doodle),
       key: tiles.length,
+      date: latestDate(data.year, (parent ?? data).terms),
     };
     tiles.push(tile);
 
@@ -116,6 +128,12 @@ function buildIndex() {
 }
 
 export const { tiles, tags, suggestions, tileTags } = buildIndex();
+
+/** The ways to order the tiles. "featured" is the order of data/directory.json. */
+export const sortedTiles = {
+  featured: tiles,
+  date: [...tiles].sort((a, b) => b.date - a.date), // newest first
+};
 
 /** "quoted" text must match the whole tag, anything else just part of it. */
 const matches = (tag, text) => (text.includes('"') ? tag === text.slice(1, -1) : tag.includes(text));

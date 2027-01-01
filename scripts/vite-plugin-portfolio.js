@@ -22,7 +22,12 @@ export const projectIds = () =>
 
 function publicDirectory() {
   const directory = readDirectory();
-  for (const work of Object.values(directory.work)) delete work.page;
+  for (const work of Object.values(directory.work)) {
+    // "Fall 2016": the directory itself only has years, and sorting by date needs the season.
+    const terms = JSON.stringify(work.page?.header ?? '').match(/(Spring|Summer|Fall) \d{4}/g);
+    if (terms) work.terms = terms;
+    delete work.page;
+  }
   return directory;
 }
 

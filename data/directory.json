@@ -1050,7 +1050,7 @@
         "albumart": {
             "title": "Subsecond Album Artworks",
             "info": "Album artworks for EPs by artist Subsecond.",
-            "year": 2014,
+            "year": 2013,
             "style": 1,
             "btn": "View Artworks",
             "tags": "graphic design, design",
@@ -1221,7 +1221,7 @@
         "pffl": {
             "title": "PFFL Scheduler",
             "info": "Automated football match scheduler.",
-            "year": 2016,
+            "year": "2015-16",
             "tags": "Django, Python, JS, HTML, CSS, UI, UX, code, design",
             "meta": "professional work, jQuery, webapp, back end, front end, full-stack",
             "page": {
@@ -1232,7 +1232,8 @@
                             "Code"
                         ],
                         "year": [
-                            "2015"
+                            "2015",
+                            "2016"
                         ]
                     },
                     {
@@ -1433,7 +1434,7 @@
             "year": 2016,
             "tags": "art, video",
             "meta": "found-footage",
-            "course": "60-415 | Satire Through History (Studio)",
+            "course": "60-427 | Digital Storytelling and Resistance (Studio)",
             "page": {
                 "header": [
                     {
@@ -1442,12 +1443,12 @@
                             "Video"
                         ],
                         "date": [
-                            "Fall 2017"
+                            "Fall 2016"
                         ]
                     },
                     {
                         "technologies used": "[Premiere Pro](http://www.adobe.com/products/premiere/features.html)",
-                        "course": "[Satire Through History](/assets/media/indie/about/f17_satire.pdf)"
+                        "course": "[Digital Storytelling and Resistance](https://web.archive.org/web/20180310222634/http://www.washkocourses.com/classes/digital-storytelling/)"
                     }
                 ],
                 "description": "Satirizing pharmaceutical advertisements, by Hızal Çelik."
@@ -1505,7 +1506,7 @@
         "abstract": {
             "title": "Between the Lines",
             "info": "An abstract, experimental sci-fi art video.",
-            "year": 2016,
+            "year": 2017,
             "tags": "art, video",
             "meta": "found-footage, abstract",
             "course": "60-417 | Experimental Science Fiction (Studio)",
@@ -2611,7 +2612,7 @@
         "sketches": {
             "title": "Sketches",
             "info": "Sketches across different mediums.",
-            "year": 2014,
+            "year": "2014-15",
             "tags": "graphite, painting, charcoal, illustration, art",
             "meta": "drawing, still-life",
             "courses": [
@@ -2622,13 +2623,13 @@
             "group": [
                 {
                     "title": "Sketches",
-                    "year": 2014,
+                    "year": "2014-15",
                     "thumb": "sketches1.jpg",
                     "doodle": 1
                 },
                 {
                     "title": "Sketches",
-                    "year": 2014,
+                    "year": "2014-15",
                     "thumb": "sketches2.jpg",
                     "doodle": 1
                 }
@@ -2655,7 +2656,7 @@
         "painting3d": {
             "title": "Girl in Tree",
             "info": "A 2D composition using physical objects.",
-            "year": 2014,
+            "year": 2015,
             "tags": "graphite, illustration, art",
             "meta": "sculpture, portrait, 3D painting",
             "course": "60-250 | 2D Media: Painting (Studio)",
@@ -2667,7 +2668,7 @@
                             "Art"
                         ],
                         "date": [
-                            "[Fall 2015](?2014)"
+                            "Fall 2015"
                         ]
                     },
                     {

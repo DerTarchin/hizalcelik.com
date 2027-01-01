@@ -42,6 +42,7 @@ Import them from `@/components`. Images are filenames from the page's `images.js
 
 // Any page in a frame; a demo can live in public/assets/media/indie/<id>/demo/
 <Embed src="/assets/media/indie/eak/demo/index.html" spaced id="demo" />
+<Embed src="/assets/media/indie/labs/demo/" spaced scrollHint />   {/* covered with "Scroll here" until someone does */}
 
 // Code: import sketch from './sketch.txt?raw'
 <CodeCard code={sketch} title="Sketch" subtitle="Written in Processing"
@@ -73,7 +74,7 @@ The order of `work` is the order on All Works.
 
 | Field | |
 | --- | --- |
-| `title`, `info`, `year` | `info` is the line under the title, and the tooltip on All Works. `year` can be `"2015-16"` or `"2011,2015"` |
+| `title`, `info`, `year` | `info` is the line under the title, and the tooltip on All Works. `year` can be `"2015-16"` or `"2011,2015"`. Sorting by date uses the latest year, and the season if `page.header` has one for that year ("Fall 2016") |
 | `tags` | searchable; shown in the footer and the homepage gallery |
 | `meta` | searchable; shown in the footer only |
 | `course` or `courses` | `"60-201 \| Concept Studio II"`, searchable |
