@@ -71,14 +71,14 @@ export default function Content() {
       </Caption>
       <Video name="blob-tests-2" ratio="1920/1080" title="Blob Tests 2" silent spaced />
       <Caption>Blob test 2</Caption>
-      <Video name="blob-tests-1" ratio="1280/720" title="Blobs Tests 1" silent spaced />
-      <Caption>Blob test 2</Caption>
+      <Video name="blob-tests-1" ratio="1280/720" title="Blob Tests 1" silent spaced />
+      <Caption>Blob test 1</Caption>
       <Video name="samsara" ratio="1920/800" title="Samsara - Super Slow Motion" silent spaced />
       <Caption>
         A scene from <a href="https://www.imdb.com/title/tt0770802/" target="_blank">
           Samsara
         </a>
-        , slowed down several times
+        , slowed down several times.
       </Caption>
     </>
   );

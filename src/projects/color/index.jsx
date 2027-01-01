@@ -5,14 +5,10 @@ export default function Content() {
     <>
       <Video name="animation" ratio="1920/1080" title="Color Theory (PowerPoint Animation)" autoplay silent />
       <p>
-        This was my final for Color Theory, a class that was mostly paint and paper. For the last few weeks
-        we could work on anything we wanted, in any medium, so I went back to my favorite one, PowerPoint. I
+        This was my final for Color Theory. I
         made a short motion graphics piece in the style of an Apple ad: five people in five places, each with
-        an Apple product, and each in a world with its own colors.
-      </p>
-      <p>
-        There is no video editing and no After Effects here. The video above is just a screen recording of the
-        slideshow playing.
+        an Apple product, and each in a world with its own colors, in a minimalist design. Many may think
+        to use After Effects or other animation software to make this, but I went back to my favorite medium, PowerPoint.
       </p>
       <ImageGrid images={['kitchen.png', 'car.png', 'studio.png', 'park.png', 'office.png']} spaced />
       <p>
@@ -52,16 +48,15 @@ export default function Content() {
       <ImageCard image="pan.mp4">
         <h3>Animated by Hand</h3>
         <p>
-          The motion is all PowerPoint too. I grouped the shapes into pieces, like a cabinet, a tree or a
-          person, and gave each one its own Fly In and Fly Out. There are 80 of them over six slides, most
-          under half a second long.
+          The motion is all PowerPoint too. I grouped the shapes into "layers" (like one might do for a parallax effect),
+          and gave each one its own Fly In and Fly Out transition. There are 80 of them over six slides.
         </p>
         <p>
           Each piece has a slightly different speed and delay, so they overlap instead of moving as one flat
           picture. One scene leaves while the next one comes in from the same direction, which makes the
           separate slides look like{' '}
           <ImageLink image="pan">one camera moving</ImageLink> from the park, past the city and into the
-          office.
+          office, with the layers "sliding into position."
         </p>
       </ImageCard>
       <h3 className="spaced">Speed-Draw</h3>
@@ -75,7 +70,7 @@ export default function Content() {
       />
       <Caption>Drawing and coloring the kitchen, the car and the park.</Caption>
       <SourceLink href="https://media.hiz.al/color/color_theory.pptx" title="Download the PowerPoint" icon="doc" download>
-        <p>Play the slideshow, or take it apart to see how it's animated.</p>
+        <p>Download the slideshow to play it, or take it apart to see how it's animated.</p>
       </SourceLink>
     </>
   );
