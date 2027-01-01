@@ -23,18 +23,29 @@ function sourceOf(element) {
   return window.devicePixelRatio > 1 && dense ? dense : normal;
 }
 
+// A bad connection can lose a download, and the image would stay blurred.
+const RETRY_AFTER = [1, 2, 5, 10, 20, 30, 60];
+
+const download = (src) =>
+  new Promise((resolve) => {
+    const image = new Image();
+    image.onload = () => resolve(true);
+    image.onerror = () => resolve(false);
+    image.src = src;
+  });
+
 async function load(element) {
   const src = sourceOf(element);
   if (!src) return;
   const isImage = element instanceof HTMLImageElement;
   if (isImage || !('src' in element)) {
     // Downloaded first, so the placeholder stays until the image is complete.
-    const image = new Image();
-    const isLoaded = await new Promise((resolve) => {
-      image.onload = () => resolve(true);
-      image.onerror = () => resolve(false);
-      image.src = src;
-    });
+    let isLoaded = await download(src);
+    for (const seconds of RETRY_AFTER) {
+      if (isLoaded || !element.isConnected) break;
+      await new Promise((resolve) => setTimeout(resolve, seconds * 1000));
+      isLoaded = await download(src);
+    }
     if (!isLoaded) return element.classList.add('b-error');
   }
   if (element.matches('.ps-img video')) {
