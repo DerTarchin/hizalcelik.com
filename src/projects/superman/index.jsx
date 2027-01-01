@@ -1,4 +1,4 @@
-import { CodeCard, FullImage, GalleryCard, ImageCard, YouTube } from '@/components';
+import { CodeCard, FullImage, GalleryCard, ImageCard, Video } from '@/components';
 import code_superman from './superman.txt?raw';
 import code_controller from './controller.txt?raw';
 
@@ -41,7 +41,7 @@ export default function Content() {
       <GalleryCard images={['slider.jpg', 'diagram.jpg']}>
         <h3>Arduino Controller</h3>
       </GalleryCard>
-      <YouTube id="BvQ9xDNl7d0" autoplay spaced />
+      <Video name="documentation" ratio="1920/1080" title="Superman Documentation" autoplay spaced />
       <p className="sub ta-right">
         Attempts to demonstrate the game, but unfortunately it is difficult to keep the controller in place
         when only using one, non-dominant hand, while filming with the other.

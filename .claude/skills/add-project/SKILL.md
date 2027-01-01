@@ -43,7 +43,7 @@ Edit `src/projects/<id>/index.jsx`. If the user gave the text and layout, follow
 | body, paragraph | `<p>` |
 | blockquote, card | `TextCard`, or `ImageCard` if it has one image |
 | gallery | `GalleryCard`, or `ImageGrid` without a card |
-| video | `Vimeo`, `YouTube` |
+| video, film, demo with sound | `Video`, hosted on media.hiz.al (see below) |
 | GIF, short loop, animation | any image component, with an `.mp4` (never a GIF, see below) |
 | code | `CodeCard` with a `.txt` file |
 | repo, PDF, file link | `SourceLink` |
@@ -57,6 +57,13 @@ Edit `src/projects/<id>/index.jsx`. If the user gave the text and layout, follow
   - Cut the clip to the part that matters and keep its original speed, unless the user wants it sped up. GIFs were often sped up only to save space.
   - `npm run images -- <id> <clip or GIF>` makes the video (up to 1280 wide) and its placeholders. Compare it with the original, and check the file size.
   - The one exception is an image that needs a see-through background, which video can't do in every browser. The script keeps those as GIFs; tell the user when that happens.
+- **Host longer videos ourselves, in the site's own player.** That's anything to watch rather than glance at: films, documentation, demos, anything with sound or controls. Don't embed Vimeo or YouTube, unless the video is someone else's or the user asks. Short silent loops that stand in for a GIF are not this; they go through `npm run images`, as above.
+  - Use the original export, not a copy downloaded from Vimeo or YouTube. Look in the project's folder in `~/Documents` and in `~/Movies`, where many items are Finder aliases to the real file. If there are several versions, pick the finished one and say which.
+  - `npm run video -- <id> <name> <file> --poster <second or image>` converts it into several qualities and prints the `<Video>` line for the page. Use a short name that says what it is (`film`, `demo`, `making-of`). For the still, pick a strong frame or the video's title card, never a black or blurry one.
+  - Add `title`, and `autoplay` if it should start by itself: it then plays without sound and repeats, only while it's on the screen. Good for silent or ambient pieces, not for films.
+  - Check it locally before it's online: copy `~/Desktop/Dump/site-videos/<id>` to `dist/_media/<id>` after building with `VITE_MEDIA_URL=/_media npm run build`, and open it with `npm run preview`.
+  - `npm run video:upload` puts it on media.hiz.al. Anyone with the address can watch it from then on, so if the page isn't approved yet, ask first. It never deletes anything. The page needs the upload before it's published.
+  - Files stay out of this repo. Once the video plays from media.hiz.al, remove what you made for it in `~/Desktop/Dump/site-videos`.
 - If a page needs something no component does, prefer a prop on an existing component. Don't add page-specific CSS.
 
 ### When you write it
@@ -92,7 +99,7 @@ Every project has its own picture for link previews (`public/assets/media/share/
 
 **Choose the images.** Look at every image of the project, and pick your favorites by hand.
 
-- If a video has a title card or a good Vimeo or YouTube thumbnail, prefer that. Otherwise take the best frame from the original video.
+- If a video has a title card or a good still or thumbnail, prefer that. Otherwise take the best frame from the original video.
 - Look in the user's project folders for higher-resolution originals. Put stills, originals and finished pieces for the card in a temporary folder, and pass it with `--from`.
 - Show final results, not behind-the-scenes shots, unless the process is the point: then pair them, such as a final render beside its wireframe, or sketches beside the results.
 - Respect whatever the user asked not to mention. Text in screenshots is readable at this size.
@@ -133,7 +140,7 @@ npm run card -- <id> --image <finished picture>       # instead of card.json
 ## 5. Verify
 
 1. `npm run check` has no errors, and `npm run build` succeeds.
-2. Open `/<id>/` with `npm run dev`, at desktop and phone width: images load, the lightbox opens, nothing overflows, no console errors.
+2. Open `/<id>/` with `npm run dev`, at desktop and phone width: images load, videos play, the lightbox opens, nothing overflows, no console errors.
 3. Find it on `/search/` by title and by a tag. If it's featured, open it from the homepage gallery too.
 
 ## 6. Finish

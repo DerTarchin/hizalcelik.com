@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, SourceLink, YouTube } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -20,7 +20,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <YouTube id="FaaTJ96pgLA" autoplay spaced />
+      <Video name="documentation" ratio="1280/720" title="FollowerBot: Color Following Pixy Camera Robot" autoplay spaced />
       <ImageCard image="gui.jpg">
         <h4>The Technology</h4>
         <p>

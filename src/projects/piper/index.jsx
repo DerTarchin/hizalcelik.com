@@ -1,10 +1,10 @@
-import { FullImage, GalleryCard, ImageCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
       <FullImage image="banner.jpg" />
-      <Vimeo id="148803745" spaced />
+      <Video name="film" ratio="1920/1080" title="Piper of Hamelin (Animated Short)" spaced />
       <ImageCard image="screen3.jpg" right align="left">
         <p>
           <em>Piper</em>'s art style was inspired by many sources, the most prominent of which was the indie

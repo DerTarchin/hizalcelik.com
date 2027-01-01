@@ -1,4 +1,4 @@
-import { GalleryCard, ImageGrid, ImageLink, YouTube } from '@/components';
+import { GalleryCard, ImageGrid, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -71,7 +71,7 @@ export default function Content() {
         fair amount of people. An Atomos Ninja Assassin used to capture footage, and After Effects to
         introduce blurring.
       </p>
-      <YouTube id="pAjJNtkL0XM" related spaced />
+      <Video name="timelapse" ratio="1920/822" title="GTA V Day/Night Weather Cycle Timelapse" silent spaced />
     </>
   );
 }

@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, YouTube } from '@/components';
+import { FullImage, GalleryCard, Video, YouTube } from '@/components';
 
 export default function Content() {
   return (
@@ -42,7 +42,7 @@ export default function Content() {
       <h2 className="spaced" style={{ marginBottom: '25px' }}>
         Final Documentary
       </h2>
-      <YouTube id="BJnMcq4bR-I" />
+      <Video name="film" ratio="1280/720" title="WWII Fighter Planes: Student Documentary" />
     </>
   );
 }

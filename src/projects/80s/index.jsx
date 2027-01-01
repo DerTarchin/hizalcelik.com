@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -13,7 +13,7 @@ export default function Content() {
         ). The team's theme was '80s, and they asked us to create a video that would complement the performing
         models' performance on the stage, to the tune of Cyndi Lauper's <i>Girls Just Want To Have Fun</i>.
       </p>
-      <Vimeo id="250010179" spaced />
+      <Video name="remix" ratio="1280/720" title="80s" spaced />
       <ImageCard image="production_2.jpeg">
         <h3>Colors!</h3>
         <p>

@@ -1,9 +1,9 @@
-import { GalleryCard, ImageCard, ImageLink, YouTube } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Video, YouTube } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="sDvMslQs_UI" anchor="final_vid" />
+      <Video name="stereo" ratio="1920/1080" title="ExCap 2017 RC Car Stereoscopic Video" id="final_vid" />
       <p className="sub ta-right">
         <em>A 3D YouTube video meant to be viewed on a VR headset or 3D glasses</em>
       </p>

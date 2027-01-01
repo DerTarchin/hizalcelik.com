@@ -1,9 +1,9 @@
-import { ImageCard, ImageLink, SourceLink, YouTube } from '@/components';
+import { ImageCard, ImageLink, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="utTk82rM9Nc" autoplay loop />
+      <Video name="clock" ratio="1680/1050" title="Clock Clock" autoplay silent />
       <p>
         This clock is a digital recreation based on an <a href="https://vimeo.com/18789600" target="_blank">
           inspirational video

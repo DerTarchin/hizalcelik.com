@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, YouTube } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="dZXL7F6F-hQ" />
+      <Video name="music-video" ratio="1920/960" title="DE LIRIUMS ORDER - SINGULARITY (Official Video 2019)" />
       <p className="sub ta-right">
         <em>
           A lyric-video version is available <a target="_blank" href="https://www.youtube.com/watch?v=fiM0BdxpOLw">

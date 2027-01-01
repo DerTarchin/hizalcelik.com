@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -54,7 +54,7 @@ export default function Content() {
           view all reactions in the <a href="#vid">video below</a>.
         </p>
       </ImageCard>
-      <Vimeo id="162565549" anchor="vid" showTitle showAuthor spaced />
+      <Video name="documentation" ratio="1280/720" title="WatchBot Documentation" id="vid" spaced />
       <p className="sub ta-right">
         <em>Official video documentation</em>
       </p>

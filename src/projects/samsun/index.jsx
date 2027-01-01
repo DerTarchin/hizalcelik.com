@@ -1,4 +1,4 @@
-import { YouTube } from '@/components';
+import { Video } from '@/components';
 
 export default function Content() {
   return (
@@ -13,7 +13,7 @@ export default function Content() {
         We visited areas affected by flooding and natural disasters, helped distribute financial aid to poor
         communities and much more. You can view the documentary (shot and edited by me) below:
       </p>
-      <YouTube id="bVdj3kZkWl4" spaced />
+      <Video name="film" ratio="1280/720" title="Volunteering in Turkey" spaced />
     </>
   );
 }

@@ -1,10 +1,10 @@
-import { CodeCard, FullImage, ImageCard, YouTube } from '@/components';
+import { CodeCard, FullImage, ImageCard, Video } from '@/components';
 import code_snippet from './snippet.txt?raw';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="XHG6ooCUTU0" autoplay spaced />
+      <Video name="documentation" ratio="1920/1080" title="Monkey, Monkey Documentation" autoplay spaced />
       <p>
         This is an excersize in creating a small-scale, Arduino-powered animatronic. For this swinging monkey,
         I used a cereal box, three plastic knives, leaves from a tree and bush, a fridge-magnet monkey and an

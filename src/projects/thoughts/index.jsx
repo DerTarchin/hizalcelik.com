@@ -1,4 +1,4 @@
-import { SourceLink, Vimeo } from '@/components';
+import { SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -7,7 +7,7 @@ export default function Content() {
         Ambient, sound-sensitive, interactive particle system environment representing thoughts, thinking and
         neural synapses in the brain.
       </p>
-      <Vimeo id="150528716" spaced />
+      <Video name="documentation" ratio="1920/1080" title="Thought Process Documentation" spaced />
       <p>
         The assignment given to us was to make a self portrait, and this was my interpretation of the
         assignment. I wanted to use code to make a generative work that represents thoughts and emotions that

@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="250010300" />
+      <Video name="remix" ratio="1280/720" title="That 70s Show (Remix Project)" />
       <p>
         For this assignment, students were tasked with finding an existing scene from a show or film, and
         editing it in a way that changes the context of the scene entirely. My group decided to rewrite a

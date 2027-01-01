@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Vimeo, YouTube } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="235269002" ratio="2.35:1" />
+      <Video name="film" ratio="1920/800" title="Between the Lines" />
       <ImageCard image="bts.jpeg">
         <h3>Mixed Media, Found Footage</h3>
         <p>
@@ -65,15 +65,15 @@ export default function Content() {
         <h3>Part II</h3>
       </GalleryCard>
       <h2 className="spaced">Various Visual Tests</h2>
-      <YouTube id="DFIaJ5zHeDU" spaced />
+      <Video name="blob-final" ratio="1710/852" title="Blob Final" spaced />
       <p className="sub ta-right">
         Final blob scene render, which uses video of a camera strapped to a bike wheel in the night.
       </p>
-      <YouTube id="EHCnPiVKwXY" spaced />
+      <Video name="blob-tests-2" ratio="1920/1080" title="Blob Tests 2" silent spaced />
       <p className="sub ta-right">Blob test 2</p>
-      <YouTube id="LLSuLITgCcM" spaced />
+      <Video name="blob-tests-1" ratio="1280/720" title="Blobs Tests 1" silent spaced />
       <p className="sub ta-right">Blob test 2</p>
-      <YouTube id="SfEnaZfHW4s" spaced ratio="2.35:1" />
+      <Video name="samsara" ratio="1920/800" title="Samsara - Super Slow Motion" silent spaced />
       <p className="sub ta-right">
         A scene from <a href="https://www.imdb.com/title/tt0770802/" target="_blank">
           Samsara

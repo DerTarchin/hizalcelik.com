@@ -66,7 +66,7 @@ body:has(.pswp--open) .audio-player { transform: translateY(100%); visibility: h
 @keyframes audio-spin { to { transform: rotate(360deg); } }
 
 .audio-time { width: 64px; flex-shrink: 0; text-align: center; color: #7697a6; font-variant-numeric: tabular-nums; }
-.audio-seek {
+.seek {
   position: relative;
   flex: 1;
   height: 40px;
@@ -75,9 +75,10 @@ body:has(.pswp--open) .audio-player { transform: translateY(100%); visibility: h
   cursor: pointer;
   touch-action: none;
 }
-.audio-rail { width: 100%; height: 3px; background: #35444b; }
-.audio-fill { height: 100%; background: #eceff1; }
-.audio-knob {
+.seek-rail { position: relative; width: 100%; height: 3px; background: #35444b; }
+.seek-buffer { position: absolute; height: 100%; background: #5b6f78; }
+.seek-fill { position: relative; height: 100%; background: #eceff1; }
+.seek-knob {
   position: absolute;
   width: 3px;
   height: 17px;
@@ -86,13 +87,13 @@ body:has(.pswp--open) .audio-player { transform: translateY(100%); visibility: h
   transform: scaleY(0);
   transition: transform .12s;
 }
-.hover .audio-seek:hover .audio-knob, .audio-seek.drag .audio-knob, .audio-seek:focus-visible .audio-knob { transform: none; }
+.hover .seek:hover .seek-knob, .seek.drag .seek-knob, .seek:focus-visible .seek-knob { transform: none; }
 
 .audio-close { width: 56px; height: 72px; }
 .audio-close svg { width: 16px; height: 16px; stroke: #7697a6; stroke-width: 2; fill: none; transition: stroke .18s; }
 .hover .audio-close:hover svg { stroke: white; }
 .audio-player button:focus-visible, .audio-from a:focus-visible { outline: 2px solid #7697a6 !important; outline-offset: -2px; }
-.audio-seek { outline: none; }
+.seek { outline: none; }
 
 /* Room to scroll past the bar. */
 .has-player .fullpage:after { content: ''; display: block; height: 72px; }
@@ -107,7 +108,7 @@ body:has(.pswp--open) .audio-player { transform: translateY(100%); visibility: h
   .audio-time { display: none; }
   .audio-small-time { display: inline; }
   /* The seek bar runs along the top edge; it's taller than it looks, for fingers. */
-  .audio-seek { position: absolute; left: 0; right: 0; top: -14px; height: 28px; }
+  .audio-player .seek { position: absolute; left: 0; right: 0; top: -14px; height: 28px; }
   .has-player .fullpage:after { height: 64px; }
 }
 @media (prefers-reduced-motion: reduce) {

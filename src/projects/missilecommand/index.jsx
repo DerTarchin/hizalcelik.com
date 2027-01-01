@@ -1,4 +1,4 @@
-import { ImageCard, SourceLink, YouTube } from '@/components';
+import { ImageCard, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -19,7 +19,7 @@ export default function Content() {
         everything was developed by me in less than a month.
       </p>
       {/* <p class="sub muted"><em>View this project on <a target="_blank" href="https://github.com/DerTarchin/Missile-Command-with-Multiplayer">GitHub</a>.</em></p> */}
-      <YouTube id="Ate_orxkc9s" spaced />
+      <Video name="documentation" ratio="1920/1080" title="Multiplayer Missile Command Python Game Documentation" spaced />
       <ImageCard image="single.jpg" right>
         <h3>Faithful Recreation</h3>
         <p>

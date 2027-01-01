@@ -25,6 +25,12 @@ Picture for link previews (put it together in src/projects/myproject/card.json, 
 $ npm run card -- myproject
 $ npm run card -- myproject --image ~/Desktop/card.jpg
 
+Video with controls or sound, in the site's own player (short loops go through "npm run images" instead):
+$ npm run video -- myproject film ~/Movies/film.mov --poster 12.5     (the still: a second, or an image)
+$ npm run video:upload
+The first prints the <Video> line for the page, and puts the files in ~/Desktop/Dump/site-videos. The second
+adds them to the Cloudflare R2 bucket "media", which media.hiz.al serves. They don't go in this repo.
+
 Checklist
 1) npm run check has no errors
 2) Todoist updated (project "hizalcelik.com", the "To add" sections)

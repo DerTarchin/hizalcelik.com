@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, YouTube } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="PHHJsVGRomQ" />
+      <Video name="film" ratio="1920/1080" title="Hayâl (Daydream) (Sci-fi Short Film)" />
       <p className="sub ta-right">
         <em>Music by Arcade Fire</em>
       </p>

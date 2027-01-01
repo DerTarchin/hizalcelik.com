@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -19,7 +19,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <Vimeo id="187284421" spaced />
+      <Video name="documentation" ratio="1920/1080" title="Lightspeed Documentation (FaceOSC)" silent spaced />
       <p className="sub ta-right">
         Demonstartion the software, the face-tracking debug mode, and the view from a user.
       </p>

@@ -1,9 +1,9 @@
-import { LinkedImages, YouTube } from '@/components';
+import { LinkedImages, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="K1rsesUEn0Y" />
+      <Video name="ad" ratio="1920/1080" title="Funny Fake Bose TV Ad - Wrong Sounds" />
       <p>
         This project was a found-footage remix assignment, and my solution was pairing unrelated sounds to
         videos. Sources are listed below. The final product ended up looking a lot like a Bose ad, so I ran

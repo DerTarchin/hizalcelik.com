@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, Sketchfab, SourceLink, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Sketchfab, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -22,7 +22,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <Vimeo id="216948343" autoplay muted spaced />
+      <Video name="documentation" ratio="1920/1080" title="Little Car Scanning Big Cars" autoplay spaced />
       {/* main header */}
       <GalleryCard images={['car1.jpeg', 'car2.jpeg', 'line.jpg']}>
         This little RC car is equipped with a line laser diode and a GoPro Hero 3. The Arduino was merely used

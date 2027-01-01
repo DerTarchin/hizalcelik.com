@@ -1,4 +1,4 @@
-import { Vimeo } from '@/components';
+import { Video } from '@/components';
 
 export default function Content() {
   return (
@@ -7,7 +7,7 @@ export default function Content() {
         <i>Coffee</i> is a short film written, directed and played by students in a Technical Directing
         course. For this film, I was tasked with the filming the scene and technical directing.
       </p>
-      <Vimeo id="253094867" spaced />
+      <Video name="film" ratio="1280/720" title="Coffee (Student Short Film)" spaced />
     </>
   );
 }

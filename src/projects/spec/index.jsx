@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, SourceLink, TextCard, Vimeo, YouTube } from '@/components';
+import { FullImage, GalleryCard, SourceLink, TextCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -54,7 +54,7 @@ export default function Content() {
           on/off the beat pulse effect, flip inside/out, change min-height of each bar, colors, etc.
         </p>
       </TextCard>
-      <YouTube id="cMCBEp5XiP0" spaced />
+      <Video name="analyzer" ratio="1920/1080" title="Real-time Audio Frequency Spectrum Analyzer (Circular Graphic Equalizer)" spaced />
       <GalleryCard images={['test1.mp4', 'test2.mp4', 'test3.mp4', 'test4.mp4']}>
         <h3>Development Tests</h3>
       </GalleryCard>
@@ -64,11 +64,11 @@ export default function Content() {
         somehow limited in CPU usage and doesn't take advantage of much GPU power either, so I was unable to
         create the background pulse effects and particle effects in the real-time version.
       </p>
-      <Vimeo id="151454149" spaced />
+      <Video name="paradise" ratio="1920/1080" title="Coldplay - Paradise" spaced />
       <p className="sub muted ta-right">
         <em>Paradise</em> by Coldplay
       </p>
-      <YouTube id="KQYzPIfSTcQ" spaced />
+      <Video name="skyfall" ratio="1920/1080" title="Circular Graphic Equalizer After Effects Adele Skyfall" spaced />
       <p className="sub muted ta-right">
         <em>Skyfall</em> by Adele
       </p>

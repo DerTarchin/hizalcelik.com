@@ -1,9 +1,9 @@
-import { FullImage, ImageCard, ImageGroup, SourceLink, Tab, TabLink, Tabs, Vimeo } from '@/components';
+import { FullImage, ImageCard, ImageGroup, SourceLink, Tab, TabLink, Tabs, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="151091773" autoplay />
+      <Video name="documentation" ratio="1920/1080" title="Social Network Analyzer Documentation" autoplay silent />
       <p>
         This is a framework capable of running multiple social network related data-retrieval and analysis
         plugins, and giving the analysis plugins a window to display their results. My team and I developed a

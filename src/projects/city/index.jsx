@@ -1,9 +1,9 @@
-import { GalleryCard, ImageCard, ImageLink, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="148804440" autoplay />
+      <Video name="animation" ratio="1920/1080" title="City (PowerPoint Animation)" autoplay silent />
       <p>
         I have always been fascinated by the dark, grimy cities of the future portrayed in anime, movies and
         games. However many of today’s movies and media depict rather dark themes like drugs and crime. I
@@ -55,7 +55,7 @@ export default function Content() {
         </p>
       </GalleryCard>
       <h3 className="spaced">De-construction Timelapse</h3>
-      <Vimeo id="249662774" autoplay style={{ marginTop: '20px' }} />
+      <Video name="timelapse" ratio="1920/1080" title="City Speed-Draw (PowerPoint Art)" autoplay silent style={{ marginTop: '20px' }} />
     </>
   );
 }

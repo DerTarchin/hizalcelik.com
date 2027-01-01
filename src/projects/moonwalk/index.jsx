@@ -1,9 +1,9 @@
-import { GalleryCard, YouTube } from '@/components';
+import { GalleryCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="9w0sQAdUk9k" />
+      <Video name="animation" ratio="1280/720" title="Moon Walk 3D Walk Cycle (Maya and Vue Xstream)" />
       <p>
         Originally meant as a simple walk cycle for an technical assignment, this quickly turned into a
         humourous take on a lunar cycle. Vue xStream (integrated with Maya) was used for a majority of the

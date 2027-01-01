@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, SourceLink, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -18,7 +18,7 @@ export default function Content() {
         space station to purchase gold, then bring it back to the ship. This process must be repeated a few
         times.
       </p>
-      <Vimeo id="253096260" autoplay muted spaced style={{ paddingBottom: '62.5%' }} />
+      <Video name="demo" ratio="1728/1080" title="Cats in Space with No Fuel (Game Demo)" autoplay silent spaced />
       <ImageCard image="storyboard.JPG" right>
         <h3>Storyboard</h3>
         <p>

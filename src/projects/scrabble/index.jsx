@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, SourceLink, YouTube } from '@/components';
+import { GalleryCard, ImageCard, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -9,7 +9,7 @@ export default function Content() {
         designing a <a href="#gui">minimal, modern UI</a>. Professors singled out as “above and beyond” their
         expectations, in a class of over 400.
       </p>
-      <YouTube id="q_G_itBxGhs" autoplay spaced />
+      <Video name="demo" ratio="1440/900" title="Custom Scrabble Game in Java" autoplay silent spaced />
       <ImageCard image="algo.mp4" right id="algo">
         <h3>Predictive Algorithm</h3>
         <p>

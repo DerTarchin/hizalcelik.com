@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, YouTube } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -19,7 +19,7 @@ export default function Content() {
         of nostalgic sadness, of times forgotten. This is why I started modeling <ImageLink image="house5">the house</ImageLink> and <ImageLink image="Test_Bot">a toy robot character</ImageLink>, but ultimately this project was not
         completed.
       </p>
-      <YouTube id="HqJLU_nOny0" autoplay spaced />
+      <Video name="breakdown" ratio="1280/720" title="Attic Breakdown" autoplay silent spaced />
       <GalleryCard
         images={[
           'inspo_attic_1.jpeg',

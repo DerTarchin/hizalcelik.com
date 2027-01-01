@@ -1,4 +1,4 @@
-import { ImageCard, SourceLink, Vimeo } from '@/components';
+import { ImageCard, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -16,7 +16,7 @@ export default function Content() {
         </em>
         .
       </p>
-      <Vimeo id="184268677" showTitle spaced />
+      <Video name="documentation" ratio="1920/1080" title="Pixtory Documentation" spaced />
       <ImageCard image="json.jpg" right>
         <h3>Process</h3>
         <p>
@@ -30,7 +30,7 @@ export default function Content() {
           hover, a mask appears showing the pixel location of that color.
         </p>
       </ImageCard>
-      <Vimeo id="251970253" autoplay spaced />
+      <Video name="demo" ratio="1920/1080" title="Pixtory Demo" autoplay silent spaced />
       <ImageCard image="load.jpg">
         <h3>Challenges</h3>
         <p>

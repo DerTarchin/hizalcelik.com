@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="154676267" showTitle />
+      <Video name="documentation" ratio="1280/720" title="Public Art in Minecraft (Documentation)" />
       <p className="sub ta-right">Official project documentation</p>
       <p>
         The concept behind this project was somewhat inspired by crop circles. These mysterious patterns in

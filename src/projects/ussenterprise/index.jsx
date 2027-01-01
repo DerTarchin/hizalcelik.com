@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -7,7 +7,7 @@ export default function Content() {
         This was one of my first attempts at modeling in a 3D software. I wanted to work on something very
         cool, but also one that had a relatively simple shape to make.
       </p>
-      <Vimeo id="253094826" spaced />
+      <Video name="model" ratio="1280/720" title="USS Enterprise Documentation" spaced />
       <FullImage image="uss_enterprise_designs.jpg" spaced />
       <ImageCard image="screenshot.jpg">
         <h3>Inspiration</h3>

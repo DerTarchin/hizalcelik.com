@@ -1,4 +1,4 @@
-import { CodeCard, YouTube } from '@/components';
+import { CodeCard, Video } from '@/components';
 import code_chaos_vs_order from './chaos_vs_order.txt?raw';
 
 export default function Content() {
@@ -19,7 +19,7 @@ export default function Content() {
           .
         </em>
       </p>
-      <YouTube id="m6KG6UvGSzY" spaced />
+      <Video name="demo" ratio="1152/720" title="Jingle Balls" spaced />
       <CodeCard
         code={code_chaos_vs_order}
         title="Jingle Balls"

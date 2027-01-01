@@ -1,10 +1,10 @@
-import { CodeCard, YouTube } from '@/components';
+import { CodeCard, Video } from '@/components';
 import code_spongehizal from './spongehizal.txt?raw';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="UdcyKv-VFjo" autoplay />
+      <Video name="demo" ratio="1260/788" title="SpongeHizal SquareFace" autoplay silent />
       <p>
         This is a basic mapping of a face using FaceOSC library to track facial features and use them to move
         and control the iconic cartoon character Spongebob! The mappings are fairly straightforward, except

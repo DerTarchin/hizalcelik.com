@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="250010431" ratio="2.35:1" />
+      <Video name="film" ratio="1280/544" title="Chirp (Animation)" />
       <p className="sub ta-right">
         <em>Final Video</em>
       </p>

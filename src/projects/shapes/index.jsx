@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -12,7 +12,7 @@ export default function Content() {
         to become like the square, and pushes out corners, being able to climb the hill without sliding back
         down.
       </p>
-      <Vimeo id="240554161" spaced />
+      <Video name="animation" ratio="1920/1080" title="Shapes (Animation)" spaced />
       <ImageCard image="smile.mp4">
         <h3>Method</h3>
         <p>

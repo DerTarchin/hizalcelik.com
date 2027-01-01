@@ -36,7 +36,11 @@ Import them from `@/components`. Images are filenames from the page's `images.js
 // Text in a card
 <TextCard><h3>Title</h3><p>Text</p></TextCard>
 
-// Video. `autoplay` also loops on Vimeo; YouTube has a separate `loop`
+// Video in the site's own player. Convert and upload it first (see readme.txt), which prints this line.
+// `autoplay` plays without sound while it's on the screen, and repeats
+<Video name="film" ratio="1920/800" title="Between the Lines" spaced />
+
+// Only for someone else's video
 <Vimeo id="250009027" spaced />
 <YouTube id="bX4GBNSvemQ" spaced />
 

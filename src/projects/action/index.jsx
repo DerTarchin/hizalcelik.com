@@ -1,9 +1,9 @@
-import { GalleryCard, ImageCard, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="163635198" ratio="2.35:1" />
+      <Video name="film" ratio="1280/536" title="ACTION (Short Film)" />
       <ImageCard image="script.jpg" right>
         <p>
           This project was filmed in within one 3 hour class. Light setup and camerawork was done by myself

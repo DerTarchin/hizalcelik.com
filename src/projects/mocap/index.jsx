@@ -1,4 +1,4 @@
-import { CodeCard, ImageCard, SourceLink, Vimeo } from '@/components';
+import { CodeCard, ImageCard, SourceLink, Video } from '@/components';
 import code_pirouette from './pirouette.txt?raw';
 
 export default function Content() {
@@ -38,7 +38,7 @@ export default function Content() {
         position every frame to create a more abstract and dynamic effect than a static triangle shape
         following the bone movement.
       </p>
-      <Vimeo id="191094934" autoplay spaced />
+      <Video name="mocap" ratio="1280/742" title="Mocap" autoplay silent spaced />
       <ImageCard image="glitch.jpg" right>
         <h3>Issues Faced</h3>
         <p>

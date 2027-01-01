@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -13,7 +13,7 @@ export default function Content() {
           artist's statement
         </a> for a more in-depth look at the conceptual nature of this project.
       </p>
-      <Vimeo id="214788939" autoplay spaced />
+      <Video name="documentation" ratio="1920/1200" title="1337 Documentation (PowerPoint Game)" autoplay spaced />
       <p className="sub">
         I was inspired to recreate <a
           target="_blank"

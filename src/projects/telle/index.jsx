@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, SourceLink, Vimeo } from '@/components';
+import { GalleryCard, ImageCard, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -10,7 +10,7 @@ export default function Content() {
         database or code.
       </p>
       {/* <p class="sub muted"><em>View the <a target="_blank" href="https://github.com/DerTarchin/TellE-mobile">mobile version</a> and <a target="_blank" href="https://github.com/DerTarchin/TellE-desktop">desktop browser version</a> on GitHub</em>.</p> */}
-      <Vimeo id="251996557" autoplay spaced />
+      <Video name="showcase" ratio="1920/1080" title="Tell-e (Mobile App Prototype Showcase)" autoplay silent spaced />
       <ImageCard image="poster2.jpg" right id="mobile">
         <h3>Mobile</h3>
         <p>
@@ -25,7 +25,7 @@ export default function Content() {
           </a> as well. It describes all the steps mentioned.
         </p>
       </ImageCard>
-      <Vimeo id="166033896" showTitle spaced />
+      <Video name="demo" ratio="608/1080" title="Tell-e Demo (Mobile App)" silent spaced />
       <ImageCard image="desktop.jpg" id="desktop">
         <h3>Desktop</h3>
         <p>

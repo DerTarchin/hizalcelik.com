@@ -1,14 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { works } from '@/lib/directory';
+import { onOtherSound, soundStarted } from '@/lib/sound';
 import { cx } from './classes';
+import { SeekBar, time } from './SeekBar';
 
 const AUDIO = /\.(mp3|m4a|wav|ogg)$/i;
-const SKIP = 5; // seconds, for the arrow keys
-
-const time = (seconds) => {
-  const s = Math.max(0, Math.floor(seconds || 0));
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-};
 
 /** What to show for a link to a recording: its data-track (or its text), and the project it's from. */
 function trackOf(link) {
@@ -28,7 +24,7 @@ export function AudioPlayer() {
   const [status, setStatus] = useState('loading'); // loading, playing, paused or error
   const [position, setPosition] = useState(0);
   const [duration, setDuration] = useState(0);
-  const [drag, setDrag] = useState(null); // where the knob is held, 0 to 1
+  const [drag, setDrag] = useState(null); // the time where the knob is held
   const audioRef = useRef(null);
   const trackRef = useRef(null);
 
@@ -72,7 +68,10 @@ export function AudioPlayer() {
     audioRef.current = audio;
     const active = (update) => () => trackRef.current && update();
     const events = {
-      playing: active(() => setStatus('playing')),
+      playing: active(() => {
+        setStatus('playing');
+        soundStarted(audio);
+      }),
       waiting: active(() => setStatus('loading')),
       pause: active(() => setStatus('paused')),
       error: active(() => setStatus('error')),
@@ -103,10 +102,12 @@ export function AudioPlayer() {
       toggle();
     }
 
+    const stopListening = onOtherSound(audio, () => audio.pause());
     document.addEventListener('click', onClick);
     document.addEventListener('keydown', onKeyDown);
     return () => {
       audio.pause();
+      stopListening();
       document.removeEventListener('click', onClick);
       document.removeEventListener('keydown', onKeyDown);
     };
@@ -143,15 +144,8 @@ export function AudioPlayer() {
   if (!track) return null;
 
   const { title, project } = track;
-  const progress = drag ?? (duration ? position / duration : 0);
-  const shown = drag === null ? position : drag * duration;
+  const shown = drag ?? position;
   const playing = status === 'playing';
-
-  const ratio = (event) => {
-    const { left, width } = event.currentTarget.getBoundingClientRect();
-    return Math.min(1, Math.max(0, (event.clientX - left) / width));
-  };
-  const seekKeys = { ArrowLeft: position - SKIP, ArrowRight: position + SKIP, Home: 0, End: duration };
 
   return (
     <section
@@ -177,38 +171,7 @@ export function AudioPlayer() {
         </svg>
       </button>
       <span className="audio-time">{time(shown)}</span>
-      <div
-        className={cx('audio-seek', drag !== null && 'drag')}
-        role="slider"
-        tabIndex={0}
-        aria-label="Position"
-        aria-valuemin={0}
-        aria-valuemax={Math.round(duration)}
-        aria-valuenow={Math.round(shown)}
-        aria-valuetext={`${time(shown)} of ${time(duration)}`}
-        onPointerDown={(event) => {
-          if (!duration || event.button !== 0) return;
-          event.currentTarget.setPointerCapture(event.pointerId);
-          setDrag(ratio(event));
-        }}
-        onPointerMove={(event) => drag !== null && setDrag(ratio(event))}
-        onPointerUp={(event) => {
-          if (drag === null) return;
-          seek(ratio(event) * duration);
-          setDrag(null);
-        }}
-        onPointerCancel={() => setDrag(null)}
-        onKeyDown={(event) => {
-          if (!(event.key in seekKeys)) return;
-          event.preventDefault();
-          seek(seekKeys[event.key]);
-        }}
-      >
-        <div className="audio-rail">
-          <div className="audio-fill" style={{ width: `${progress * 100}%` }} />
-        </div>
-        <div className="audio-knob" style={{ left: `${progress * 100}%` }} />
-      </div>
+      <SeekBar position={position} duration={duration} onSeek={seek} onDrag={setDrag} />
       <span className="audio-time">{time(duration)}</span>
       <button type="button" className="audio-close" onClick={close} aria-label="Close the player">
         <svg viewBox="0 0 16 16" aria-hidden="true">

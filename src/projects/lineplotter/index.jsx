@@ -1,10 +1,10 @@
-import { CodeCard, FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Vimeo } from '@/components';
+import { CodeCard, FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
 import code_plot from './plot.txt?raw';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="214597306" />
+      <Video name="documentation" ratio="1920/1080" title="Plot Documentation" silent />
       <p>
         In this assignment I created beautiful, intricate symmetric artworks using a robotic 2D drawing tool
         called a line plotter. The artworks were actually created using a previous assignment's code, and the

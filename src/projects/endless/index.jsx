@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, YouTube } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <YouTube id="w-XJpC8eWFk" ratio="2.35:1" />
+      <Video name="film" ratio="1920/800" title="Röyksopp - Keyboard Milk (Sci-fi Fractal Music Video: Endless)" />
       <p>
         This short film was entirely modelled, textured, lit and rendered within the 3D fractal-generation
         software called <a target="_blank" href="http://mandelbulb.com/">

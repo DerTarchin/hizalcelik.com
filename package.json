@@ -12,9 +12,12 @@
     "new": "node scripts/new-project.js",
     "images": "node scripts/images.js",
     "card": "node scripts/share-card.js",
+    "video": "node scripts/video.js",
+    "video:upload": "node scripts/upload-videos.js",
     "check": "node scripts/check.js"
   },
   "dependencies": {
+    "hls.js": "^1.7.5",
     "preact": "^11.3.0",
     "preact-render-to-string": "^6.8.4"
   },

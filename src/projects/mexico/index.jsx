@@ -1,9 +1,9 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Vimeo } from '@/components';
+import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="207673397" anchor="vid" autoplay muted />
+      <Video name="mexico" ratio="1920/1080" title="Infinite Mexico City" id="vid" autoplay silent />
       <p>
         For this piece I searched all over the world for interesting patterns viewable from a birds-eye
         perspective. Below, you can find some of my other tests of locations, but for the final piece I

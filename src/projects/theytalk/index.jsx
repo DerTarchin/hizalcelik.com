@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, SourceLink, TextCard, Vimeo, YouTube } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, SourceLink, TextCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -38,7 +38,7 @@ export default function Content() {
           Tatyana Mustakos
         </a> as extras.
       </p>
-      <Vimeo id="253096854" spaced />
+      <Video name="film" ratio="1920/1080" title="They Talk (Student Short Film)" spaced />
       <h2 className="spaced">Technical Challenges</h2>
       <p>
         The most difficult part of making this project was figuring out how to convey the concept of
@@ -210,7 +210,7 @@ export default function Content() {
           </a> of the <em>Making Of</em> video.
         </p>
       </ImageCard>
-      <YouTube id="PuoiMyozX3M" spaced />
+      <Video name="making-of" ratio="1920/1080" title="They Talk: Making Of" spaced />
       <p className="sub mute ta-right">
         A compilation of our experiments, planning, explorations and filming process.
       </p>
@@ -343,7 +343,7 @@ export default function Content() {
         improvisational roleplaying, when our film idea was to be an improvised conversation between two
         actors.
       </p>
-      <YouTube id="8nwGNLVCpvc" spaced />
+      <Video name="roleplay" ratio="1280/720" title="Roleplay Experiment | They Talk Behind the Scenes" spaced />
       <p>
         We also played a few rounds of impulsive communication to mimic instant telepathic communication of
         any immediate reactions, responses and feelings. We would say the first thing that came to our mind,

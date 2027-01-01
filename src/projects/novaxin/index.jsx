@@ -1,9 +1,9 @@
-import { ImageCard, Vimeo } from '@/components';
+import { ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="185372150" />
+      <Video name="ad" ratio="1280/720" title="Novaxin (Satire)" />
       <p>
         This project is an amateur experimentation in satirizing pharmaceutical company advertisements and law
         firms focusing on big pharma cases.

@@ -1,4 +1,4 @@
-import { CodeCard, GalleryCard, ImageCard, SourceLink, Vimeo, YouTube } from '@/components';
+import { CodeCard, GalleryCard, ImageCard, SourceLink, Video } from '@/components';
 import code_imbfull from './imbfull.txt?raw';
 import code_counter from './counter.txt?raw';
 import code_city_generator from './city_generator.txt?raw';
@@ -23,7 +23,7 @@ export default function Content() {
           . This was part of a class-wide generative book assignment.
         </em>
       </p>
-      <Vimeo id="189265930" showTitle spaced />
+      <Video name="documentation" ratio="1920/1080" title="Year One Documentation" spaced />
       <ImageCard image="365.mp4">
         <h3>Beautiful generative watercolor cities</h3>
         <p>
@@ -90,9 +90,18 @@ export default function Content() {
         </p>
         <p>The final book is 734 pages long and cost $150 to print.</p>
       </GalleryCard>
-      <YouTube id="FzkNvNNf7OU" autoplay loop spaced />
+      <Video
+        name="flipping-through"
+        ratio="1920/1080"
+        title="Golan Levin flipping through the book"
+        autoplay
+        spaced
+      />
       <p className="sub ta-right">
-        <em>Professor Golan Levin flipping through the abridged version of the final printed book.</em>
+        <em>
+          Professor Golan Levin flipping through the abridged version of the final printed book. Video by{' '}
+          <a target="_blank" href="https://www.youtube.com/watch?v=FzkNvNNf7OU">Golan Levin</a>.
+        </em>
       </p>
       <SourceLink
         href="/assets/media/indie/yearone/yearone.pdf"

@@ -1,9 +1,9 @@
-import { GalleryCard, Vimeo, YouTube } from '@/components';
+import { GalleryCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
-      <Vimeo id="250009027" />
+      <Video name="film" ratio="1920/1080" title="Fishbowl (Animated Short)" />
       <p>
         This animated short film tells the story of lonely little fish suddenly discovering a worldwide
         network of dimensional portals, allowing it to travel between fishbowls around the world. This was
@@ -25,7 +25,7 @@ export default function Content() {
         <h3>Character Design</h3>
       </GalleryCard>
       <h2 className="spaced">Making Of</h2>
-      <YouTube id="bX4GBNSvemQ" style={{ marginTop: '20px' }} />
+      <Video name="making-of" ratio="1920/1080" title="Making Of Fishbowl" style={{ marginTop: '20px' }} />
     </>
   );
 }

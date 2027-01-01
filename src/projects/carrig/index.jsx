@@ -1,4 +1,4 @@
-import { FullImage, ImageCard, Vimeo } from '@/components';
+import { FullImage, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -12,7 +12,7 @@ export default function Content() {
           controls,
         </p>
       </ImageCard>
-      <Vimeo id="253096222" autoplay muted spaced />
+      <Video name="rig" ratio="1280/720" title="Car Rig (Documentation)" autoplay spaced />
     </>
   );
 }

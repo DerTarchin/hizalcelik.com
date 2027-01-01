@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, Vimeo } from '@/components';
+import { FullImage, GalleryCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -50,7 +50,7 @@ export default function Content() {
         </em>
         .
       </p>
-      <Vimeo id="214784984" autoplay spaced />
+      <Video name="documentation" ratio="1920/1200" title="Time (PowerPoint Art)" autoplay spaced />
       <GalleryCard images={['interactive1.jpg', 'interactive2.jpg', 'interactive3.jpg', 'interactive4.jpg']}>
         <h3>Stages</h3>
       </GalleryCard>
