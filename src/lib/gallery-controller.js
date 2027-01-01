@@ -1,3 +1,4 @@
+import { isMobile } from '@/lib/environment';
 import { flushSync } from 'react-dom';
 import anime from '@/vendor/anime';
 import { trackPage } from './analytics';
@@ -215,8 +216,9 @@ export function createGalleryController(setView, elements) {
         targets: elements.view.current.querySelectorAll('.nav-arrow-container'),
         opacity: 1,
         duration: 1000,
-        delay: (el, i) => i * 500,
-        easing: 'easeInQuad',
+        // On phones they're beside the button, so they're there when it opens.
+        delay: (el, i) => (isMobile() ? 0 : i * 500),
+        easing: isMobile() ? 'easeOutCubic' : 'easeInQuad',
         offset: '-=1000',
         begin: () => preloadGallery(category, index),
         complete: () => setTransitioning(false),

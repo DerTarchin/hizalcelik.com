@@ -153,6 +153,8 @@ function Arrow({ side, onClick }) {
     >
       <svg className={`nav-arrow nav-arrow-${side}`} id={side} viewBox="0 0 50 50" preserveAspectRatio="none">
         <polygon ref={shape} points="25,5 50,45 25,45 0,45" />
+        {/* the outline inside the arrow, on phones */}
+        <polygon className="nav-arrow-line" points="25,13.8 41.4,40 8.6,40" pathLength="1" />
       </svg>
     </div>
   );

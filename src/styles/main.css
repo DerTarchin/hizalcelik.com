@@ -613,6 +613,8 @@ template {
   fill: black;
 }
 
+.nav-arrow-line { display: none; }
+
 .galleryTransitioning .nav-arrow {
   cursor: default;
   fill: lightgray;
@@ -1105,28 +1107,55 @@ template {
     left: 10px;
     right: 10px;
   }
+  /* On both sides of the button, and white like it, with an outline that keeps redrawing */
   .nav-arrow-container {
-    position: static;
-    margin: 0;
-    top: auto; 
-    bottom: auto; 
-    width: auto;
+    top: 50%;
+    bottom: auto;
+    width: 48px;
+    height: 72px;
+    margin: -36px 10px 0;
+    -webkit-tap-highlight-color: transparent; /* the arrow changes color instead */
+    -webkit-user-select: none;
+            user-select: none;
+    touch-action: manipulation; /* no zooming in when tapping quickly */
+  }
+  .isHome .nav-arrow-container { pointer-events: none; }
+  .nav-arrow-container .nav-arrow {
+    flex-shrink: 0;
+    width: 44px;
+    height: 40px;
+    fill: white;
+    transition: none;
+  }
+  .nav-arrow-line {
     display: block;
+    fill: none;
+    stroke: black;
+    stroke-width: 1.2;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
   }
-  .nav-arrow {
-    height: 25px;
-    width: 25px;
-    position: absolute;
-    bottom: 10px; 
-    top: auto;
-
-    margin: auto 0;
+  /* Starts with the button's outline, and draws as fast (.6s) */
+  body:not(.overlayHidden) .nav-arrow-line { animation: arrow-line 5s cubic-bezier(.65, 0, .2, 1) .25s infinite; }
+  .hover body:not(.overlayHidden) .nav-arrow-line { animation-delay: 0s; } /* before the first touch, like the button */
+  .nav-arrow-container:active .nav-arrow { fill: black; }
+  .nav-arrow-container:active .nav-arrow-line { stroke: white; }
+  .gallery-overlay {
+    top: 45px;
+    bottom: 45px;
+    left: 10px;
+    right: 10px;
+    font-size: clamp(9px, 3vw, 12px);
   }
-  .nav-arrow-prev { left: 10px; }
-  .nav-arrow-next { right: 10px; }
-  .gallery-overlay { font-size: 12px; }
+  /* Leaves room for the arrows; long names take two lines */
+  .overlay-btn {
+    max-width: calc(100vw - 132px);
+    line-height: 1.5;
+    white-space: normal;
+    text-align: center;
+  }
   .gallery-info {
-    padding: 0 35px;
+    padding: 0 10px;
     height: 45px;
     font-size: 10.5px;
     text-align: center;
@@ -1158,6 +1187,15 @@ template {
   .gallery-info .description {
     display: none;
   }
+}
+
+@keyframes arrow-line {
+  0% { stroke-dashoffset: 1; }
+  12%, 88% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-arrow-line { animation: none !important; stroke-dashoffset: 0; }
 }
 
 @media screen and (max-height: 1400px) {
