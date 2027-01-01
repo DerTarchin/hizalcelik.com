@@ -7,8 +7,8 @@
 // freezes scrolling for a moment.
 const MARGIN = { frame: '100%', other: '100px' };
 
-/** Images in a grid: the smallest file that looks sharp at the height it's shown at. */
-function gridSourceOf(element) {
+/** Page images: the smallest file that looks sharp at the height it's shown at. */
+function sourceBySize(element) {
   // More than twice the pixels is hard to see, and so is a file that's stretched a little.
   const height = (element.clientHeight * Math.min(window.devicePixelRatio, 2)) / 1.5;
   const source = (name) => element.getAttribute(name);
@@ -16,7 +16,7 @@ function gridSourceOf(element) {
 }
 
 function sourceOf(element) {
-  if (element.hasAttribute('data-src-200')) return gridSourceOf(element);
+  if (element.hasAttribute('data-src-200')) return sourceBySize(element);
   const { srcS, srcM, src } = element.dataset;
   const width = window.screen.width;
   const [normal, dense] = ((width <= 767 && srcS) || (width > 767 && width <= 1200 && srcM) || src || '').split('|');

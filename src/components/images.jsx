@@ -6,8 +6,8 @@ import { openLightbox } from '@/lib/lightbox';
 import { cx } from './classes';
 import { useImages, useIsOverlay, useProjectId } from './ProjectContext';
 
-/** Images in a grid come in many sizes, so lazy.js picks the file by the height it's shown at. */
-const gridSources = (image) => ({ 'data-src-200': image.medium, 'data-src-400': image.large, 'data-src': image.full });
+/** Images are shown at many sizes, so lazy.js picks the file by the height it's shown at. */
+const sourcesBySize = (image) => ({ 'data-src-200': image.medium, 'data-src-400': image.large, 'data-src': image.full });
 
 /** Width / height of an image's file. */
 function ratioOf(image) {
@@ -19,12 +19,8 @@ function ratioOf(image) {
  * One zoomable image: a tiny blurred placeholder that sharpens once it's on screen.
  * An .mp4 plays like a GIF: silent, looping and without controls.
  */
-function Thumbnail({ image, isFull, inGrid, hidden, style }) {
-  const sources = isFull || image.isGif
-    ? { 'data-src': image.full }
-    : inGrid
-      ? gridSources(image)
-      : { 'data-src-s': image.medium, 'data-src': `${image.medium}|${image.large}` };
+function Thumbnail({ image, isFull, hidden, style }) {
+  const sources = isFull || image.isGif ? { 'data-src': image.full } : sourcesBySize(image);
   const shared = {
     className: cx('b-lazy', isFull && 'img-single'),
     'data-caption': image.cap ?? '',
@@ -80,7 +76,7 @@ export function ImageGroup({ images, isFull, even, grid, className, ...rest }) {
   return (
     <div className={cx('ps-img', className)} onClick={onClick} {...rest}>
       {resolved.map((image, i) => (
-        <Thumbnail key={i} image={image} isFull={isFull} inGrid={Boolean(grid)} style={styles[i]} />
+        <Thumbnail key={i} image={image} isFull={isFull} style={styles[i]} />
       ))}
     </div>
   );
@@ -198,7 +194,7 @@ export function LinkedImages({ items }) {
       {!useIsOverlay() && <style>{'.img-grid a:hover { opacity: .5; cursor: pointer!important; }'}</style>}
       {items.map(({ href }, i) => (
         <a key={href} target="_blank" href={href} style={styles[i]}>
-          <img className="b-lazy" {...gridSources(images[i])} src={images[i].tiny} alt={images[i].title ?? ''} />
+          <img className="b-lazy" {...sourcesBySize(images[i])} src={images[i].tiny} alt={images[i].title ?? ''} />
         </a>
       ))}
     </div>
