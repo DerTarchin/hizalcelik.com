@@ -386,42 +386,56 @@
                 {
                     "title": "Self Portrait",
                     "year": 2015,
-                    "thumb": "selfportrait.jpg"
+                    "thumb": "selfportrait.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
                 },
                 {
                     "title": "Dress",
                     "year": 2015,
-                    "thumb": "dress.jpg"
+                    "thumb": "dress.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
                 },
                 {
                     "title": "Uncanny",
                     "year": 2015,
-                    "thumb": "uncanny.jpg"
+                    "thumb": "uncanny.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
                 },
                 {
                     "title": "Flight",
                     "year": 2015,
-                    "thumb": "flight.jpg"
+                    "thumb": "flight.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
                 },
                 {
                     "title": "Lily",
                     "year": 2011,
-                    "thumb": "lily.jpg"
+                    "thumb": "lily.jpg",
+                    "only": ["high school"]
                 },
                 {
                     "title": "Poly",
                     "year": 2015,
-                    "thumb": "poly.jpg"
+                    "thumb": "poly.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
+                },
+                {
+                    "title": "Saturation Study",
+                    "year": 2015,
+                    "thumb": "saturation.jpg",
+                    "only": ["color theory", "60-250 | 2D Media: Painting (Studio)"]
                 },
                 {
                     "title": "Wave",
                     "year": 2011,
-                    "thumb": "wave.jpg"
+                    "thumb": "wave.jpg",
+                    "only": ["high school"]
                 },
                 {
                     "title": "Physical Painting Series",
                     "year": 2015,
-                    "thumb": "rocks.jpg"
+                    "thumb": "rocks.jpg",
+                    "only": ["60-250 | 2D Media: Painting (Studio)"]
                 }
             ],
             "page": {
@@ -527,13 +541,15 @@
                 {
                     "title": "Time",
                     "year": 2015,
-                    "thumb": "time.jpg"
+                    "thumb": "time.jpg",
+                    "only": ["ink", "series", "drawing", "60-160 | 2D Media: Imaging (Studio)"]
                 },
                 {
                     "title": "Time, Interactive",
                     "year": 2016,
                     "thumb_vid": "time_ppt.mp4",
-                    "thumb": "time_ppt.jpg"
+                    "thumb": "time_ppt.jpg",
+                    "only": ["PowerPoint", "interactive", "60-427 | Digital Storytelling and Resistance (Studio)"]
                 }
             ],
             "courses": [
@@ -666,22 +682,26 @@
                 {
                     "title": "Faces 01",
                     "year": 2011,
-                    "thumb": "faces1.jpg"
+                    "thumb": "faces1.jpg",
+                    "only": ["high school"]
                 },
                 {
                     "title": "Faces 02",
                     "year": 2011,
-                    "thumb": "faces2.jpg"
+                    "thumb": "faces2.jpg",
+                    "only": ["high school"]
                 },
                 {
                     "title": "Charcoal Studies",
                     "year": 2014,
-                    "thumb": "charcoalstudies.jpg"
+                    "thumb": "charcoalstudies.jpg",
+                    "only": ["60-150 | 2D Media: Drawing (Studio)"]
                 },
                 {
                     "title": "Charcoal Studies",
                     "year": 2014,
                     "thumb": "charcoalstudies2.jpg",
+                    "only": ["60-150 | 2D Media: Drawing (Studio)"],
                     "doodle": 1
                 }
             ],
@@ -987,12 +1007,14 @@
                 {
                     "title": "Late Night",
                     "year": 2016,
-                    "thumb": "latenight.jpg"
+                    "thumb": "latenight.jpg",
+                    "only": ["postcard"]
                 },
                 {
                     "title": "PACE Events",
                     "year": 2015,
-                    "thumb": "paceevents.jpg"
+                    "thumb": "paceevents.jpg",
+                    "only": ["postcard"]
                 },
                 {
                     "title": "RHD",
@@ -1002,22 +1024,26 @@
                 {
                     "title": "PACE Volunteer Fair",
                     "year": 2015,
-                    "thumb": "pacevolunteer.jpg"
+                    "thumb": "pacevolunteer.jpg",
+                    "only": ["poster"]
                 },
                 {
                     "title": "PACE Stop Hunger Now",
                     "year": 2015,
-                    "thumb": "pacehunger.jpg"
+                    "thumb": "pacehunger.jpg",
+                    "only": ["poster"]
                 },
                 {
                     "title": "FIRST Robotics Team Poster",
                     "year": 2014,
-                    "thumb": "roboposter.jpg"
+                    "thumb": "roboposter.jpg",
+                    "only": ["poster"]
                 },
                 {
                     "title": "PACE Apply",
                     "year": 2015,
-                    "thumb": "paceapply.jpg"
+                    "thumb": "paceapply.jpg",
+                    "only": ["poster"]
                 },
                 {
                     "title": "PTI, Inc Training Program",
@@ -2563,7 +2589,7 @@
             "info": "A study on saturation within a limited value spectrum.",
             "year": 2017,
             "tags": "p5js, art, code",
-            "meta": "JS",
+            "meta": "JS, color theory",
             "course": "60-452 | Color (Studio)",
             "doodle": 1,
             "page": {

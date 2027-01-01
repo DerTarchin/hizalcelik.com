@@ -86,7 +86,7 @@ The order of `work` is the order on All Works.
 | `doodle` | `1` for sketches and experiments, which All Works can hide |
 | `thumb`, `thumb_vid` | tile files, if not `<id>.jpg`; `thumb_vid: 1` means `<id>.mp4` |
 | `url` | the tile links here instead of to a page |
-| `group` | several tiles for one project |
+| `group` | several tiles for one project. Every tile is found by all the project's tags, unless a tile has `only`: `"only": ["high school"]` means that tag (or course) finds just the tiles that list it. It stays in `tags`, `meta` or `course`, so the footer still shows it |
 | `dirignore` | `1` leaves it off All Works |
 | `img`, `style`, `btn` | homepage gallery: images, layout (1–4 take 3 images, 5 takes 6) and button text |
 

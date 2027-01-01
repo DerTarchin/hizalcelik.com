@@ -23,6 +23,12 @@ for (const [id, work] of Object.entries(directory.work)) {
     if (key === 'page' ? ids.includes(id) && !work.page : ids.includes(id) && !work[key]) errors.push(`${at}: no "${key}"`);
   }
   if (!ids.includes(id) && !work.url && !work.dirignore && !work.group) errors.push(`${at}: no page in src/projects and no "url"`);
+  const known = [work.tags, work.meta].filter(Boolean).flatMap((list) => list.split(', ')).concat(work.course ?? work.courses ?? []);
+  for (const item of work.group ?? []) {
+    for (const tag of item.only ?? []) {
+      if (!known.includes(tag)) errors.push(`${at}: "${item.title}" has only "${tag}", which isn't in the project's tags, meta or courses`);
+    }
+  }
   if (!work.dirignore) {
     for (const tile of work.group ?? [{ id, ...work }]) {
       const thumb = tile.thumb ?? `${tile.id ?? id}.jpg`;

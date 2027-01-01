@@ -112,14 +112,21 @@ function buildIndex() {
   for (const work of Object.values(works)) {
     if (work.dirignore) continue;
     const workTags = [work.tags, work.meta].filter(Boolean).flatMap((list) => list.split(', '));
-    const courses = work.course ? [work.course] : work.courses;
-    if (courses) workTags.push(...courses, ...COLLEGE_TAGS);
-    // Spelled-out versions of abbreviated tags. (The list grows while looping, on purpose.)
-    for (const tag of workTags) {
-      const expanded = expand(tag.toLowerCase());
-      if (expanded !== tag.toLowerCase() && !workTags.includes(expanded)) workTags.push(expanded);
+    const courses = work.course ? [work.course] : (work.courses ?? []);
+    // Tags that only fit some of the items ("only"), so the others aren't found by them.
+    const claimed = new Set((work.group ?? []).flatMap((item) => item.only ?? []));
+    for (const item of work.group ?? [work]) {
+      const fits = (tag) => !claimed.has(tag) || !!item.only?.includes(tag);
+      const itemCourses = courses.filter(fits);
+      const itemTags = workTags.filter(fits);
+      if (itemCourses.length) itemTags.push(...itemCourses, ...COLLEGE_TAGS);
+      // Spelled-out versions of abbreviated tags. (The list grows while looping, on purpose.)
+      for (const tag of itemTags) {
+        const expanded = expand(tag.toLowerCase());
+        if (expanded !== tag.toLowerCase() && !itemTags.includes(expanded)) itemTags.push(expanded);
+      }
+      addTile(item, itemTags);
     }
-    for (const item of work.group ?? [work]) addTile(item, workTags);
   }
 
   const suggestions = [...tags.keys()].sort();
