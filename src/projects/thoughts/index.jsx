@@ -23,7 +23,11 @@ export default function Content() {
           .exe (win32)
         </a> or <a href="https://media.hiz.al/thoughts/synapses_win64.zip">
           .exe (win64)
-        </a> versions.
+        </a> versions. The second version, with ten clusters that don't respond to sound, is also available
+        as a <a href="https://media.hiz.al/thoughts/Synapses_Mult.dmg">
+          .app (Mac)
+        </a>
+        .
       </p>
       <SourceLink href="https://github.com/DerTarchin/Thoughts" title="View the source code" />
     </>
