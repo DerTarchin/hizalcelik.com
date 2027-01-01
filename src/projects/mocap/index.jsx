@@ -1,4 +1,4 @@
-import { CodeCard, ImageCard, SourceLink, Video } from '@/components';
+import { CodeCard, ImageCard, Note, SourceLink, Video } from '@/components';
 import code_pirouette from './pirouette.txt?raw';
 
 export default function Content() {
@@ -11,14 +11,14 @@ export default function Content() {
         given BVH parser code directly to access the bone-by-bone data, instead of using an API, in a separate
         Processing file.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project code <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/11/10/hizlik-mocap/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <CodeCard
         code={code_pirouette}
         title="Example motion capture data"

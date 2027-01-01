@@ -1,4 +1,4 @@
-import { FullImage, ImageCard, ImageGroup, SourceLink, Tab, TabLink, Tabs, Video } from '@/components';
+import { FullImage, ImageCard, ImageGroup, Note, SourceLink, Tab, TabLink, Tabs, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -11,7 +11,7 @@ export default function Content() {
         providing a simple to use but powerful API. We even built a GUI library for third party developers to
         use to make their jobs easier for front end programming.
       </p>
-      <p className="sub muted">
+      <Note muted>
         Read the project intro paper <a target="_blank" href="/assets/media/indie/sna/intro.pdf">
           here
         </a>
@@ -22,7 +22,7 @@ export default function Content() {
           Marcel Oyuela-Bonzani
         </a>
         .
-      </p>
+      </Note>
       <FullImage image="figure1.jpg" spaced />
       <ImageCard image="models.jpg" right>
         <h3>Architecture and Design Choices</h3>
@@ -41,14 +41,14 @@ export default function Content() {
       </ImageCard>
       <div className="spaced">
         <h3>Documentation / API</h3>
-        <p className="sub muted" style={{ marginBottom: '20px' }}>
+        <Note muted style={{ marginBottom: '20px' }}>
           Also available on <a
             target="_blank"
             href="https://github.com/DerTarchin/Social-Network-Analyzer/blob/master/wiki/Documentation.md"
           >
             GitHub
           </a>
-        </p>
+        </Note>
         <Tabs>
           <Tab id="posts" title="Posts" active>
             <p>

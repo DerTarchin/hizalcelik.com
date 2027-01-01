@@ -1,4 +1,14 @@
-import { CodeCard, FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
+import {
+  Caption,
+  CodeCard,
+  FullImage,
+  GalleryCard,
+  ImageCard,
+  ImageLink,
+  Note,
+  SourceLink,
+  Video,
+} from '@/components';
 import code_plot from './plot.txt?raw';
 
 export default function Content() {
@@ -11,7 +21,7 @@ export default function Content() {
         result turned out to be a great tool for visualizing mathematical equations and the effect of
         variables, as well as what coding loops like "while" and "for" loops can do, visually!
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation on our class website for the <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/09/22/hizlik-animatedloop/">
             looping gif assignment
@@ -20,7 +30,7 @@ export default function Content() {
           </a>
           .
         </em>
-      </p>
+      </Note>
       <GalleryCard images={['green.mp4', 'bw.mp4', 'sketches.jpg']}>
         <h3>Cycloid Circles</h3>
         <p>
@@ -28,12 +38,12 @@ export default function Content() {
           creating an infinite looping pattern in the form of a GIF file. After some experimentation, I
           developed a code that animates these layered circles in a cycloid pattern.
         </p>
-        <p className="sub">
+        <Note>
           You can view the source code on <a target="_blank" href="https://github.com/DerTarchin/cmuems-60212/tree/master/hizlik-Loop">
             GitHub
           </a>
           .
-        </p>
+        </Note>
       </GalleryCard>
       <ImageCard image="draw.mp4">
         <p>
@@ -63,9 +73,9 @@ export default function Content() {
         </p>
       </ImageCard>
       <FullImage images={['final1.JPG', 'final2.JPG']} spaced double />
-      <p className="sub ta-right">
+      <Caption>
         <em>-1.5+i</em> and <em>-0.5+(ix1.5)</em>, two final prints
-      </p>
+      </Caption>
       <GalleryCard
         images={[
           '-0.3xi.jpg',

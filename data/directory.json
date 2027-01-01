@@ -2141,10 +2141,26 @@
             "title": "Color Theory",
             "info": "Color theory final in form of presentation.",
             "year": 2017,
-            "url": "https://vimeo.com/253094856",
             "tags": "PowerPoint, 2D animation, graphic design, art, video",
-            "meta": "animation, motion graphics, design,",
-            "course": "60-452 | Color (Studio)"
+            "meta": "animation, motion graphics, design",
+            "course": "60-452 | Color (Studio)",
+            "page": {
+                "header": [
+                    {
+                        "category": [
+                            "Art",
+                            "Animation"
+                        ],
+                        "date": [
+                            "Spring 2017"
+                        ]
+                    },
+                    {
+                        "technologies used": "[Microsoft PowerPoint](https://products.office.com/en-us/powerpoint)",
+                        "course": "[Color Theory](/assets/media/indie/about/s17_color.pdf)"
+                    }
+                ]
+            }
         },
         "gtaphoto": {
             "title": "American West",

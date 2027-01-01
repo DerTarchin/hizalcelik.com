@@ -1,4 +1,4 @@
-import { ImageCard, ImageLink, SourceLink, Video } from '@/components';
+import { ImageCard, ImageLink, Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -11,7 +11,7 @@ export default function Content() {
         digital-looking clock display, as well as 2 smaller 60-second analog clocks representing the colon
         symbol between the hours and minutes.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/clock-in-clock-wip/">
             on the class website
@@ -21,7 +21,7 @@ export default function Content() {
           </a>
           .
         </em>
-      </p>
+      </Note>
       <ImageCard image="spin.jpg" right>
         <p>
           Every 30 seconds an animation of all clocks are triggered, lasting 15 seconds. The second animation

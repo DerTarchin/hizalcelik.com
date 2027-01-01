@@ -1,10 +1,10 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
       <Video name="documentation" ratio="1280/720" title="Public Art in Minecraft (Documentation)" />
-      <p className="sub ta-right">Official project documentation</p>
+      <Caption>Official project documentation</Caption>
       <p>
         The concept behind this project was somewhat inspired by crop circles. These mysterious patterns in
         fields crop up overnight, created by unknown artists (or as many assume... aliens). Many have

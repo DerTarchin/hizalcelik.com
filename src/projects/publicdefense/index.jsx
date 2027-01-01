@@ -1,4 +1,4 @@
-import { Embed } from '@/components';
+import { Caption, Embed } from '@/components';
 
 export default function Content() {
   return (
@@ -15,13 +15,13 @@ export default function Content() {
         libraries to effectively convey facts and information in an entertaining and eye-opening way.
       </p>
       <Embed src="/assets/media/indie/publicdefense/demo/" spaced id="demo" />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           <a href="/assets/media/indie/publicdefense/demo/" target="_blank">
             Click here
           </a> to view in fullscreen.
         </em>
-      </p>
+      </Caption>
     </>
   );
 }

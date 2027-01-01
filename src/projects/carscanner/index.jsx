@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, Sketchfab, SourceLink, Video } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Note, Sketchfab, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -8,7 +8,7 @@ export default function Content() {
         car, a laser line, and custom software, I made a machine to create 3D scans of the undersides of
         regular-sized cars.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/05/10/hizlik-final/">
             on the class website
@@ -21,7 +21,7 @@ export default function Content() {
           </a>
           .
         </em>
-      </p>
+      </Note>
       <Video name="documentation" ratio="1920/1080" title="Little Car Scanning Big Cars" autoplay spaced />
       {/* main header */}
       <GalleryCard images={['car1.jpeg', 'car2.jpeg', 'line.jpg']}>
@@ -155,7 +155,7 @@ export default function Content() {
         </p>
       </GalleryCard>
       <SourceLink href="https://github.com/DerTarchin/carscanner/" title="View the source code" />
-      <p className="sub" style={{ marginTop: '100px' }}>
+      <Note style={{ marginTop: '100px' }}>
         Special thanks to Professor <a className="http://www.flong.com/contact/" target="_blank">
           Golan Levin
         </a>
@@ -165,7 +165,7 @@ export default function Content() {
         , and <a href="https://ems.andrew.cmu.edu/excap17/author/gloeilamp/" target="_blank">
           Gloeilamp
         </a>
-      </p>
+      </Note>
     </>
   );
 }

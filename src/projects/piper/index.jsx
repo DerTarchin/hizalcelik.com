@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -20,21 +20,21 @@ export default function Content() {
         </p>
       </ImageCard>
       <FullImage image="entrance.jpg" spaced />
-      <p className="muted sub ta-right">
+      <Caption muted>
         Town Entrance <em>- set design</em>
-      </p>
+      </Caption>
       <FullImage image="forest.jpg" spaced />
-      <p className="muted sub ta-right">
+      <Caption muted>
         Forest <em>- set design</em>
-      </p>
+      </Caption>
       <FullImage image="town.jpg" spaced />
-      <p className="muted sub ta-right">
+      <Caption muted>
         Town <em>- set design</em>
-      </p>
+      </Caption>
       <FullImage image="lake.jpg" spaced />
-      <p className="muted sub ta-right">
+      <Caption muted>
         Lake <em>- set design</em>
-      </p>
+      </Caption>
       <GalleryCard images={['puppet.mp4', 'walk.mp4', 'run.mp4', 'rat.mp4', 'girl.mp4', 'boy.mp4']}>
         <h3>Walk Cycles</h3>
       </GalleryCard>
@@ -46,9 +46,9 @@ export default function Content() {
           <FullImage image="moodboard2.jpg" />
         </div>
       </div>
-      <p className="sub ta-right">
+      <Caption>
         <em>Mood Boards</em>
-      </p>
+      </Caption>
     </>
   );
 }

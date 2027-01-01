@@ -52,6 +52,17 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 20px;
 }
 
+/* Close to what it describes, and never as wide */
+.fullpage .caption {
+  margin-top: 10px;
+  padding-left: 50px;
+  text-align: right;
+}
+.fullpage .caption-left {
+  padding: 0 50px 0 0;
+  text-align: left;
+}
+
 .fullpage input::-webkit-input-placeholder { color: #7697a6; }
 .fullpage input:-moz-placeholder { color: #7697a6; }
 .fullpage input::-moz-placeholder { color: #7697a6; }
@@ -305,8 +316,6 @@ blockquote .code-window .srclink {
   opacity: .7;
   margin-left: 15px;
 }
-
-.ta-right { text-align: right; }
 
 .parallel {
   width: 100%;
@@ -1043,7 +1052,6 @@ div.awesomplete {
     margin: 5px 0;
     width: 100%;
   }
-  .parallel .ta-right { text-align: left; }
   .parallel .img-grid { -webkit-box-ordinal-group: 100; -ms-flex-order: 99; order: 99; }
   .fullpage { font-size: 15px; }
   .project-header { margin-bottom: 35px; }
@@ -1079,7 +1087,6 @@ div.awesomplete {
   .fullpage p, .fullpage li { line-height: 1.5; }
   .fullpage .sub { font-size: 14px; }
   .fullpage .muted { color: #78909b; }
-  .ta-right { text-align: left; }
 
   /* All Works */
   .projindex input, .awesomplete > ul { font-size: 16px; }

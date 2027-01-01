@@ -1,4 +1,4 @@
-import { CodeCard, FullImage } from '@/components';
+import { CodeCard, FullImage, Note } from '@/components';
 import code_snippet from './snippet.txt?raw';
 
 export default function Content() {
@@ -12,14 +12,14 @@ export default function Content() {
         hands tended to stick together rather than staying apart in a freeform, "swinging in the jungle" kidn
         of way.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/09/24/everlight/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <CodeCard code={code_snippet} title="Everlight" subtitle="Written with Processing 2" />
     </>
   );

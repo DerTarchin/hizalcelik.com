@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -55,9 +55,9 @@ export default function Content() {
         </p>
       </ImageCard>
       <Video name="documentation" ratio="1280/720" title="WatchBot Documentation" id="vid" spaced />
-      <p className="sub ta-right">
+      <Caption>
         <em>Official video documentation</em>
-      </p>
+      </Caption>
     </>
   );
 }

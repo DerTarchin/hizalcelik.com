@@ -1,4 +1,4 @@
-import { CodeCard, Video } from '@/components';
+import { CodeCard, Note, Video } from '@/components';
 import code_chaos_vs_order from './chaos_vs_order.txt?raw';
 
 export default function Content() {
@@ -11,14 +11,14 @@ export default function Content() {
         A basic, interacrtive software that starts with a pleasant, solid tone, and gets more and more warbled
         and disorderly as the user moves the mouse to the right side of the screen.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/09/22/jingle-balls/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <Video name="demo" ratio="1152/720" title="Jingle Balls" spaced />
       <CodeCard
         code={code_chaos_vs_order}

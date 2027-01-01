@@ -1,4 +1,4 @@
-import { FullImage, ImageCard, ImageLink, SourceLink } from '@/components';
+import { Caption, FullImage, ImageCard, ImageLink, Note, SourceLink } from '@/components';
 
 export default function Content() {
   return (
@@ -10,9 +10,9 @@ export default function Content() {
         can be matched with another. The purpose of this software was to apply all those complex rules into an
         automated application, saving time and effort.
       </p>
-      <p className="sub">
+      <Note>
         *This project was not completed, all screenshots are from mid-development documenation.
-      </p>
+      </Note>
       <FullImage image="light.jpg" spaced />
       <ImageCard image="dark.jpg">
         <h3>UX Design</h3>
@@ -23,7 +23,7 @@ export default function Content() {
         </p>
       </ImageCard>
       <FullImage images={['demo_light.mp4', 'demo_dark.mp4']} spaced double />
-      <p className="sub ta-right">Light and dark theme demos.</p>
+      <Caption>Light and dark theme demos.</Caption>
       <SourceLink href="https://github.com/DerTarchin/PFFL-Scheduler" title="View the source code" />
     </>
   );

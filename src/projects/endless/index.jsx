@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -34,18 +34,18 @@ export default function Content() {
           little control over in terms of mapping locations), I could convert a complex spiral pattern into a
           wonderous forest, or an immersive cityscape, or a seemingly enourmous figure. The <ImageLink image="lighting">before-and-after</ImageLink> below really demonstrates this effect.
         </p>
-        <p className="sub muted">
+        <Note muted>
           <em>On the left, a default equation with default coloring and render settings.</em>
-        </p>
+        </Note>
       </ImageCard>
       <FullImage image="lighting.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           On the left, the default color, lighting and camera angle when the software is first loaded up and
           an equation is selected. On the right, default color is kept but camera angle, atmosphere and
           lighting have been modified for the final effect.
         </em>
-      </p>
+      </Caption>
       <GalleryCard
         images={[
           'world1.jpg',

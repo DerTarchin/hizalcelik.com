@@ -1,4 +1,4 @@
-import { CodeCard, ImageCard } from '@/components';
+import { CodeCard, ImageCard, Note } from '@/components';
 import code_cute from './cute.txt?raw';
 
 export default function Content() {
@@ -9,14 +9,14 @@ export default function Content() {
           A basic, interacrtive character that changes color when you click, cheers and waves at your mouse,
           and gets tickled if the mouse is too close.
         </p>
-        <p className="sub muted">
+        <Note muted>
           <em>
             You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/09/22/something-cute-i-hope/">
               on the class website
             </a>
             .
           </em>
-        </p>
+        </Note>
       </ImageCard>
       <CodeCard
         code={code_cute}

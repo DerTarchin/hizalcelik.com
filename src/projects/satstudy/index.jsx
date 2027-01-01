@@ -1,4 +1,4 @@
-import { Embed, FullImage, SourceLink } from '@/components';
+import { Caption, Embed, FullImage, SourceLink } from '@/components';
 
 export default function Content() {
   return (
@@ -9,16 +9,16 @@ export default function Content() {
         and white, it would look like a uniform gray.
       </p>
       <Embed src="/assets/media/indie/satstudy/p5/index.html" spaced id="demo" />
-      <p className="sub ta-right">
+      <Caption>
         <a href="/assets/media/indie/satstudy/p5/index.html" target="_blank">
           View in full screen
         </a>
-      </p>
+      </Caption>
       <FullImage images={['color.jpg', 'bw.jpg']} spaced double />
-      <p className="sub">
+      <Caption>
         An example of the limited range of value (brightness) with so many colors. The left is an original
         screenshot while the right is the same screenshot converted to black and white.
-      </p>
+      </Caption>
       <SourceLink href="/assets/media/indie/satstudy/satstudy.zip" title="View the Processing code (desktop)">
         <p style={{ fontWeight: 'normal' }}>
           It has better blurring and framerate than the p5.js browser version above

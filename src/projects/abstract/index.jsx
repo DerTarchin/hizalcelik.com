@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -66,20 +66,20 @@ export default function Content() {
       </GalleryCard>
       <h2 className="spaced">Various Visual Tests</h2>
       <Video name="blob-final" ratio="1710/852" title="Blob Final" spaced />
-      <p className="sub ta-right">
+      <Caption>
         Final blob scene render, which uses video of a camera strapped to a bike wheel in the night.
-      </p>
+      </Caption>
       <Video name="blob-tests-2" ratio="1920/1080" title="Blob Tests 2" silent spaced />
-      <p className="sub ta-right">Blob test 2</p>
+      <Caption>Blob test 2</Caption>
       <Video name="blob-tests-1" ratio="1280/720" title="Blobs Tests 1" silent spaced />
-      <p className="sub ta-right">Blob test 2</p>
+      <Caption>Blob test 2</Caption>
       <Video name="samsara" ratio="1920/800" title="Samsara - Super Slow Motion" silent spaced />
-      <p className="sub ta-right">
+      <Caption>
         A scene from <a href="https://www.imdb.com/title/tt0770802/" target="_blank">
           Samsara
         </a>
         , slowed down several times
-      </p>
+      </Caption>
     </>
   );
 }

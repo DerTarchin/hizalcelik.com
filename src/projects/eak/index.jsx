@@ -1,4 +1,4 @@
-import { Embed } from '@/components';
+import { Caption, Embed, Note } from '@/components';
 
 export default function Content() {
   return (
@@ -9,7 +9,7 @@ export default function Content() {
         were by the client. The website uses novel transition techniques to add some flare to an otherwise
         standard, academic website.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           Professor King has <a target="_blank" href="http://www.art.cmu.edu/news/faculty/professor-elaine-a-king-retires/">
             retired as of 2017
@@ -17,15 +17,15 @@ export default function Content() {
           , and has taken down her website. I congratulate her and thank her for her years of teaching and
           services to the art community!
         </em>
-      </p>
+      </Note>
       <Embed src="/assets/media/indie/eak/demo/" spaced id="demo" />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           <a href="/assets/media/indie/eak/demo/" target="_blank">
             Click here
           </a> to view in fullscreen.
         </em>
-      </p>
+      </Caption>
     </>
   );
 }

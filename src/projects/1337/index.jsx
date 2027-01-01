@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -14,7 +14,7 @@ export default function Content() {
         </a> for a more in-depth look at the conceptual nature of this project.
       </p>
       <Video name="documentation" ratio="1920/1200" title="1337 Documentation (PowerPoint Game)" autoplay spaced />
-      <p className="sub">
+      <Note>
         I was inspired to recreate <a
           target="_blank"
           href="https://starwars.fandom.com/nl/wiki/Coruscant_Underworld?file=Coruscant_Underground.jpg"
@@ -22,7 +22,7 @@ export default function Content() {
           this image
         </a> in one of my personal favorites for an artistic medium, PowerPoint, but change it to become an
         interactive sci-fi game.
-      </p>
+      </Note>
       <SourceLink
         href="/assets/media/indie/1337/1337_statement.pdf"
         title="View My Artist Statement"
@@ -73,7 +73,7 @@ export default function Content() {
         </p>
       </GalleryCard>
       <FullImage images={['blue.png', 'color.png']} spaced double />
-      <p className="sub">A comparison between color and monotone views to highlight the shapes created.</p>
+      <Caption>A comparison between color and monotone views to highlight the shapes created.</Caption>
     </>
   );
 }

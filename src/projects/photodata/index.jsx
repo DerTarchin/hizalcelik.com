@@ -1,4 +1,4 @@
-import { CodeCard, Embed, ImageCard } from '@/components';
+import { CodeCard, Embed, ImageCard, Note } from '@/components';
 import code_ambience from './ambience.txt?raw';
 
 export default function Content() {
@@ -17,7 +17,7 @@ export default function Content() {
         wrote which analyzed each image's metadata for a multitude of datapoints, such as aperture, focal
         length, ISO rating, etc.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/02/14/hizlik-portraits-temp/">
             on the class website
@@ -27,7 +27,7 @@ export default function Content() {
           </a>
           .
         </em>
-      </p>
+      </Note>
       <ImageCard image="focal.jpg">
         <h3>Focal Length</h3>
         <p>

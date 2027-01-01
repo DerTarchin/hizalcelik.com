@@ -1,4 +1,4 @@
-import { Embed, GalleryCard, ImageCard, ImageLink, SourceLink } from '@/components';
+import { Embed, GalleryCard, ImageCard, ImageLink, Note, SourceLink } from '@/components';
 
 export default function Content() {
   return (
@@ -9,7 +9,7 @@ export default function Content() {
         the growth of the branches and pedals I was able to visually display the hours, minutes and even
         seconds within a day.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/09/16/hizlik-clock/">
             on the class website
@@ -18,7 +18,7 @@ export default function Content() {
             class feedback
           </a> for this assignment.
         </em>
-      </p>
+      </Note>
       <GalleryCard images={['painting.jpg', 'prune.jpg', 'planning1.jpg', 'planning2.jpg']}>
         <h3>Planning and Influences</h3>
         <p>
@@ -73,9 +73,9 @@ export default function Content() {
         many issues there were that I hadn't noticed in real-time, and figuring out what was wrong was quite
         an adventure.
       </p>
-      <p className="sub">
+      <Note>
         One such tool is visible in the top left corner of <ImageLink image="24hr">this video</ImageLink>.
-      </p>
+      </Note>
       <SourceLink
         href="https://github.com/DerTarchin/cmuems-60212/tree/master/hizlik-Clock"
         title="View the source code"

@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, SourceLink, TextCard, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, Note, SourceLink, TextCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -35,13 +35,13 @@ export default function Content() {
         some circular graphic equalizers. I had been so amazed by the visualizations that I said to myself, "I
         need to have this in real-time, I can't wait an hour for every 3 minute song to render!"
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can download the Mac app <a href="https://media.hiz.al/spec/SpectrumAnalyzer.dmg">
             here
           </a>
         </em> to try for yourself.
-      </p>
+      </Note>
       <TextCard>
         <h3>Modular Design</h3>
         <p>
@@ -65,13 +65,13 @@ export default function Content() {
         create the background pulse effects and particle effects in the real-time version.
       </p>
       <Video name="paradise" ratio="1920/1080" title="Coldplay - Paradise" spaced />
-      <p className="sub muted ta-right">
+      <Caption muted>
         <em>Paradise</em> by Coldplay
-      </p>
+      </Caption>
       <Video name="skyfall" ratio="1920/1080" title="Circular Graphic Equalizer After Effects Adele Skyfall" spaced />
-      <p className="sub muted ta-right">
+      <Caption muted>
         <em>Skyfall</em> by Adele
-      </p>
+      </Caption>
     </>
   );
 }

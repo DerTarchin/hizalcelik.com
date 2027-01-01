@@ -1,0 +1,13 @@
+{
+  "kitchen.png": {"size": "1920x1080", "title": "Kitchen", "cap": "Warm pinks and reds, with a mint speech bubble."},
+  "car.png": {"size": "1920x1080", "title": "Car", "cap": "Teals and sandy browns, with a pink speech bubble."},
+  "studio.png": {"size": "1920x1080", "title": "Art Studio", "cap": "Pale pastels on cream."},
+  "park.png": {"size": "1920x1080", "title": "Park", "cap": "Greens, with yellow music notes."},
+  "office.png": {"size": "1920x1080", "title": "Office", "cap": "Everything is gray except the laptop."},
+  "palette_blossoms.png": {"size": "1440x928", "title": "Kitchen Palette", "cap": "Cherry blossoms, next to the finished kitchen."},
+  "palette_beach.png": {"size": "1440x928", "title": "Car Palette", "cap": "A beach. The blue shapes don't have their color yet."},
+  "palette_limes.png": {"size": "1440x928", "title": "Park Palette", "cap": "Limes, while coloring in the trees."},
+  "freeform.png": {"size": "1440x928", "title": "Freeform Shapes", "cap": "Drawing half of a tree, point by point."},
+  "blocked.png": {"size": "1440x928", "title": "Before Color", "cap": "The park in default blue, with only the walker colored in."},
+  "pan.mp4": {"size": "1280x720", "title": "Park to Office", "cap": "Two slides and their Fly In and Fly Out animations."}
+}

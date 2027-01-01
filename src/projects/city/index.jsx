@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Note, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -14,9 +14,9 @@ export default function Content() {
         </a> in one of my personal favorites for an artistic medium, PowerPoint, but change it to reflect a more
         positive, romantic image.
       </p>
-      <p className="sub muted" style={{ marginTop: '0' }}>
+      <Note muted style={{ marginTop: '0' }}>
         <em>Artist's Statement, Hızal Çelik 2015</em>
-      </p>
+      </Note>
       <ImageCard image="screenshot.jpg" right>
         <h3>45,000 Shapes</h3>
         <p>

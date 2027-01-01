@@ -1,0 +1,11 @@
+{
+  "layout": "5v",
+  "images": [
+    {"file": "kitchen_c.png", "x": 0.545, "y": 0.5},
+    {"file": "car.png", "x": 0.74, "y": 0.5},
+    {"file": "studio.png", "x": 0.322, "y": 0.5},
+    {"file": "park.png", "x": 0.75, "y": 0.5},
+    {"file": "office_c.png", "x": 0.53, "y": 0.5}
+  ],
+  "divider": "white"
+}

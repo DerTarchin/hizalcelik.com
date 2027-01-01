@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -11,18 +11,18 @@ export default function Content() {
         this interactive work, as it was both pleasing for me to look at and a fun experience manipulating an
         imagery that has long since been static and prerendered for viewers, like watching a movie.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/10/14/hizlik-faceosc/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <Video name="documentation" ratio="1920/1080" title="Lightspeed Documentation (FaceOSC)" silent spaced />
-      <p className="sub ta-right">
+      <Caption>
         Demonstartion the software, the face-tracking debug mode, and the view from a user.
-      </p>
+      </Caption>
       <ImageCard image="loop.mp4">
         <p>
           The viewer can move their head side to side, or turn their head side to side. Doing so adjusts the

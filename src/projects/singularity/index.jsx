@@ -1,17 +1,17 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
       <Video name="music-video" ratio="1920/960" title="DE LIRIUMS ORDER - SINGULARITY (Official Video 2019)" />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           A lyric-video version is available <a target="_blank" href="https://www.youtube.com/watch?v=fiM0BdxpOLw">
             here
           </a>
           .
         </em>
-      </p>
+      </Caption>
       <p>
         <a target="_blank" href="https://deliriumsorder.bandcamp.com/">
           De Lirium's Order
@@ -55,18 +55,18 @@ export default function Content() {
           fractals, constantly re-interpretting what I'm looking at for what it could be. Sometimes even
           turning the camera upside down triggers a totally different response from the brain.
         </p>
-        <p className="sub muted">
+        <Note muted>
           <em>On the left, a default equation with default coloring and render settings.</em>
-        </p>
+        </Note>
       </ImageCard>
       <FullImage image="comparison.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           On the left, the default color, lighting and camera angle when the software is first loaded up and
           an equation is selected. In the middle, lighting and camera is meant to look like a small circuit
           board. On the right, it is meant to look like a large abandoned city.
         </em>
-      </p>
+      </Caption>
       <GalleryCard images={['iter1.jpg', 'iter2.jpg', 'iter3.jpg']}>
         <h3>Singularity Cover Artwork</h3>
         <p>
@@ -116,7 +116,7 @@ export default function Content() {
       >
         <h3>Scenes</h3>
       </GalleryCard>
-      <p className="sub" style={{ marginTop: '100px' }}>
+      <Note style={{ marginTop: '100px' }}>
         I'd also like to credit the DeviantArt users who provided parameters that became the starting point
         for many of the scenes in the final product: <a href="https://www.deviantart.com/dorianoart" target="_blank">
           DorianoArt
@@ -169,7 +169,7 @@ export default function Content() {
         , and <a href="https://www.deviantart.com/grahamsym" target="_blank">
           GrahamSym
         </a>
-      </p>
+      </Note>
     </>
   );
 }

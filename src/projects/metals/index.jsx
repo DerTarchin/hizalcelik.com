@@ -1,4 +1,4 @@
-import { ImageGrid } from '@/components';
+import { Caption, ImageGrid } from '@/components';
 
 export default function Content() {
   return (
@@ -20,7 +20,7 @@ export default function Content() {
           'chamber_bts1.jpeg',
         ]}
       />
-      <p className="sub">Copper, 2015</p>
+      <Caption>Copper, 2015</Caption>
       <h3 className="spaced">Selfie Badge</h3>
       <p className="not-spaced">
         Our assignment was to come up with a badge, for completing a specific action (similar to a Boy Scouts
@@ -30,14 +30,14 @@ export default function Content() {
         (the "Stranger").
       </p>
       <ImageGrid images={['selfie.jpg', 'selfie_bts.jpeg']} />
-      <p className="sub">Copper, 2015</p>
+      <Caption>Copper, 2015</Caption>
       <h3 className="spaced">Heart Trinkets</h3>
       <p className="not-spaced">
         Miscellaneous "tribal-themed," heart-shaped metal works, created mainly for practice in small metals
         crafting. One heart and one necklace piece.
       </p>
       <ImageGrid images={['hearts3.jpeg', 'hearts4.jpeg', 'hearts1.jpeg', 'hearts2.jpeg']} />
-      <p className="sub">Copper, 2015</p>
+      <Caption>Copper, 2015</Caption>
     </>
   );
 }

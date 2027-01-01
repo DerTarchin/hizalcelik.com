@@ -1,4 +1,4 @@
-import { FullImage } from '@/components';
+import { Caption, FullImage, Note } from '@/components';
 
 export default function Content() {
   return (
@@ -27,27 +27,27 @@ export default function Content() {
         upload updates to my styles.
       </p>
       <h2 className="spaced">TradingView</h2>
-      <p className="sub" style={{ marginTop: '5px' }}>
+      <Note style={{ marginTop: '5px' }}>
         <b>4,445</b> downloads <span className="muted">as of October 2020</span>
-      </p>
+      </Note>
       <FullImage images={['tv_white.jpg', 'tradingview1.jpg']} double />
-      <p className="sub ta-right">
+      <Caption>
         <a target="_blank" href="https://userstyles.org/styles/145294/tradingview-flat-dark-theme">
           TradingView
         </a> is a stock data platform providing live quotes, interactive charts, and a social network for investors
         and traders.
-      </p>
+      </Caption>
       <h2 className="spaced">Stocktwits</h2>
-      <p className="sub" style={{ marginTop: '5px' }}>
+      <Note style={{ marginTop: '5px' }}>
         <b>264</b> downloads <span className="muted">as of October 2020</span>
-      </p>
+      </Note>
       <FullImage images={['st_white.jpg', 'stocktwits.jpg']} double />
-      <p className="sub ta-right">
+      <Caption>
         <a target="_blank" href="https://userstyles.org/styles/140939/stocktwits-dark-theme-outdated">
           Stocktwits
         </a> is a social media platform for stock discussions, prices and market sentiment with millions of
         investors and traders.
-      </p>
+      </Caption>
     </>
   );
 }

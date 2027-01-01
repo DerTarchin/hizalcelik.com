@@ -1,4 +1,4 @@
-import { SourceLink, Video } from '@/components';
+import { Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -15,7 +15,7 @@ export default function Content() {
         interaction. Due to computational limitations I was only able to make a single cluster responsive, but
         I also have a second version that has multiple generated clusters floating in the void.
       </p>
-      <p className="sub muted">
+      <Note muted>
         You can download and run the compiled <a href="https://media.hiz.al/thoughts/Synapses.dmg">
           .app (Mac)
         </a>
@@ -28,7 +28,7 @@ export default function Content() {
           .app (Mac)
         </a>
         .
-      </p>
+      </Note>
       <SourceLink href="https://github.com/DerTarchin/Thoughts" title="View the source code" />
     </>
   );

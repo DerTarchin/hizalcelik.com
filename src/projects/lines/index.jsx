@@ -1,4 +1,4 @@
-import { CodeCard, FullImage, ImageCard } from '@/components';
+import { CodeCard, FullImage, ImageCard, Note } from '@/components';
 import code_one_line from './one_line.txt?raw';
 import code_ten_lines from './ten_lines.txt?raw';
 import code_thousand_lines from './thousand_lines.txt?raw';
@@ -11,7 +11,7 @@ export default function Content() {
         For this assignment, I was tasked with creating an interactive software that displayed <a href="#one">one line</a> that interacted with the cursor (user), then <a href="#ten">ten lines</a>,
         then <a href="#thousand">a thousand lines</a>.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation on our class website for the <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/one-line-game-keep-it-up/">
             one line
@@ -26,7 +26,7 @@ export default function Content() {
             thousand line
           </a> projects.
         </em>
-      </p>
+      </Note>
       <ImageCard image="one.mp4" id="one">
         <h3>One Line</h3>
         <p>

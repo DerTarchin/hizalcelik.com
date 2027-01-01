@@ -1,4 +1,4 @@
-import { ImageCard, SourceLink, Video } from '@/components';
+import { ImageCard, Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -8,14 +8,14 @@ export default function Content() {
         allows you to nonlinearly explore your personal photos and potentially rediscover old images you've
         forgotten about, particulary if you have over 25,000 photos like myself.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can read the official project report <a target="_blank" href="/assets/media/indie/pixtory/report.pdf">
             here
           </a>
         </em>
         .
-      </p>
+      </Note>
       <Video name="documentation" ratio="1920/1080" title="Pixtory Documentation" spaced />
       <ImageCard image="json.jpg" right>
         <h3>Process</h3>

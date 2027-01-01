@@ -1,4 +1,4 @@
-import { CodeCard, GalleryCard, ImageCard, SourceLink, Video } from '@/components';
+import { Caption, CodeCard, GalleryCard, ImageCard, Note, SourceLink, Video } from '@/components';
 import code_imbfull from './imbfull.txt?raw';
 import code_counter from './counter.txt?raw';
 import code_city_generator from './city_generator.txt?raw';
@@ -15,14 +15,14 @@ export default function Content() {
         dating. There are 366 total cities (I included both our first day, and first anniversary), and each
         building represents an hour in the day (24 total buildings, at most), in the manner of a bar chart.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/10/28/hizlik-book/">
             on the class website
           </a>
           . This was part of a class-wide generative book assignment.
         </em>
-      </p>
+      </Note>
       <Video name="documentation" ratio="1920/1080" title="Year One Documentation" spaced />
       <ImageCard image="365.mp4">
         <h3>Beautiful generative watercolor cities</h3>
@@ -97,12 +97,12 @@ export default function Content() {
         autoplay
         spaced
       />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           Professor Golan Levin flipping through the abridged version of the final printed book. Video by{' '}
           <a target="_blank" href="https://www.youtube.com/watch?v=FzkNvNNf7OU">Golan Levin</a>.
         </em>
-      </p>
+      </Caption>
       <SourceLink
         href="/assets/media/indie/yearone/yearone.pdf"
         title="View a sample of the final book."

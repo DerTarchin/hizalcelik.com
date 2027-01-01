@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -9,16 +9,16 @@ export default function Content() {
         perspective. Below, you can find some of my other tests of locations, but for the final piece I
         decided to go with a subsection of Mexico City.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/03/09/hizlik-place/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <FullImage image="small.jpg" spaced />
-      <p className="sub ta-right">Final high-resolution, full-scale render</p>
+      <Caption>Final high-resolution, full-scale render</Caption>
       <GalleryCard images={['inspo1.jpg', 'inspo2.jpg', 'inspo3.jpg', 'inspo4.jpg', 'inspo5.jpg']} textFirst>
         <h3>Inspiration</h3>
         <p>
@@ -44,7 +44,7 @@ export default function Content() {
         </p>
       </ImageCard>
       <FullImage image="tile.jpg" spaced />
-      <p className="sub ta-right">High resolution, tileable image compiled from multiple screenshots.</p>
+      <Caption>High resolution, tileable image compiled from multiple screenshots.</Caption>
       <ImageCard image="tiles.jpg" right>
         <h3>Creating the Tile</h3>
         <p>

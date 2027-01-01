@@ -66,8 +66,11 @@ Import them from `@/components`. Images are filenames from the page's `images.js
   <Tab id="two" title="Two">… <TabLink to="one">back</TabLink></Tab>
 </Tabs>
 
-// Small right-aligned note
-<p className="sub ta-right"><em>…</em></p>
+// Caption, right under the image, video or demo it describes; on the right unless align="left"
+<Caption>Copper, 2015</Caption>
+
+// Small text that goes with the page: credits, links to documentation. `muted` is darker
+<Note muted><em>You can view …</em></Note>
 ```
 
 JSX keeps the space between words and tags only within a line. Don't break a line right before or after an inline tag.

@@ -1,4 +1,4 @@
-import { Embed, SourceLink } from '@/components';
+import { Embed, Note, SourceLink } from '@/components';
 
 export default function Content() {
   return (
@@ -11,14 +11,14 @@ export default function Content() {
         general. This game uses that mechanic of allowing the player to "rewind" time, and attempt to correct
         your mistakes over and over again until you finally reunite the shapes. You can <a href="#demo">play the game</a> below.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2016-60212/hizlik/12/16/hizlik-lastproject/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <p>
         To play the game (below), simply press Space to start and move your mouse under the falling square to
         guide it (with bounces). If you mess up, and the square falls beyond the frame of the window, fear

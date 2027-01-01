@@ -117,7 +117,7 @@ export function SourceLink({
   children,
   ...rest
 }) {
-  const link = { target: '_blank', href, download };
+  const link = { target: download ? undefined : '_blank', href, download };
   const iconLink = (
     <div className="card-img-static">
       <a {...link}>

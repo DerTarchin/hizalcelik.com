@@ -1,10 +1,10 @@
-import { FullImage } from '@/components';
+import { Caption, FullImage } from '@/components';
 
 export default function Content() {
   return (
     <>
       <FullImage image="painting3d.JPG" spaced />
-      <p className="sub ta-right">Girl in Tree, 2015</p>
+      <Caption>Girl in Tree, 2015</Caption>
       <p>
         For a "3D painting" assignment in our painting course, we had to create a 2D composition with found
         objects and other physical materials. I chose to depict a girl in a tree, using shells, beads, filing

@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard } from '@/components';
+import { Caption, FullImage, GalleryCard, Note } from '@/components';
 
 export default function Content() {
   return (
@@ -9,14 +9,14 @@ export default function Content() {
         Pittsburgh Medical Center (UPMC). The microscope is capable of photographing at high levels of
         microscopic zoom, and the resulting image looks like the landscape of an alien world.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/02/01/hizlik-sem/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <p>
         I scanned a little purple pebble picked from the dirt of a potted plant from the Zebra Lounge, a café
         in the College of Fine Arts at Carnegie Mellon University. The microscope uses electrons to scan
@@ -26,27 +26,27 @@ export default function Content() {
         to the device. This prevents a build up of charged static, or "unintended light" in the images.
       </p>
       <FullImage image="final5.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         I also found what the expert in the lab thought might be bacterial colonies. The left shows a possible
         mucus excreted by the bacteria to “contain”&nbsp;them in a moist environment.
-      </p>
+      </Caption>
       <FullImage image="final2.jpg" spaced />
-      <p className="sub ta-right">A low level zoom showing paint cracks.</p>
+      <Caption>A low level zoom showing paint cracks.</Caption>
       <FullImage image="final4.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         In addition to the cracked paint, I found what could be carbonate crystals, possibly from the plant
         itself, according to the expert in the lab. The image above is an example of the carbonate build-up on
         top of the paint.
-      </p>
+      </Caption>
       <FullImage image="final3.jpg" spaced />
-      <p className="sub ta-right">A close-up view of the crystals.</p>
+      <Caption>A close-up view of the crystals.</Caption>
       <FullImage image="final6.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         Here is the edge of the pebble, near the top where there may be carbon buildup. It creates a sort of
         landscape.
-      </p>
+      </Caption>
       <FullImage image="final1.jpg" spaced />
-      <p className="sub ta-right">A zoomed out view showing the specimen in the surrounding dish.</p>
+      <Caption>A zoomed out view showing the specimen in the surrounding dish.</Caption>
       <GalleryCard images={['orig1.jpg', 'orig2.jpg', 'orig3.jpg', 'orig4.jpg', 'orig5.jpg', 'orig6.jpg']}>
         <h3>Original Scans</h3>
         <p>

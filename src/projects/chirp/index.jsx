@@ -1,12 +1,12 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
       <Video name="film" ratio="1280/544" title="Chirp (Animation)" />
-      <p className="sub ta-right">
+      <Caption>
         <em>Final Video</em>
-      </p>
+      </Caption>
       <p>
         <em>Chirp</em> is a short technical experiment on basic 3D modeling, environment creation, and using
         3D deformers. Although the assignment this was for only wanted us to use 3D deformers, I wanted to

@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, SourceLink, Video } from '@/components';
+import { GalleryCard, ImageCard, ImageLink, Note, SourceLink, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -9,7 +9,7 @@ export default function Content() {
         public space and people can try running away from the robot. However due to technical difficulties and
         many issues, I’ve only been able to get my project working to a certain degree.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a
             target="_blank"
@@ -19,7 +19,7 @@ export default function Content() {
           </a>
           .
         </em>
-      </p>
+      </Note>
       <Video name="documentation" ratio="1280/720" title="FollowerBot: Color Following Pixy Camera Robot" autoplay spaced />
       <ImageCard image="gui.jpg">
         <h4>The Technology</h4>
@@ -54,12 +54,12 @@ export default function Content() {
         </p>
       </ImageCard>
       <SourceLink href="https://github.com/DerTarchin/followerbot" title="View the source code" />
-      <p className="sub" style={{ marginTop: '100px' }}>
+      <Note style={{ marginTop: '100px' }}>
         Special thanks to Professor <a className="http://www.flong.com/contact/" target="_blank">
           Golan Levin
         </a>
         , and the CMU robotics club for their help with this project.
-      </p>
+      </Note>
     </>
   );
 }

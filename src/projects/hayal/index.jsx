@@ -1,12 +1,12 @@
-import { FullImage, GalleryCard, ImageCard, Video } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, Video } from '@/components';
 
 export default function Content() {
   return (
     <>
       <Video name="film" ratio="1920/1080" title="Hayâl (Daydream) (Sci-fi Short Film)" />
-      <p className="sub ta-right">
+      <Caption>
         <em>Music by Arcade Fire</em>
-      </p>
+      </Caption>
       <p>
         This short film is a visual representation of one of my daydreaming experiences are like, such as when
         I'm sitting on the toilet or stuck in a waiting room. Especially when I'm listening to instrumental

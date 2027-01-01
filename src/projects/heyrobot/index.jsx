@@ -1,4 +1,4 @@
-import { GalleryCard, ImageLink } from '@/components';
+import { GalleryCard, ImageLink, Note } from '@/components';
 
 export default function Content() {
   return (
@@ -38,11 +38,11 @@ export default function Content() {
           symettrically balanced (even without a person sitting on it), and would tend to roll the ball
           backward.
         </p>
-        <p className="sub">
+        <Note>
           The most difficult aspect of this project was actually getting all of the pieces into the ball
           through the slit designed for a person to enter with, and then inflating the ball with everything
           inside it.
-        </p>
+        </Note>
       </GalleryCard>
     </>
   );

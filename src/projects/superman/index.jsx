@@ -1,4 +1,4 @@
-import { CodeCard, FullImage, GalleryCard, ImageCard, Video } from '@/components';
+import { Caption, CodeCard, FullImage, GalleryCard, ImageCard, Note, Video } from '@/components';
 import code_superman from './superman.txt?raw';
 import code_controller from './controller.txt?raw';
 
@@ -13,14 +13,14 @@ export default function Content() {
         </a>
         .
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/29/superman-mini/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <ImageCard image="superman.mp4">
         <p>
           Players can use the slider to control the up/down movement of Superman as he tries to avoid flying
@@ -28,7 +28,7 @@ export default function Content() {
         </p>
         <p>The resolution of the game matches that of a GameBoy Advance (240x160).</p>
       </ImageCard>
-      <p className="sub muted">
+      <Note muted>
         You can download and run the compiled, <b>keyboard- and mouse-controlled</b>, <a href="https://media.hiz.al/superman/superman.dmg">
           .app (Mac)
         </a>
@@ -37,15 +37,15 @@ export default function Content() {
         </a> or <a href="https://media.hiz.al/superman/superman_win64.zip">
           .exe (win64)
         </a> versions.
-      </p>
+      </Note>
       <GalleryCard images={['slider.jpg', 'diagram.jpg']}>
         <h3>Arduino Controller</h3>
       </GalleryCard>
       <Video name="documentation" ratio="1920/1080" title="Superman Documentation" autoplay spaced />
-      <p className="sub ta-right">
+      <Caption>
         Attempts to demonstrate the game, but unfortunately it is difficult to keep the controller in place
         when only using one, non-dominant hand, while filming with the other.
-      </p>
+      </Caption>
       <CodeCard
         code={code_superman}
         title="Superman Game"

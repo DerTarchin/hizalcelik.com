@@ -1,4 +1,4 @@
-import { CodeCard, Video } from '@/components';
+import { CodeCard, Note, Video } from '@/components';
 import code_spongehizal from './spongehizal.txt?raw';
 
 export default function Content() {
@@ -12,14 +12,14 @@ export default function Content() {
         project was creating and controlling the bezier curves used to create much of his features (smile, eye
         lashes), as these shapes have multiple variable datapoints to create the final curves.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/06/spongehizal-squareface/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <CodeCard
         code={code_spongehizal}
         title="SpongeHizal SquareFace"

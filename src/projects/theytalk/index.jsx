@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageLink, SourceLink, TextCard, Video } from '@/components';
+import { Caption, GalleryCard, ImageCard, ImageLink, Note, SourceLink, TextCard, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -19,7 +19,7 @@ export default function Content() {
         conscious and subconscious communication, as well as other technical techniques to experience this
         concept.
       </p>
-      <p className="sub">
+      <Note>
         This project was created with <a href="https://www.linkedin.com/in/akapx/" target="_blank">
           Adela Kapuścińska
         </a>
@@ -37,7 +37,7 @@ export default function Content() {
         </a> and <a href="https://tatyanade.github.io/portfolio//about.html" target="_blank">
           Tatyana Mustakos
         </a> as extras.
-      </p>
+      </Note>
       <Video name="film" ratio="1920/1080" title="They Talk (Student Short Film)" spaced />
       <h2 className="spaced">Technical Challenges</h2>
       <p>
@@ -211,9 +211,9 @@ export default function Content() {
         </p>
       </ImageCard>
       <Video name="making-of" ratio="1920/1080" title="They Talk: Making Of" spaced />
-      <p className="sub mute ta-right">
+      <Caption>
         A compilation of our experiments, planning, explorations and filming process.
-      </p>
+      </Caption>
       <h2 className="spaced" id="brainstorming">
         Brainstorming the Concept
       </h2>
@@ -352,7 +352,7 @@ export default function Content() {
         were quite fun and revealed some key clues towards the powers and problems of unfiltered communication
         a society could have with this technology.
       </p>
-      <p className="sub">
+      <Note>
         You can listen to experiments <a href="/assets/media/indie/theytalk/experiment1.mp3" target="_blank" data-track="Experiment 1">
           1
         </a>
@@ -376,7 +376,7 @@ export default function Content() {
           here
         </a>
         .
-      </p>
+      </Note>
       <h2 className="spaced">Assignment &amp; References</h2>
       <p>
         This project was created as a final project for our Experimental Science Fiction studio, organized by

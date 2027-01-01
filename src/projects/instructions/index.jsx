@@ -1,4 +1,4 @@
-import { CodeCard, GalleryCard, ImageLink } from '@/components';
+import { CodeCard, GalleryCard, ImageLink, Note } from '@/components';
 import code_snippet from './snippet.txt?raw';
 
 export default function Content() {
@@ -9,14 +9,14 @@ export default function Content() {
         instruction to draw something, then have several volunteers attempt to follow it without seeing an
         example. It is surprising how many variations you can get from even the strictest instructions.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/09/03/instructional-assignment-hc/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <CodeCard code={code_snippet} title="Instructions" />
       <GalleryCard images={['game1.jpg', 'game2.jpg', 'game3.jpg']}>
         <h3>Reflections on Responses</h3>

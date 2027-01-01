@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, Video } from '@/components';
+import { FullImage, GalleryCard, Note, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -9,14 +9,14 @@ export default function Content() {
         multiple residents and the time that passes with their lives, inevitable abandonement and the
         deterioration that follows.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can download the series presentation file <a target="_blank" href="/assets/media/indie/time/time.pptx">
             here
           </a>
         </em>
         .
-      </p>
+      </Note>
       <FullImage image="time.mp4" spaced />
       <GalleryCard images={['step1.jpg', 'step2.jpg', 'step3.jpg', 'bts.jpg']}>
         <h3>Creation Process</h3>
@@ -42,14 +42,14 @@ export default function Content() {
         . I used triggers and animations to let the user "control time." The choice to use triggers over
         standard slide hyperlinks is because this allows for rapid clicking and "overlapping" animations.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can download the interactive file <a href="https://media.hiz.al/time/time_interactive.pptx">
             here
           </a>
         </em>
         .
-      </p>
+      </Note>
       <Video name="documentation" ratio="1920/1200" title="Time (PowerPoint Art)" autoplay spaced />
       <GalleryCard images={['interactive1.jpg', 'interactive2.jpg', 'interactive3.jpg', 'interactive4.jpg']}>
         <h3>Stages</h3>

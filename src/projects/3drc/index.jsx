@@ -1,12 +1,12 @@
-import { GalleryCard, ImageCard, ImageLink, Video, YouTube } from '@/components';
+import { Caption, GalleryCard, ImageCard, ImageLink, Note, Video, YouTube } from '@/components';
 
 export default function Content() {
   return (
     <>
       <Video name="stereo" ratio="1920/1080" title="ExCap 2017 RC Car Stereoscopic Video" id="final_vid" />
-      <p className="sub ta-right">
+      <Caption>
         <em>A 3D YouTube video meant to be viewed on a VR headset or 3D glasses</em>
-      </p>
+      </Caption>
       <p>
         This project uses a combination of camerawork techniques to create a unique experience for the viewer.
         By attaching two cameras to my remote-controlled car, I was able to create an immersive viewing
@@ -14,14 +14,14 @@ export default function Content() {
         with a VR headset for the 3D effect, allowing the viewer to feel like they're sitting on the front of
         the car, like a bug.
       </p>
-      <p className="sub muted">
+      <Note muted>
         <em>
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/excap17/hizlik/04/13/hizlik-event/">
             on the class website
           </a>
           .
         </em>
-      </p>
+      </Note>
       <ImageCard image="rendevous.mp4">
         <h3>Inspiration</h3>
         <p>

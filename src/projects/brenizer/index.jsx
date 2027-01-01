@@ -1,4 +1,4 @@
-import { GalleryCard, ImageCard, ImageGrid, ImageLink, SourceLink } from '@/components';
+import { GalleryCard, ImageCard, ImageGrid, ImageLink, Note, SourceLink } from '@/components';
 
 export default function Content() {
   return (
@@ -12,9 +12,9 @@ export default function Content() {
         photography in general, but in this project I never knew what an image looked like until after it is
         stitched together back home.
       </p>
-      <p className="sub">
+      <Note>
         The following were each created with a range of 20-60 photos, stitched together, cropped and edited.
-      </p>
+      </Note>
       <SourceLink
         href="/assets/media/indie/brenizer/artist_statement.pdf"
         title="View My Artist Statement"
@@ -39,11 +39,11 @@ export default function Content() {
         spaced
       />
       <h3 className="spaced">Raw Collages</h3>
-      <p className="sub">
+      <Note>
         I sometimes cannot decide between what is the "final form" that this series should have- the cropped,
         edited photos above or the true Brenizer collages below. Some ahve been edited for my end-of-semester
         gallery, and others are raw.
-      </p>
+      </Note>
       <ImageGrid
         images={[
           'shot1_raw.jpg',

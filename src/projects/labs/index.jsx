@@ -1,4 +1,4 @@
-import { Embed } from '@/components';
+import { Caption, Embed } from '@/components';
 
 export default function Content() {
   return (
@@ -11,13 +11,13 @@ export default function Content() {
         iPad app graphic.
       </p>
       <Embed src="/assets/media/indie/labs/demo/" spaced id="demo" scrollHint />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           <a href="/assets/media/indie/labs/demo/" target="_blank">
             Click here
           </a> to view in fullscreen.
         </em>
-      </p>
+      </Caption>
     </>
   );
 }

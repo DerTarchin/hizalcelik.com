@@ -1,4 +1,4 @@
-import { FullImage, GalleryCard, ImageCard, ImageLink } from '@/components';
+import { Caption, FullImage, GalleryCard, ImageCard, ImageLink, Note } from '@/components';
 
 export default function Content() {
   return (
@@ -16,17 +16,17 @@ export default function Content() {
         developers to be able to create brand new pages that match the rest of the app, without needing me.
       </p>
       <h2 className="spaced">Before and After</h2>
-      <p className="sub muted" style={{ marginTop: '5px' }}>
+      <Note muted style={{ marginTop: '5px' }}>
         The original interface is on the left, and my redesign is on the right.
-      </p>
+      </Note>
       <FullImage images={['before_data.jpg', 'data.jpg']} double even />
-      <p className="sub ta-right">
+      <Caption>
         Data collection, with the exact same measurements.
-      </p>
+      </Caption>
       <FullImage images={['before_metrics.jpg', 'metrics.jpg']} double even spaced />
-      <p className="sub ta-right">Tumor metrics.</p>
+      <Caption>Tumor metrics.</Caption>
       <FullImage images={['before_plots.jpg', 'plots.jpg']} double even spaced />
-      <p className="sub ta-right">Plots, with the plotting options grouped together.</p>
+      <Caption>Plots, with the plotting options grouped together.</Caption>
       <ImageCard image="sidebar.jpg" right>
         <h3>Design Process</h3>
         <p>
@@ -65,9 +65,9 @@ export default function Content() {
         </p>
       </ImageCard>
       <FullImage image="imaging.jpg" spaced />
-      <p className="sub ta-right">
+      <Caption>
         3D scans of a tumor, which can be browsed or played back as an animation.
-      </p>
+      </Caption>
       <ImageCard image="parameters.jpg" right>
         <h3>Challenges</h3>
         <p>

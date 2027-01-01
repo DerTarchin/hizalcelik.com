@@ -1,25 +1,25 @@
-import { Embed, FullImage, ImageCard } from '@/components';
+import { Caption, Embed, FullImage, ImageCard } from '@/components';
 
 export default function Content() {
   return (
     <>
       <FullImage image="banner.mp4" double />
-      <p className="sub ta-right">
+      <Caption>
         <em>Reimaginging classic video games in a Post-Trump context.</em>
-      </p>
+      </Caption>
       <p>
         The concept behind this satirical piece is to reimagine the worlds and characters of a number of
         classic 8-bit video games in the context of the state of America after Trump's election. You can
         interact with the live piece, in the form of a website, below.
       </p>
       <Embed src="/assets/media/indie/retrotrump/demo/" spaced id="demo" />
-      <p className="sub ta-right">
+      <Caption>
         <em>
           <a href="/assets/media/indie/retrotrump/demo/" target="_blank">
             Click here
           </a> to view in fullscreen.
         </em>
-      </p>
+      </Caption>
       <ImageCard image="mario.mp4">
         <h3>Mario</h3>
         <p>

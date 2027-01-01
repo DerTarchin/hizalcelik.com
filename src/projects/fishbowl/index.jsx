@@ -1,4 +1,4 @@
-import { GalleryCard, Video } from '@/components';
+import { GalleryCard, Note, Video } from '@/components';
 
 export default function Content() {
   return (
@@ -10,7 +10,7 @@ export default function Content() {
         created as a final project, with the purpose of demonstrating various techniques and technical aspects
         we learned throughout the semester.
       </p>
-      <p className="sub">
+      <Note>
         This project was created by <a href="https://www.linkedin.com/in/emily-zhou-62a16485/" target="_blank">
           Emily Zhou
         </a>
@@ -20,7 +20,7 @@ export default function Content() {
         , <a href="https://keithmaverick.com/#/">Keith Yeung</a>, <a href="https://www.linkedin.com/in/shih-tsui-ariel-kuo-34721393/" target="_blank">
           Ariel Kuo
         </a> and myself.
-      </p>
+      </Note>
       <GalleryCard images={['fish1.jpg', 'fish2.jpg', 'fish3.jpg']} textFirst>
         <h3>Character Design</h3>
       </GalleryCard>
