@@ -19,6 +19,21 @@ export default function Content() {
       </p>
       <FullImage image="small.jpg" spaced />
       <p className="sub ta-right">Final high-resolution, full-scale render</p>
+      <GalleryCard images={['inspo1.jpg', 'inspo2.jpg', 'inspo3.jpg', 'inspo4.jpg', 'inspo5.jpg']} textFirst>
+        <h3>Inspiration</h3>
+        <p>
+          When I started this project I hadn't decided on a place yet, or even a technique. These photos are
+          from the book <i>Photoviz</i>, and I liked how they turn ordinary things, like traffic or a crowded
+          beach, into a pattern.
+        </p>
+        <p>
+          One of the ideas in <a href="https://ems.andrew.cmu.edu/excap17/hizlik/02/28/hizlik-placeproposal/" target="_blank">
+            my proposal
+          </a> was a collage of cool-looking landforms, buildings or other repeating places and patterns from
+          Google Earth, like this <ImageLink image="inspo1">collage of swimming pools</ImageLink>. That idea
+          turned into this infinite city.
+        </p>
+      </GalleryCard>
       <ImageCard image="location.jpg">
         <h3>Picking a Source Location</h3>
         <p>

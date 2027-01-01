@@ -20,5 +20,10 @@
   "explorations6.jpg": {"size": "2000x1231"},
   "explorations7.jpg": {"size": "2000x1310"},
   "explorations8.jpg": {"size": "2000x1250"},
-  "explorations9.jpg": {"size": "2000x1250"}
+  "explorations9.jpg": {"size": "2000x1250"},
+  "inspo1.jpg": {"size": "2000x1920", "title": "Swimming Pools", "cap": "By Jenny Odell, from the book Photoviz."},
+  "inspo2.jpg": {"size": "2000x1164", "title": "Traffic Sorted by Color", "cap": "By Cy Kuckenbaker, from the book Photoviz."},
+  "inspo3.jpg": {"size": "2000x1042", "title": "Street Corner", "cap": "By Peter Funch, from the book Photoviz."},
+  "inspo4.jpg": {"size": "2000x1054", "title": "Airplanes at LAX", "cap": "By Mike Kelley, from the book Photoviz."},
+  "inspo5.jpg": {"size": "2000x858", "title": "Crowded Beach", "cap": "By Cássio Vasconcellos, from the book Photoviz."}
 }
