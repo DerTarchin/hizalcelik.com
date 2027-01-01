@@ -37,7 +37,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can download the Mac app <a target="_blank" href="https://drive.google.com/open?id=1YjR4AnfTSTLMdkK6vkvdXdd8wJjfQp9v">
+          You can download the Mac app <a href="https://media.hiz.al/spec/SpectrumAnalyzer.dmg">
             here
           </a>
         </em> to try for yourself.

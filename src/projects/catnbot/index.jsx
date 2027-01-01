@@ -70,7 +70,7 @@ export default function Content() {
         <h3>Assets</h3>
       </GalleryCard>
       <SourceLink
-        href="https://drive.google.com/file/d/12XHKDp_1loTt7HaccZHZPo80r3J3tVLf/view?usp=sharing"
+        href="https://media.hiz.al/catnbot/SpaceCats.dmg"
         title="View the Unity project files"
       />
     </>

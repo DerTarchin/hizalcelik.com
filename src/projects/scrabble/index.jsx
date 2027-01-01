@@ -57,7 +57,7 @@ export default function Content() {
       </GalleryCard>
       <SourceLink href="https://github.com/DerTarchin/Scrabble" title="View the source code" />
       <SourceLink
-        href="https://drive.google.com/open?id=1NJuqASAzB6erE3GdP5NyV0d9Qbi27-Uf"
+        href="https://media.hiz.al/scrabble/scrabble.zip"
         title="Download the .jar"
         right
         textRight

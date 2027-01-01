@@ -44,7 +44,7 @@ export default function Content() {
       </p>
       <p className="sub muted">
         <em>
-          You can download the interactive file <a target="_blank" href="https://drive.google.com/open?id=1VdTxuwmYEFQeslOwIrR6boZjyEASNFt5">
+          You can download the interactive file <a href="https://media.hiz.al/time/time_interactive.pptx">
             here
           </a>
         </em>

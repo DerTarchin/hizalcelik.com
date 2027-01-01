@@ -16,12 +16,12 @@ export default function Content() {
         I also have a second version that has multiple generated clusters floating in the void.
       </p>
       <p className="sub muted">
-        You can download and run the compiled <a href="https://drive.google.com/open?id=1dQBp7VyD8fpFX-CO5EiFzZ0FJ8Y54XK9" target="_blank">
+        You can download and run the compiled <a href="https://media.hiz.al/thoughts/Synapses.dmg">
           .app (Mac)
         </a>
-        , <a href="https://drive.google.com/open?id=1I45Ul18dGn2y6Gx8uWBlcLYf3AfEd1IK" target="_blank">
+        , <a href="https://media.hiz.al/thoughts/synapses_win32.zip">
           .exe (win32)
-        </a> or <a href="https://drive.google.com/open?id=1uY5UDjvONR5BqGke1CgRbd5aqhlVNy9_" target="_blank">
+        </a> or <a href="https://media.hiz.al/thoughts/synapses_win64.zip">
           .exe (win64)
         </a> versions.
       </p>

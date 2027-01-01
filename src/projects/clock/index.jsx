@@ -16,7 +16,7 @@ export default function Content() {
           You can view the original project documentation <a target="_blank" href="https://ems.andrew.cmu.edu/2014_60210a/hc/10/01/clock-in-clock-wip/">
             on the class website
           </a>
-          , or download and run the <a target="_blank" href="https://drive.google.com/open?id=1DRYG444NcpsKXxk0INxGHEzs_dINdkhV">
+          , or download and run the <a href="https://media.hiz.al/clock/Clock_Clock.dmg">
             MacOS compiled .app
           </a>
           .

@@ -29,12 +29,12 @@ export default function Content() {
         <p>The resolution of the game matches that of a GameBoy Advance (240x160).</p>
       </ImageCard>
       <p className="sub muted">
-        You can download and run the compiled, <b>keyboard- and mouse-controlled</b>, <a href="https://drive.google.com/open?id=1G1MZWMkJG84i9PDUGuroeI2OBD3vaT0p" target="_blank">
+        You can download and run the compiled, <b>keyboard- and mouse-controlled</b>, <a href="https://media.hiz.al/superman/superman.dmg">
           .app (Mac)
         </a>
-        , <a href="https://drive.google.com/open?id=14DWgo_y3lPxxa2vI_98dBoqACrJwKHtq" target="_blank">
+        , <a href="https://media.hiz.al/superman/superman_win32.zip">
           .exe (win32)
-        </a> or <a href="https://drive.google.com/open?id=1xM0BCW20fpa_HkjGsAPrWcS-eJeyw9CP" target="_blank">
+        </a> or <a href="https://media.hiz.al/superman/superman_win64.zip">
           .exe (win64)
         </a> versions.
       </p>
