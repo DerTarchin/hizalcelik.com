@@ -10,7 +10,7 @@ export default function Content() {
         </a> platform <span className="muted">(somewhat defunct as of 2020)</span> and applied to a website using
         an extension called <a
           target="_blank"
-          href="https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?hl=en"
+          href="https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne"
         >
           Stylus
         </a>

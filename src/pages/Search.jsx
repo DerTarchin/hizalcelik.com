@@ -3,6 +3,7 @@ import { Autocomplete } from '@/components/Autocomplete';
 import { cx } from '@/components/classes';
 import { Page } from '@/components/Page';
 import { SortMenu } from '@/components/SortMenu';
+import { Thumb, tileLink } from '@/components/Thumb';
 import { trackPage } from '@/lib/analytics';
 import { isMobile } from '@/lib/environment';
 import { headFor } from '@/lib/head';
@@ -164,30 +165,12 @@ function TileGrid({ tiles, visible, ready }) {
 
 const Tile = memo(
   function Tile({ tile, hidden, onHover }) {
-    const { id, group_id, url, title, thumb, thumb_vid } = tile;
-    const link = url ? { target: '_blank', href: url } : { href: `/${group_id ?? id}` };
+    const { id, title } = tile;
     return (
       <li id={id} style={hidden ? { display: 'none' } : undefined} onMouseMove={() => onHover(tile)}>
         <div className="thumb-space" />
-        <a {...link}>
-          {thumb_vid && (
-            <video
-              className="b-lazy"
-              autoPlay
-              playsInline
-              loop
-              muted
-              data-src={`/assets/media/thumb/${thumb_vid}`}
-              poster="/assets/media/black.jpg"
-            />
-          )}
-          <img
-            className="b-lazy"
-            data-src-s={`/assets/media/thumb-s/${thumb}`}
-            data-src={`/assets/media/thumb/${thumb}`}
-            src="/assets/media/black.jpg"
-            alt={title}
-          />
+        <a {...tileLink(tile)}>
+          <Thumb tile={tile} />
           <div className="thumb-overlay">
             <span>{title}</span>
           </div>

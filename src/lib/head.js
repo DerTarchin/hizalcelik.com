@@ -15,6 +15,7 @@ const PAGES = {
   },
   search: { title: `All Works | ${NAME}`, description: 'Complete list of his projects and works.' },
   about: { title: `About | ${NAME}`, description: `About ${NAME}` },
+  directory: { title: `Directory | ${NAME}`, description: 'Every project, newest first.', secret: true },
   dump: {
     title: `Creative Dump | ${NAME}`,
     description: `Ideas, unfinished projects, and little bursts of imagination by ${NAME}`,
@@ -25,8 +26,8 @@ const PAGES = {
 /** Everything page-specific that belongs in <head>, for any route. */
 export function headFor({ page, project }) {
   if (page !== 'project') {
-    const { path = `/${page}/`, title, description } = PAGES[page];
-    return { title, ogTitle: title, description, url: SITE + path, image: DEFAULT_CARD, notranslate: page === 'home' || page === 'search' };
+    const { path = `/${page}/`, title, description, secret } = PAGES[page];
+    return { title, ogTitle: title, description, url: SITE + path, image: DEFAULT_CARD, notranslate: ['home', 'search', 'directory'].includes(page), secret };
   }
   const { id, work } = project;
   const heading = work.page.title ?? work.page.heading ?? work.title;

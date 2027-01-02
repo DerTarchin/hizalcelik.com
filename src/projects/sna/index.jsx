@@ -196,7 +196,7 @@ Sentiment (SentimentEnum)`}</code>
               and manage the data, posts, charts, analysis or any other parameter of an analysis plugin,
               without having to do any GUI coding yourself. The library is very simple to use (only takes 1-4
               lines of code for each component) and provides many options for controls, charts, and
-              organization. The library uses <a target="_blank" href="http://www.chartjs.org/">
+              organization. The library uses <a target="_blank" href="https://www.chartjs.org/">
                 Chart.js
               </a>
               .

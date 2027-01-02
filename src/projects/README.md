@@ -56,6 +56,12 @@ Import them from `@/components`. Images are filenames from the page's `images.js
 <SourceLink href="https://github.com/…" />
 <SourceLink href="/assets/media/indie/<id>/report.pdf" title="View the document" icon="doc" />
 
+// Several links in a row, close together
+<SourceLinks>
+  <SourceLink href="…" title="Slides" icon="doc" />
+  <SourceLink href="…" title="Report" icon="doc" />
+</SourceLinks>
+
 // Links to audio files play in a bar at the bottom of the page; `data-track` is the name it shows
 <SourceLink href="/assets/media/indie/<id>/talk.mp3" title="Listen to the talk" icon="media" data-track="The Talk" />
 <a href="/assets/media/indie/<id>/talk.mp3" target="_blank" data-track="The Talk">Listen</a>
@@ -68,6 +74,9 @@ Import them from `@/components`. Images are filenames from the page's `images.js
 
 // Caption, right under the image, video or demo it describes; on the right unless align="left"
 <Caption>Copper, 2015</Caption>
+
+// Small label next to a section's heading. For the whole project, use `unfinished` in the directory
+<h3>Toy Car <Label>Unfinished</Label></h3>
 
 // Small text that goes with the page: credits, links to documentation. `muted` is darker
 <Note muted><em>You can view …</em></Note>

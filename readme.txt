@@ -47,7 +47,7 @@ data/directory.json   every project: title, tags, details, homepage galleries
 data/courses.json     courses on the About page
 src/projects/<id>/    the content of each project page
 src/components/       what the pages are made of
-src/pages/            homepage, All Works, About, ...
+src/pages/            homepage, All Works, About, ... (/directory lists everything by date; nothing links to it)
 src/styles/           CSS
 public/               files served as they are: images, embedded demos
 scripts/              the commands above, and the build

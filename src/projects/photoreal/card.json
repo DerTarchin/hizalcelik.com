@@ -1,0 +1,8 @@
+{
+  "layout": "3b",
+  "images": [
+    {"file": "smileys.jpg", "x": 0.545, "y": 0.45, "zoom": 1.15},
+    {"file": "toy_car.jpg", "x": 0.5, "y": 0.5},
+    {"file": "star_trails.jpg", "x": 0.5, "y": 0.5}
+  ]
+}

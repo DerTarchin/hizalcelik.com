@@ -23,7 +23,7 @@ export default function Content() {
           </a>
         </i>
         's lead single. This music video was entirely modelled, textured, lit and rendered within the 3D
-        fractal-generation software called <a target="_blank" href="http://mandelbulb.com/">
+        fractal-generation software called <a target="_blank" href="https://mb3d.overwhale.com/">
           Mandelbulb 3D
         </a>
         . The final product also includes visualizations created with After Effects, such as light flares,

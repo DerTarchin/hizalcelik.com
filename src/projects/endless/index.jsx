@@ -6,7 +6,7 @@ export default function Content() {
       <Video name="film" ratio="1920/800" title="Röyksopp - Keyboard Milk (Sci-fi Fractal Music Video: Endless)" />
       <p>
         This short film was entirely modelled, textured, lit and rendered within the 3D fractal-generation
-        software called <a target="_blank" href="http://mandelbulb.com/">
+        software called <a target="_blank" href="https://mb3d.overwhale.com/">
           Mandelbulb 3D
         </a>
         . There was no post-production aside from editing the clips together for the final film. I plan to

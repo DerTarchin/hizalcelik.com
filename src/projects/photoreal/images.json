@@ -1,0 +1,13 @@
+{
+  "smileys.jpg": {"size": "1920x1080", "title": "Smileys", "cap": "Redrawn in PowerPoint."},
+  "toy_car.jpg": {"size": "2000x1253", "title": "Toy Car", "cap": "Redrawn in PowerPoint. Incomplete."},
+  "iphone.jpg": {"size": "756x1346", "title": "iPhone", "cap": "The Messages, Calendar and Photos icons are drawn. The wallpaper is a picture."},
+  "star_trails.jpg": {"size": "2000x1125", "title": "Star Trails", "cap": "Redrawn in PowerPoint, with star trails added."},
+  "storm.jpg": {"size": "2000x838", "title": "Storm", "cap": "Redrawn in PowerPoint."},
+  "iphone_icons.jpg": {"size": "756x503", "title": "iPhone Icons", "cap": "Messages, Calendar and Photos."},
+  "before_iphone.jpg": {"size": "640x426", "title": "Original - iPhone", "cap": "The screenshot I redrew."},
+  "before_smileys.jpg": {"size": "1920x1080", "title": "Original - Smileys", "cap": "The wallpaper I redrew."},
+  "before_star_trails.jpg": {"size": "2000x1125", "title": "Original - Star Trails", "cap": "The photo I redrew, before I added the stars."},
+  "before_storm.jpg": {"size": "2000x839", "title": "Original - Storm", "cap": "Concept art for How to Train Your Dragon 2."},
+  "before_toy_car.jpg": {"size": "611x383", "title": "Original - Toy Car", "cap": "The photo I traced."}
+}

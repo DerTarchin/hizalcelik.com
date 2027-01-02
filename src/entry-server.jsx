@@ -1,7 +1,7 @@
 // Used at build time by scripts/prerender.js to turn every route into static HTML.
 import { renderToString } from 'react-dom/server';
 import App from './App';
-import { bodyClass, dataPage, headHtml } from './lib/head';
+import { bodyClass, dataPage, headFor, headHtml } from './lib/head';
 import { allRoutes, loadRoute } from './lib/routes';
 
 export async function renderAll() {
@@ -14,6 +14,7 @@ export async function renderAll() {
         path: match.page === 'home' ? '' : (match.id ?? match.page),
         html: renderToString(<App initialRoute={route} />),
         head: headHtml(route),
+        secret: headFor(route).secret,
         bodyClass: bodyClass(route),
         dataPage: dataPage(route),
       };

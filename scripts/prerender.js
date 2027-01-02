@@ -16,7 +16,7 @@ const manifestFile = path.join(dist, '.vite/manifest.json');
 const manifest = JSON.parse(await fs.readFile(manifestFile, 'utf8'));
 
 // The chunks a page will ask for, so the browser can fetch them all at once.
-const PAGE_FILES = { home: 'Home', project: 'Project', search: 'Search', about: 'About', dump: 'Dump', comingsoon: 'ComingSoon' };
+const PAGE_FILES = { home: 'Home', project: 'Project', search: 'Search', about: 'About', directory: 'Directory', dump: 'Dump', comingsoon: 'ComingSoon' };
 function chunksFor(page, id) {
   const files = new Set();
   const visit = (key) => {
@@ -32,12 +32,13 @@ function chunksFor(page, id) {
 }
 
 const pages = await renderAll();
-for (const { page, id, path: route, html, head, bodyClass, dataPage } of pages) {
+for (const { page, id, path: route, html, head, secret, bodyClass, dataPage } of pages) {
   const preloads = chunksFor(page, id).map((file) => `<link rel="modulepreload" crossorigin href="/${file}">`);
   // React asks browsers to fetch every image early, which defeats lazy loading.
   const content = html.replace(/<link rel="preload" as="image"[^>]*>/g, '');
   const document = template
     .replace(/<title>.*?<\/title>/, () => head)
+    .replaceAll('content="index,follow"', secret ? 'content="noindex,follow"' : '$&')
     .replace('data-page="gallery"', `data-page="${dataPage}"`)
     .replace('<body>', `<body class="${bodyClass}">`)
     .replace('</head>', `  ${preloads.join('\n    ')}\n  </head>`)

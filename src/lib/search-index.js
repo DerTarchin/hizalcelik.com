@@ -1,4 +1,4 @@
-import { categories, gallery, works } from './directory';
+import { works } from './directory';
 
 const ABBREVIATIONS = {
   js: 'javascript',
@@ -23,6 +23,10 @@ const ABBREVIATIONS = {
 // However it's typed. Only the first is suggested.
 const AI_ASSISTED_TAGS = ['ai-assisted', 'ai assisted', 'a.i. assisted', 'a.i.-assisted'];
 const COLLEGE_TAGS = ['course', 'academic', 'college', 'coursework', 'classwork', 'assignment'];
+
+// Short names that find a tag too, but aren't suggested: "ppt" finds everything "powerpoint" does.
+const SHORT_NAMES = { powerpoint: 'ppt' };
+const shorten = (tag) => Object.entries(SHORT_NAMES).reduce((text, [name, short]) => text.replaceAll(name, short), tag);
 
 const expand = (text) =>
   text
@@ -66,12 +70,13 @@ function buildIndex() {
   const tileTags = new Map();
   const addTo = (map, tag, tile) => map.has(tag) ? map.get(tag).push(tile) : map.set(tag, [tile]);
 
-  function addTile(data, workTags) {
+  function addTile(data, workTags, labels) {
     const parent = works[data.group_id];
     const tile = {
       ...data,
       info: data.info ?? parent?.info,
       doodle: !!(data.doodle || parent?.doodle),
+      labels, // its class, then the main tags, as shown on the directory page
       key: tiles.length,
       date: latestDate(data.year, (parent ?? data).terms),
     };
@@ -83,11 +88,17 @@ function buildIndex() {
       if (!tileTags.has(id)) tileTags.set(id, { tile, tags: [id] });
       const entry = tileTags.get(id);
       if (!entry.tags.includes(tag)) entry.tags.push(tag);
+      const short = shorten(tag);
+      if (short !== tag) {
+        addTo(hiddenTags, short, tile);
+        if (!entry.tags.includes(short)) entry.tags.push(short);
+      }
     };
 
     const title = data.title.toLowerCase();
     addTag(title);
     if (expand(title) !== title) addTag(expand(title));
+    if (title.includes(',')) addTo(hiddenTags, title.replaceAll(',', ''), tile); // a comma means "or" in a search
     parseYears(data.year).forEach((year) => addTo(hiddenTags, String(year), tile));
     workTags.forEach((tag) => addTag(tag.toLowerCase()));
 
@@ -102,11 +113,7 @@ function buildIndex() {
       addTag(suggested);
       others.forEach((tag) => addTo(hiddenTags, tag, tile));
     }
-    if (parent) {
-      for (const category of categories) {
-        for (const id of gallery[category]) if (id.includes(workId)) addTag(works[workId].title.toLowerCase());
-      }
-    }
+    if (parent) addTag(parent.title.toLowerCase()); // the page's own title finds all its tiles
   }
 
   for (const work of Object.values(works)) {
@@ -125,7 +132,9 @@ function buildIndex() {
         const expanded = expand(tag.toLowerCase());
         if (expanded !== tag.toLowerCase() && !itemTags.includes(expanded)) itemTags.push(expanded);
       }
-      addTile(item, itemTags);
+      const mainTags = (work.tags ?? '').split(', ').filter((tag) => tag && fits(tag));
+      const courseNames = itemCourses.map((course) => course.split(' | ').at(-1)); // without the number
+      addTile(item, itemTags, [...courseNames, ...mainTags]);
     }
   }
 

@@ -6,10 +6,11 @@ const PAGES = {
   project: () => import('@/pages/Project'),
   search: () => import('@/pages/Search'),
   about: () => import('@/pages/About'),
+  directory: () => import('@/pages/Directory'),
   dump: () => import('@/pages/Dump'),
   comingsoon: () => import('@/pages/ComingSoon'),
 };
-const STANDALONE = ['search', 'about', 'dump', 'comingsoon'];
+const STANDALONE = ['search', 'about', 'directory', 'dump', 'comingsoon'];
 
 /** "/1337/" -> { page: 'project', id: '1337' }; undefined if it isn't one of our pages. */
 export function matchRoute(pathname) {

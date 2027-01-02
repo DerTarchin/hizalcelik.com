@@ -3,7 +3,7 @@ import { Caption, GalleryCard, ImageCard, ImageGrid, ImageLink, SourceLink, Vide
 export default function Content() {
   return (
     <>
-      <Video name="animation" ratio="1920/1080" title="Color Theory (PowerPoint Animation)" autoplay silent />
+      <Video name="animation" ratio="1920/1080" title="Hey, Siri (PowerPoint Animation)" autoplay silent />
       <p>
         This was my final for Color Theory. I
         made a short motion graphics piece in the style of an Apple ad: five people in five places, each with
@@ -63,13 +63,13 @@ export default function Content() {
       <Video
         name="timelapse"
         ratio="1920/1080"
-        title="Color Theory Speed-Draw (PowerPoint Art)"
+        title="Hey, Siri Speed-Draw (PowerPoint Art)"
         autoplay
         silent
         style={{ marginTop: '20px' }}
       />
       <Caption>Drawing and coloring the kitchen, the car and the park.</Caption>
-      <SourceLink href="https://media.hiz.al/color/color_theory.pptx" title="Download the PowerPoint" icon="doc" download>
+      <SourceLink href="https://media.hiz.al/heysiri/hey_siri.pptx" title="Download the PowerPoint" icon="doc" download>
         <p>Download the slideshow to play it, or take it apart to see how it's animated.</p>
       </SourceLink>
     </>

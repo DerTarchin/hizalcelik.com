@@ -136,3 +136,12 @@ export function SourceLink({
     </blockquote>
   );
 }
+
+/** Several SourceLinks in a row, close together. */
+export function SourceLinks({ children, className, ...rest }) {
+  return (
+    <div className={cx('source-links', className)} {...rest}>
+      {children}
+    </div>
+  );
+}

@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import { projectSubtitle } from '@/lib/project-meta';
 import { RichText, SearchLinks } from './RichText';
+import { Label } from './text';
 
 /** Title, subtitle and details of a project, all from its entry in data/directory.json. */
 export function ProjectHeader({ work }) {
@@ -14,7 +15,7 @@ export function ProjectHeader({ work }) {
         {labels.map((label) => (
           <Fragment key={label}>
             {' '}
-            <span className="project-label">{label}</span>
+            <Label>{label}</Label>
           </Fragment>
         ))}
       </h1>

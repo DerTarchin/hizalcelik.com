@@ -48,7 +48,7 @@ if (missing.length) fail(`Missing: ${missing.map((key) => `--${key}`).join(', ')
 const directory = readJson(directoryFile);
 if (directory.work[id]) fail(`"${id}" is already in data/directory.json.`);
 if (fs.existsSync(projectDir(id))) fail(`src/projects/${id} already exists.`);
-if (fs.existsSync(path.join(root, 'src/pages', `${id}.jsx`)) || ['search', 'about', 'dump', 'comingsoon', 'assets', 'photodata', 'build'].includes(id)) fail(`/${id}/ is already used by the site.`);
+if (fs.existsSync(path.join(root, 'src/pages', `${id}.jsx`)) || ['search', 'about', 'directory', 'sitemap', 'dump', 'comingsoon', 'assets', 'photodata', 'build'].includes(id)) fail(`/${id}/ is already used by the site.`);
 if (v.after && !directory.work[v.after]) fail(`--after: there is no project "${v.after}".`);
 const list = (value) => value?.split(',').map((item) => item.trim()).filter(Boolean) ?? [];
 const features = list(v.feature);
